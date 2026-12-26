@@ -37,7 +37,7 @@ EPG_URL = os.getenv(
     "EPG_URL",
     "https://epgshare01.online/epgshare01/epg_ripper_DUMMY_CHANNELS.xml.gz",
 )
-OUTPUT_M3U = os.getenv("OUTPUT_M3U", "Roxiestreams.m3u")
+OUTPUT_M3U = os.getenv("OUTPUT_M3U", "playlist.m3u")
 OUTPUT_JSON = os.getenv("OUTPUT_JSON", "Roxiestreams_schedule.json")
 OUTPUT_MPD_QUEUE = os.getenv("OUTPUT_MPD_QUEUE", "mpd_needs_keys.json")
 KEYS_SIDECAR = os.getenv("KEYS_SIDECAR", "clearkey_overrides.json")
