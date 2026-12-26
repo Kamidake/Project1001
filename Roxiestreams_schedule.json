@@ -21,7 +21,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:16:48Z"
+    "scraped_at": "2026-12-26T17:20:25Z"
   },
   {
     "category": "NBA",
@@ -45,7 +45,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:16:48Z"
+    "scraped_at": "2026-12-26T17:20:25Z"
   },
   {
     "category": "NBA",
@@ -69,7 +69,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:16:48Z"
+    "scraped_at": "2026-12-26T17:20:25Z"
   },
   {
     "category": "NBA",
@@ -84,17 +84,10 @@
     "logo_source": "ppv",
     "streams": [
       "https://admin.formaturamaxi.com.br/celtics.m3u8",
-      "https://admin2.formaturamaxi.com.br/nba3.m3u8",
       "https://admin2.formaturamaxi.com.br/nba4.m3u8"
     ],
     "stream_diagnostics": {
       "https://admin.formaturamaxi.com.br/celtics.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
-        "source": "playwright"
-      },
-      "https://admin2.formaturamaxi.com.br/nba3.m3u8": {
         "status": "unverified_upcoming",
         "method": "none",
         "reason": "upcoming_event_not_live_probed",
@@ -107,7 +100,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:16:48Z"
+    "scraped_at": "2026-12-26T17:20:25Z"
   },
   {
     "category": "NBA",
@@ -131,7 +124,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:16:48Z"
+    "scraped_at": "2026-12-26T17:20:25Z"
   },
   {
     "category": "NBA",
@@ -155,7 +148,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:16:48Z"
+    "scraped_at": "2026-12-26T17:20:25Z"
   },
   {
     "category": "NBA",
@@ -179,7 +172,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:16:48Z"
+    "scraped_at": "2026-12-26T17:20:25Z"
   },
   {
     "category": "NBA",
@@ -210,7 +203,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:16:48Z"
+    "scraped_at": "2026-12-26T17:20:25Z"
   },
   {
     "category": "Fighting",
@@ -234,7 +227,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:16:48Z"
+    "scraped_at": "2026-12-26T17:20:25Z"
   },
   {
     "category": "Fighting",
@@ -265,7 +258,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:16:48Z"
+    "scraped_at": "2026-12-26T17:20:25Z"
   },
   {
     "category": "Fighting",
@@ -289,7 +282,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:16:48Z"
+    "scraped_at": "2026-12-26T17:20:25Z"
   },
   {
     "category": "Fighting",
@@ -320,7 +313,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:16:48Z"
+    "scraped_at": "2026-12-26T17:20:25Z"
   },
   {
     "category": "Fighting",
@@ -351,7 +344,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:16:48Z"
+    "scraped_at": "2026-12-26T17:20:25Z"
   },
   {
     "category": "Fighting",
@@ -382,7 +375,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:16:48Z"
+    "scraped_at": "2026-12-26T17:20:25Z"
   },
   {
     "category": "Fighting",
@@ -406,6 +399,6 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:16:48Z"
+    "scraped_at": "2026-12-26T17:20:25Z"
   }
 ]
