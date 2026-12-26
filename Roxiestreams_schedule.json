@@ -3,25 +3,23 @@
     "category": "NBA",
     "title": "Portland Trail Blazers vs Washington Wizards",
     "start_time": "Dec 26, 2026, 6:00 PM",
-    "is_live": false,
+    "is_live": true,
     "stream_page": "https://roxiestreams.su/nba-streams-1",
     "group": "Basketball",
     "epg_id": "NBA.Basketball.Dummy.us",
     "tvg_id": "live-1",
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/fc4c2b4b1cf236662a51191b2efa5f3e-thumbnail.jpg",
     "logo_source": "ppv",
-    "streams": [
-      "https://admin.formaturamaxi.com.br/nba.m3u8"
-    ],
+    "streams": [],
     "stream_diagnostics": {
       "https://admin.formaturamaxi.com.br/nba.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
+        "status": "failed",
+        "method": "http",
+        "reason": "with_referer:http_403 | origin_referer:http_403",
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:44:10Z"
+    "scraped_at": "2026-12-26T19:49:45Z"
   },
   {
     "category": "NBA",
@@ -45,7 +43,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:44:10Z"
+    "scraped_at": "2026-12-26T19:49:45Z"
   },
   {
     "category": "NBA",
@@ -69,7 +67,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:44:10Z"
+    "scraped_at": "2026-12-26T19:49:45Z"
   },
   {
     "category": "NBA",
@@ -100,7 +98,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:44:10Z"
+    "scraped_at": "2026-12-26T19:49:45Z"
   },
   {
     "category": "NBA",
@@ -124,7 +122,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:44:10Z"
+    "scraped_at": "2026-12-26T19:49:45Z"
   },
   {
     "category": "NBA",
@@ -148,7 +146,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:44:10Z"
+    "scraped_at": "2026-12-26T19:49:45Z"
   },
   {
     "category": "NBA",
@@ -172,7 +170,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:44:10Z"
+    "scraped_at": "2026-12-26T19:49:45Z"
   },
   {
     "category": "NBA",
@@ -203,7 +201,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:44:10Z"
+    "scraped_at": "2026-12-26T19:49:45Z"
   },
   {
     "category": "Fighting",
@@ -227,7 +225,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:44:10Z"
+    "scraped_at": "2026-12-26T19:49:45Z"
   },
   {
     "category": "Fighting",
@@ -258,7 +256,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:44:10Z"
+    "scraped_at": "2026-12-26T19:49:45Z"
   },
   {
     "category": "Fighting",
@@ -282,7 +280,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:44:10Z"
+    "scraped_at": "2026-12-26T19:49:45Z"
   },
   {
     "category": "Fighting",
@@ -313,7 +311,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:44:10Z"
+    "scraped_at": "2026-12-26T19:49:45Z"
   },
   {
     "category": "Fighting",
@@ -344,7 +342,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:44:10Z"
+    "scraped_at": "2026-12-26T19:49:45Z"
   },
   {
     "category": "Fighting",
@@ -375,7 +373,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:44:10Z"
+    "scraped_at": "2026-12-26T19:49:45Z"
   },
   {
     "category": "Fighting",
@@ -399,6 +397,6 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T17:44:10Z"
+    "scraped_at": "2026-12-26T19:49:45Z"
   }
 ]
