@@ -1,102 +1,150 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="Roxiestreams-EPG" source-info-name="https://roxiestreams.su">
-  <channel id="NBA.Basketball.Dummy.us">
+  <channel id="roxie-basketball-portland-trail-blazers-vs-washington-wizards-dec-26-2">
     <display-name lang="en">Basketball</display-name>
     <icon src="https://static.ppvservices.st/assets/thumb/fc4c2b4b1cf236662a51191b2efa5f3e-thumbnail.jpg" />
   </channel>
-  <channel id="PPV.EVENTS.Dummy.us">
+  <channel id="roxie-basketball-charlotte-hornets-vs-atlanta-hawks-dec-26-2026-8-30-p">
+    <display-name lang="en">Basketball</display-name>
+    <icon src="https://static.ppvservices.st/assets/thumb/d1d7ac57f71178a1bf192fe6fca712ae-thumbnail.jpg" />
+  </channel>
+  <channel id="roxie-basketball-indiana-pacers-vs-utah-jazz-dec-26-2026-10-00-pm">
+    <display-name lang="en">Basketball</display-name>
+    <icon src="https://static.ppvservices.st/assets/thumb/159d2d8a5b3fe1a9b62ce5c6c82cea18-thumbnail.jpg" />
+  </channel>
+  <channel id="roxie-basketball-new-orleans-pelicans-vs-brooklyn-nets-dec-26-2026-11-">
+    <display-name lang="en">Basketball</display-name>
+    <icon src="https://static.ppvservices.st/assets/thumb/32be9e5c97cb2b98d89d77b94ff990b9-thumbnail.jpg" />
+  </channel>
+  <channel id="roxie-basketball-toronto-raptors-vs-orlando-magic-dec-27-2026-12-00-am">
+    <display-name lang="en">Basketball</display-name>
+    <icon src="https://static.ppvservices.st/assets/thumb/f9fee9c4692cfde17ad540a9fcfce15c-thumbnail.jpg" />
+  </channel>
+  <channel id="roxie-basketball-detroit-pistons-vs-chicago-bulls-dec-27-2026-1-00-am">
+    <display-name lang="en">Basketball</display-name>
+    <icon src="https://static.ppvservices.st/assets/thumb/1114f8b36f22cd995cdc298fc56a44ec-thumbnail.jpg" />
+  </channel>
+  <channel id="roxie-basketball-phoenix-suns-vs-dallas-mavericks-dec-27-2026-1-00-am">
+    <display-name lang="en">Basketball</display-name>
+    <icon src="https://static.ppvservices.st/assets/thumb/156f1677f1c27fdf743dd1397c68fffe-thumbnail.jpg" />
+  </channel>
+  <channel id="roxie-basketball-memphis-grizzlies-vs-los-angeles-clippers-dec-27-2026">
+    <display-name lang="en">Basketball</display-name>
+    <icon src="https://static.ppvservices.st/assets/thumb/958b537fcd11636c07133aa1bed99950-thumbnail.jpg" />
+  </channel>
+  <channel id="roxie-combat-sports-wwe-raw-dec-29-2026-1-00-am">
     <display-name lang="en">Combat Sports</display-name>
     <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" />
   </channel>
-  <channel id="Combat.Sports.Dummy.us">
+  <channel id="roxie-combat-sports-oktagon-100-jotko-vs-muradov-dec-29-2026-5-00-pm">
     <display-name lang="en">Combat Sports</display-name>
     <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" />
   </channel>
-  <programme start="20261226155915 +0000" stop="20261226185915 +0000" channel="NBA.Basketball.Dummy.us">
+  <channel id="roxie-combat-sports-wwe-nxt-dec-30-2026-1-00-am">
+    <display-name lang="en">Combat Sports</display-name>
+    <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" />
+  </channel>
+  <channel id="roxie-combat-sports-aew-dec-31-2026-1-00-am">
+    <display-name lang="en">Combat Sports</display-name>
+    <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" />
+  </channel>
+  <channel id="roxie-combat-sports-super-rizin-6-dec-31-2026-4-00-am">
+    <display-name lang="en">Combat Sports</display-name>
+    <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" />
+  </channel>
+  <channel id="roxie-combat-sports-tna-jan-1-2027-1-00-am">
+    <display-name lang="en">Combat Sports</display-name>
+    <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" />
+  </channel>
+  <channel id="roxie-combat-sports-wwe-smackdown-jan-2-2027-1-00-am">
+    <display-name lang="en">Combat Sports</display-name>
+    <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" />
+  </channel>
+  <programme start="20261226160502 +0000" stop="20261226190502 +0000" channel="roxie-basketball-portland-trail-blazers-vs-washington-wizards-dec-26-2">
     <title lang="en">Portland Trail Blazers vs Washington Wizards</title>
     <category lang="en">Basketball</category>
     <desc lang="en">UPCOMING - NBA (Dec 26, 2026, 6:00 PM) | https://roxiestreams.su/nba-streams-1</desc>
     <icon src="https://static.ppvservices.st/assets/thumb/fc4c2b4b1cf236662a51191b2efa5f3e-thumbnail.jpg" />
   </programme>
-  <programme start="20261226155915 +0000" stop="20261226185915 +0000" channel="NBA.Basketball.Dummy.us">
+  <programme start="20261226160502 +0000" stop="20261226190502 +0000" channel="roxie-basketball-charlotte-hornets-vs-atlanta-hawks-dec-26-2026-8-30-p">
     <title lang="en">Charlotte Hornets vs Atlanta Hawks</title>
     <category lang="en">Basketball</category>
     <desc lang="en">UPCOMING - NBA (Dec 26, 2026, 8:30 PM) | https://roxiestreams.su/nba-streams-2</desc>
     <icon src="https://static.ppvservices.st/assets/thumb/d1d7ac57f71178a1bf192fe6fca712ae-thumbnail.jpg" />
   </programme>
-  <programme start="20261226155915 +0000" stop="20261226185915 +0000" channel="NBA.Basketball.Dummy.us">
+  <programme start="20261226160502 +0000" stop="20261226190502 +0000" channel="roxie-basketball-indiana-pacers-vs-utah-jazz-dec-26-2026-10-00-pm">
     <title lang="en">Indiana Pacers vs Utah Jazz</title>
     <category lang="en">Basketball</category>
     <desc lang="en">UPCOMING - NBA (Dec 26, 2026, 10:00 PM) | https://roxiestreams.su/nba-streams-3</desc>
     <icon src="https://static.ppvservices.st/assets/thumb/159d2d8a5b3fe1a9b62ce5c6c82cea18-thumbnail.jpg" />
   </programme>
-  <programme start="20261226155915 +0000" stop="20261226185915 +0000" channel="NBA.Basketball.Dummy.us">
+  <programme start="20261226160502 +0000" stop="20261226190502 +0000" channel="roxie-basketball-new-orleans-pelicans-vs-brooklyn-nets-dec-26-2026-11-">
     <title lang="en">New Orleans Pelicans vs Brooklyn Nets</title>
     <category lang="en">Basketball</category>
     <desc lang="en">UPCOMING - NBA (Dec 26, 2026, 11:00 PM) | https://roxiestreams.su/nba-streams-4</desc>
     <icon src="https://static.ppvservices.st/assets/thumb/32be9e5c97cb2b98d89d77b94ff990b9-thumbnail.jpg" />
   </programme>
-  <programme start="20261226155915 +0000" stop="20261226185915 +0000" channel="NBA.Basketball.Dummy.us">
+  <programme start="20261226160502 +0000" stop="20261226190502 +0000" channel="roxie-basketball-toronto-raptors-vs-orlando-magic-dec-27-2026-12-00-am">
     <title lang="en">Toronto Raptors vs Orlando Magic</title>
     <category lang="en">Basketball</category>
     <desc lang="en">UPCOMING - NBA (Dec 27, 2026, 12:00 AM) | https://roxiestreams.su/nba-streams-5</desc>
     <icon src="https://static.ppvservices.st/assets/thumb/f9fee9c4692cfde17ad540a9fcfce15c-thumbnail.jpg" />
   </programme>
-  <programme start="20261226155915 +0000" stop="20261226185915 +0000" channel="NBA.Basketball.Dummy.us">
+  <programme start="20261226160502 +0000" stop="20261226190502 +0000" channel="roxie-basketball-detroit-pistons-vs-chicago-bulls-dec-27-2026-1-00-am">
     <title lang="en">Detroit Pistons vs Chicago Bulls</title>
     <category lang="en">Basketball</category>
     <desc lang="en">UPCOMING - NBA (Dec 27, 2026, 1:00 AM) | https://roxiestreams.su/nba-streams-6</desc>
     <icon src="https://static.ppvservices.st/assets/thumb/1114f8b36f22cd995cdc298fc56a44ec-thumbnail.jpg" />
   </programme>
-  <programme start="20261226155915 +0000" stop="20261226185915 +0000" channel="NBA.Basketball.Dummy.us">
+  <programme start="20261226160502 +0000" stop="20261226190502 +0000" channel="roxie-basketball-phoenix-suns-vs-dallas-mavericks-dec-27-2026-1-00-am">
     <title lang="en">Phoenix Suns vs Dallas Mavericks</title>
     <category lang="en">Basketball</category>
     <desc lang="en">UPCOMING - NBA (Dec 27, 2026, 1:00 AM) | https://roxiestreams.su/nba-streams-7</desc>
     <icon src="https://static.ppvservices.st/assets/thumb/156f1677f1c27fdf743dd1397c68fffe-thumbnail.jpg" />
   </programme>
-  <programme start="20261226155915 +0000" stop="20261226185915 +0000" channel="NBA.Basketball.Dummy.us">
+  <programme start="20261226160502 +0000" stop="20261226190502 +0000" channel="roxie-basketball-memphis-grizzlies-vs-los-angeles-clippers-dec-27-2026">
     <title lang="en">Memphis Grizzlies vs Los Angeles Clippers</title>
     <category lang="en">Basketball</category>
     <desc lang="en">UPCOMING - NBA (Dec 27, 2026, 3:30 AM) | https://roxiestreams.su/nba-streams-8</desc>
     <icon src="https://static.ppvservices.st/assets/thumb/958b537fcd11636c07133aa1bed99950-thumbnail.jpg" />
   </programme>
-  <programme start="20261226155915 +0000" stop="20261226185915 +0000" channel="PPV.EVENTS.Dummy.us">
+  <programme start="20261226160502 +0000" stop="20261226190502 +0000" channel="roxie-combat-sports-wwe-raw-dec-29-2026-1-00-am">
     <title lang="en">WWE RAW</title>
     <category lang="en">Combat Sports</category>
     <desc lang="en">UPCOMING - Fighting (Dec 29, 2026, 1:00 AM) | https://roxiestreams.su/wwe-streams</desc>
     <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" />
   </programme>
-  <programme start="20261226155915 +0000" stop="20261226185915 +0000" channel="Combat.Sports.Dummy.us">
+  <programme start="20261226160502 +0000" stop="20261226190502 +0000" channel="roxie-combat-sports-oktagon-100-jotko-vs-muradov-dec-29-2026-5-00-pm">
     <title lang="en">OKTAGON 100: Jotko vs. Muradov</title>
     <category lang="en">Combat Sports</category>
     <desc lang="en">UPCOMING - Fighting (Dec 29, 2026, 5:00 PM) | https://roxiestreams.su/ppv-streams-1</desc>
     <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" />
   </programme>
-  <programme start="20261226155915 +0000" stop="20261226185915 +0000" channel="PPV.EVENTS.Dummy.us">
+  <programme start="20261226160502 +0000" stop="20261226190502 +0000" channel="roxie-combat-sports-wwe-nxt-dec-30-2026-1-00-am">
     <title lang="en">WWE NXT</title>
     <category lang="en">Combat Sports</category>
     <desc lang="en">UPCOMING - Fighting (Dec 30, 2026, 1:00 AM) | https://roxiestreams.su/wwe-streams</desc>
     <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" />
   </programme>
-  <programme start="20261226155915 +0000" stop="20261226185915 +0000" channel="Combat.Sports.Dummy.us">
+  <programme start="20261226160502 +0000" stop="20261226190502 +0000" channel="roxie-combat-sports-aew-dec-31-2026-1-00-am">
     <title lang="en">AEW</title>
     <category lang="en">Combat Sports</category>
     <desc lang="en">UPCOMING - Fighting (Dec 31, 2026, 1:00 AM) | https://roxiestreams.su/aew</desc>
     <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" />
   </programme>
-  <programme start="20261226155915 +0000" stop="20261226185915 +0000" channel="Combat.Sports.Dummy.us">
+  <programme start="20261226160502 +0000" stop="20261226190502 +0000" channel="roxie-combat-sports-super-rizin-6-dec-31-2026-4-00-am">
     <title lang="en">Super RIZIN.6</title>
     <category lang="en">Combat Sports</category>
     <desc lang="en">UPCOMING - Fighting (Dec 31, 2026, 4:00 AM) | https://roxiestreams.su/ppv-streams-1</desc>
     <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" />
   </programme>
-  <programme start="20261226155915 +0000" stop="20261226185915 +0000" channel="Combat.Sports.Dummy.us">
+  <programme start="20261226160502 +0000" stop="20261226190502 +0000" channel="roxie-combat-sports-tna-jan-1-2027-1-00-am">
     <title lang="en">TNA</title>
     <category lang="en">Combat Sports</category>
     <desc lang="en">UPCOMING - Fighting (Jan 1, 2027, 1:00 AM) | https://roxiestreams.su/ppv-streams-1</desc>
     <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" />
   </programme>
-  <programme start="20261226155915 +0000" stop="20261226185915 +0000" channel="PPV.EVENTS.Dummy.us">
+  <programme start="20261226160502 +0000" stop="20261226190502 +0000" channel="roxie-combat-sports-wwe-smackdown-jan-2-2027-1-00-am">
     <title lang="en">WWE Smackdown</title>
     <category lang="en">Combat Sports</category>
     <desc lang="en">UPCOMING - Fighting (Jan 2, 2027, 1:00 AM) | https://roxiestreams.su/wwe-streams</desc>

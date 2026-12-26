@@ -1,75 +1,75 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_DUMMY_CHANNELS.xml.gz"
-#EXTINF:-1 tvg-id="live-1" tvg-logo="https://static.ppvservices.st/assets/thumb/fc4c2b4b1cf236662a51191b2efa5f3e-thumbnail.jpg" group-title="Basketball" live="false",[UPCOMING] Dec 26, 2026, 6:00 PM - Portland Trail Blazers vs Washington Wizards
+#EXTINF:-1 tvg-id="roxie-basketball-portland-trail-blazers-vs-washington-wizards-dec-26-2" tvg-logo="https://static.ppvservices.st/assets/thumb/fc4c2b4b1cf236662a51191b2efa5f3e-thumbnail.jpg" group-title="Basketball" live="false",[UPCOMING] Dec 26, 2026, 6:00 PM - Portland Trail Blazers vs Washington Wizards
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.su/nba-streams-1
 #EXTVLCOPT:http-origin=https://admin.formaturamaxi.com.br
 https://admin.formaturamaxi.com.br/nba.m3u8
-#EXTINF:-1 tvg-id="live-2" tvg-logo="https://static.ppvservices.st/assets/thumb/d1d7ac57f71178a1bf192fe6fca712ae-thumbnail.jpg" group-title="Basketball" live="false",[UPCOMING] Dec 26, 2026, 8:30 PM - Charlotte Hornets vs Atlanta Hawks
+#EXTINF:-1 tvg-id="roxie-basketball-charlotte-hornets-vs-atlanta-hawks-dec-26-2026-8-30-p" tvg-logo="https://static.ppvservices.st/assets/thumb/d1d7ac57f71178a1bf192fe6fca712ae-thumbnail.jpg" group-title="Basketball" live="false",[UPCOMING] Dec 26, 2026, 8:30 PM - Charlotte Hornets vs Atlanta Hawks
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.su/nba-streams-2
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
 https://admin2.formaturamaxi.com.br/nba2.m3u8
-#EXTINF:-1 tvg-id="live-3" tvg-logo="https://static.ppvservices.st/assets/thumb/159d2d8a5b3fe1a9b62ce5c6c82cea18-thumbnail.jpg" group-title="Basketball" live="false",[UPCOMING] Dec 26, 2026, 10:00 PM - Indiana Pacers vs Utah Jazz
+#EXTINF:-1 tvg-id="roxie-basketball-indiana-pacers-vs-utah-jazz-dec-26-2026-10-00-pm" tvg-logo="https://static.ppvservices.st/assets/thumb/159d2d8a5b3fe1a9b62ce5c6c82cea18-thumbnail.jpg" group-title="Basketball" live="false",[UPCOMING] Dec 26, 2026, 10:00 PM - Indiana Pacers vs Utah Jazz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.su/nba-streams-3
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
 https://admin2.formaturamaxi.com.br/nba3.m3u8
-#EXTINF:-1 tvg-id="live-4" tvg-logo="https://static.ppvservices.st/assets/thumb/32be9e5c97cb2b98d89d77b94ff990b9-thumbnail.jpg" group-title="Basketball" live="false",[UPCOMING] Dec 26, 2026, 11:00 PM - New Orleans Pelicans vs Brooklyn Nets
+#EXTINF:-1 tvg-id="roxie-basketball-new-orleans-pelicans-vs-brooklyn-nets-dec-26-2026-11-" tvg-logo="https://static.ppvservices.st/assets/thumb/32be9e5c97cb2b98d89d77b94ff990b9-thumbnail.jpg" group-title="Basketball" live="false",[UPCOMING] Dec 26, 2026, 11:00 PM - New Orleans Pelicans vs Brooklyn Nets
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.su/nba-streams-4
 #EXTVLCOPT:http-origin=https://admin.formaturamaxi.com.br
 https://admin.formaturamaxi.com.br/celtics.m3u8
-#EXTINF:-1 tvg-id="live-5" tvg-logo="https://static.ppvservices.st/assets/thumb/32be9e5c97cb2b98d89d77b94ff990b9-thumbnail.jpg" group-title="Basketball" live="false",[UPCOMING] Dec 26, 2026, 11:00 PM - New Orleans Pelicans vs Brooklyn Nets (Mirror 1)
+#EXTINF:-1 tvg-id="roxie-basketball-new-orleans-pelicans-vs-brooklyn-nets-dec-26-2026-11-" tvg-logo="https://static.ppvservices.st/assets/thumb/32be9e5c97cb2b98d89d77b94ff990b9-thumbnail.jpg" group-title="Basketball" live="false",[UPCOMING] Dec 26, 2026, 11:00 PM - New Orleans Pelicans vs Brooklyn Nets (Mirror 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.su/nba-streams-4
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
 https://admin2.formaturamaxi.com.br/nba4.m3u8
-#EXTINF:-1 tvg-id="live-6" tvg-logo="https://static.ppvservices.st/assets/thumb/f9fee9c4692cfde17ad540a9fcfce15c-thumbnail.jpg" group-title="Basketball" live="false",[UPCOMING] Dec 27, 2026, 12:00 AM - Toronto Raptors vs Orlando Magic
+#EXTINF:-1 tvg-id="roxie-basketball-toronto-raptors-vs-orlando-magic-dec-27-2026-12-00-am" tvg-logo="https://static.ppvservices.st/assets/thumb/f9fee9c4692cfde17ad540a9fcfce15c-thumbnail.jpg" group-title="Basketball" live="false",[UPCOMING] Dec 27, 2026, 12:00 AM - Toronto Raptors vs Orlando Magic
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.su/nba-streams-5
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
 https://admin2.formaturamaxi.com.br/nba5.m3u8
-#EXTINF:-1 tvg-id="live-7" tvg-logo="https://static.ppvservices.st/assets/thumb/1114f8b36f22cd995cdc298fc56a44ec-thumbnail.jpg" group-title="Basketball" live="false",[UPCOMING] Dec 27, 2026, 1:00 AM - Detroit Pistons vs Chicago Bulls
+#EXTINF:-1 tvg-id="roxie-basketball-detroit-pistons-vs-chicago-bulls-dec-27-2026-1-00-am" tvg-logo="https://static.ppvservices.st/assets/thumb/1114f8b36f22cd995cdc298fc56a44ec-thumbnail.jpg" group-title="Basketball" live="false",[UPCOMING] Dec 27, 2026, 1:00 AM - Detroit Pistons vs Chicago Bulls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.su/nba-streams-6
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
 https://admin2.formaturamaxi.com.br/nba6.m3u8
-#EXTINF:-1 tvg-id="live-8" tvg-logo="https://static.ppvservices.st/assets/thumb/156f1677f1c27fdf743dd1397c68fffe-thumbnail.jpg" group-title="Basketball" live="false",[UPCOMING] Dec 27, 2026, 1:00 AM - Phoenix Suns vs Dallas Mavericks
+#EXTINF:-1 tvg-id="roxie-basketball-phoenix-suns-vs-dallas-mavericks-dec-27-2026-1-00-am" tvg-logo="https://static.ppvservices.st/assets/thumb/156f1677f1c27fdf743dd1397c68fffe-thumbnail.jpg" group-title="Basketball" live="false",[UPCOMING] Dec 27, 2026, 1:00 AM - Phoenix Suns vs Dallas Mavericks
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.su/nba-streams-7
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
 https://admin2.formaturamaxi.com.br/nba7.m3u8
-#EXTINF:-1 tvg-id="live-9" tvg-logo="https://static.ppvservices.st/assets/thumb/958b537fcd11636c07133aa1bed99950-thumbnail.jpg" group-title="Basketball" live="false",[UPCOMING] Dec 27, 2026, 3:30 AM - Memphis Grizzlies vs Los Angeles Clippers
+#EXTINF:-1 tvg-id="roxie-basketball-memphis-grizzlies-vs-los-angeles-clippers-dec-27-2026" tvg-logo="https://static.ppvservices.st/assets/thumb/958b537fcd11636c07133aa1bed99950-thumbnail.jpg" group-title="Basketball" live="false",[UPCOMING] Dec 27, 2026, 3:30 AM - Memphis Grizzlies vs Los Angeles Clippers
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.su/nba-streams-8
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
 https://admin2.formaturamaxi.com.br/76ers.m3u8
-#EXTINF:-1 tvg-id="live-10" tvg-logo="https://static.ppvservices.st/assets/thumb/958b537fcd11636c07133aa1bed99950-thumbnail.jpg" group-title="Basketball" live="false",[UPCOMING] Dec 27, 2026, 3:30 AM - Memphis Grizzlies vs Los Angeles Clippers (Mirror 1)
+#EXTINF:-1 tvg-id="roxie-basketball-memphis-grizzlies-vs-los-angeles-clippers-dec-27-2026" tvg-logo="https://static.ppvservices.st/assets/thumb/958b537fcd11636c07133aa1bed99950-thumbnail.jpg" group-title="Basketball" live="false",[UPCOMING] Dec 27, 2026, 3:30 AM - Memphis Grizzlies vs Los Angeles Clippers (Mirror 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.su/nba-streams-8
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
 https://admin2.formaturamaxi.com.br/nba8.m3u8
-#EXTINF:-1 tvg-id="live-11" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" live="false",[UPCOMING] Dec 29, 2026, 1:00 AM - WWE RAW
+#EXTINF:-1 tvg-id="roxie-combat-sports-wwe-raw-dec-29-2026-1-00-am" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" live="false",[UPCOMING] Dec 29, 2026, 1:00 AM - WWE RAW
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.su/wwe-streams
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
 https://admin2.formaturamaxi.com.br/wwe.m3u8
-#EXTINF:-1 tvg-id="live-12" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" live="false",[UPCOMING] Dec 29, 2026, 5:00 PM - OKTAGON 100: Jotko vs. Muradov
+#EXTINF:-1 tvg-id="roxie-combat-sports-oktagon-100-jotko-vs-muradov-dec-29-2026-5-00-pm" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" live="false",[UPCOMING] Dec 29, 2026, 5:00 PM - OKTAGON 100: Jotko vs. Muradov
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.su/ppv-streams-1
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
 https://admin2.formaturamaxi.com.br/ppv.m3u8
-#EXTINF:-1 tvg-id="live-13" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" live="false",[UPCOMING] Dec 29, 2026, 5:00 PM - OKTAGON 100: Jotko vs. Muradov (Mirror 1)
+#EXTINF:-1 tvg-id="roxie-combat-sports-oktagon-100-jotko-vs-muradov-dec-29-2026-5-00-pm" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" live="false",[UPCOMING] Dec 29, 2026, 5:00 PM - OKTAGON 100: Jotko vs. Muradov (Mirror 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.su/ppv-streams-1
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
 https://admin2.formaturamaxi.com.br/ppvalt.m3u8
-#EXTINF:-1 tvg-id="live-14" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" live="false",[UPCOMING] Dec 31, 2026, 1:00 AM - AEW
+#EXTINF:-1 tvg-id="roxie-combat-sports-aew-dec-31-2026-1-00-am" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" live="false",[UPCOMING] Dec 31, 2026, 1:00 AM - AEW
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.su/aew
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
 https://admin2.formaturamaxi.com.br/aew.m3u8
-#EXTINF:-1 tvg-id="live-15" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" live="false",[UPCOMING] Dec 31, 2026, 1:00 AM - AEW (Mirror 1)
+#EXTINF:-1 tvg-id="roxie-combat-sports-aew-dec-31-2026-1-00-am" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" live="false",[UPCOMING] Dec 31, 2026, 1:00 AM - AEW (Mirror 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.su/aew
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
