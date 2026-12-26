@@ -114,7 +114,7 @@ WARMED_ORIGINS = set()
 
 def _norm_title(text: str) -> str:
     s = (text or "").lower()
-    s = re.sub(r"[(?:live|upcoming|hd|sd|4k)]", " ", s)
+    s = re.sub(r"\[(?:live|upcoming|hd|sd|4k)\]", " ", s)
     s = re.sub(r"\b(?:vs\.?|versus|at|@)\b", " ", s)
     s = re.sub(r"[^a-z0-9\s]", " ", s)
     return re.sub(r"\s+", " ", s).strip()
@@ -485,4 +485,611 @@ def check_stream(url, cookies: dict | None = None, referer: str | None = None) -
         except requests.Timeout:
             reasons.append(f"{label}:timeout")
         except requests.ConnectionError as exc:
-            reasons.append(f"{label}:conn_err
+            reasons.append(f"{label}:conn_err({type(exc).__name__})")
+        except Exception as exc:
+            reasons.append(f"{label}:err({type(exc).__name__}:{str(exc)[:60]})")
+
+    return False, " | ".join(reasons) if reasons else "unknown_failure"
+
+
+def verify_urls_parallel(
+    urls,
+    browser_ok_urls: set[str] | None = None,
+    cookies: dict | None = None,
+    referer: str | None = None,
+) -> tuple[list[str], dict[str, dict]]:
+    """
+    Returns (verified_urls, diagnostics_by_url).
+    Skips HTTP re-probing for URLs already verified in browser_ok_urls.
+    """
+    browser_ok_urls = browser_ok_urls or set()
+    unique = []
+    seen = set()
+    for u in urls:
+        u = (u or "").strip()
+        if not u or u in seen:
+            continue
+        seen.add(u)
+        unique.append(u)
+
+    diagnostics: dict[str, dict] = {}
+    if not unique:
+        return [], diagnostics
+
+    alive = set()
+    to_probe = []
+
+    for u in unique:
+        if u in browser_ok_urls:
+            alive.add(u)
+            diagnostics[u] = {"status": "verified", "method": "playwright", "reason": "browser_manifest_ok"}
+        else:
+            to_probe.append(u)
+
+    if to_probe:
+        with ThreadPoolExecutor(max_workers=min(VERIFY_WORKERS, len(to_probe))) as pool:
+            futs = {pool.submit(check_stream, u, cookies, referer): u for u in to_probe}
+            for fut in as_completed(futs):
+                u = futs[fut]
+                try:
+                    ok, reason = fut.result()
+                except Exception as exc:
+                    ok, reason = False, f"worker_err:{type(exc).__name__}"
+                if ok:
+                    alive.add(u)
+                    diagnostics[u] = {"status": "verified", "method": "http", "reason": reason}
+                else:
+                    diagnostics[u] = {"status": "failed", "method": "http", "reason": reason}
+
+    ordered = sorted(alive, key=lambda u: (1 if ".mpd" in u.lower() else 0, u))
+    return ordered, diagnostics
+
+
+# ---------------------------------------------------------------------------
+# Scraping & Extraction
+# ---------------------------------------------------------------------------
+
+def is_live(row_soup):
+    tds = row_soup.find_all("td")
+    if len(tds) >= 3 and "LIVE" in tds[2].get_text(strip=True).upper():
+        return True
+    row_text = row_soup.get_text(" ", strip=True).upper()
+    return "LIVE" in row_text and "UPCOMING" not in row_text
+
+
+def fetch_domains(domains_txt_url, page_url):
+    r = fetch(domains_txt_url, referer=page_url)
+    if not r:
+        return []
+    return [
+        d.strip()
+        for d in r.text.splitlines()
+        if d.strip() and "." in d and " " not in d and "<" not in d
+    ]
+
+
+def build_stream_urls(subdomain, domains, stream_path):
+    path = stream_path.lstrip("/")
+    urls = [f"https://{subdomain}.{domain}/{path}" for domain in domains]
+    if not urls:
+        urls.append(f"https://{subdomain}.shadow-ran.online/{path}")
+    return urls
+
+
+def parse_category_html(html_text, page_url, cat_path, cat_label):
+    cat_slug = cat_path.strip("/").lower()
+    if cat_slug not in ALLOWED_CAT_SLUGS:
+        return []
+
+    epg_id, group = get_cat_info(cat_slug)
+    soup = BeautifulSoup(html_text, "html.parser")
+    table = soup.find("table", id="eventsTable") or soup.select_one("table.schedule-table")
+    if table is None:
+        return []
+
+    tbody = table.find("tbody")
+    rows = tbody.find_all("tr") if tbody else table.find_all("tr")[1:]
+
+    events = []
+    seen = set()
+    for row in rows:
+        cells = row.find_all("td")
+        if not cells:
+            continue
+        a_tag = cells[0].find("a")
+        if not a_tag:
+            continue
+        title = a_tag.get_text(" ", strip=True)
+        href = (a_tag.get("href") or "").strip()
+        if not href or not title or href == "#" or href.lower().startswith("javascript:"):
+            continue
+
+        start_time = cells[1].get_text(" ", strip=True) if len(cells) > 1 else "N/A"
+        key = (title.lower(), start_time.lower())
+        if key in seen:
+            continue
+        seen.add(key)
+
+        event_epg = get_sport_epg(href, epg_id)
+        event_group = "Combat Sports" if cat_slug == "fighting" else group
+        if event_group not in ALLOWED_GROUPS:
+            continue
+
+        events.append({
+            "category":           cat_label,
+            "cat_slug":           cat_slug,
+            "title":              title,
+            "href":               href,
+            "stream_url":         urljoin(page_url, href),
+            "start_time":         start_time,
+            "is_live":            is_live(row),
+            "epg_id":             event_epg,
+            "group":              event_group,
+            "tvg_logo":           "",
+            "streams":            [],
+            "stream_diagnostics": {},
+        })
+    return events
+
+
+def scrape_category_page(cat_path, cat_label):
+    for base in candidate_bases():
+        cat_url = urljoin(base + "/", cat_path.lstrip("/"))
+        log.info(f"── Category: {cat_label}  →  {cat_url}")
+        resp = fetch(cat_url, referer=base + "/")
+        if resp is None:
+            continue
+        events = parse_category_html(resp.text, resp.url or cat_url, cat_path, cat_label)
+        if events:
+            log.info(f"  Found {len(events)} event(s) [requests]")
+            return events
+    return []
+
+
+def scrape_categories_playwright(page_obj, missing_categories):
+    results = {}
+    for cat_path, cat_label in missing_categories:
+        events = []
+        for base in candidate_bases():
+            cat_url = urljoin(base + "/", cat_path.lstrip("/"))
+            log.info(f"── Category (PW): {cat_label}  →  {cat_url}")
+            try:
+                resp = page_obj.goto(cat_url, wait_until="domcontentloaded", timeout=25000)
+                page_obj.wait_for_timeout(1500)
+                status = resp.status if resp else 0
+                if status not in (200, 304):
+                    log.warning(f"  PW category HTTP {status} on {cat_url}")
+                    continue
+                events = parse_category_html(page_obj.content(), page_obj.url or cat_url, cat_path, cat_label)
+                if events:
+                    log.info(f"  Found {len(events)} event(s) [playwright]")
+                    break
+            except Exception as e:
+                log.warning(f"  PW fetch failed [{cat_url}]: {e}")
+        results[cat_path] = events
+    return results
+
+
+def extract_streams_static(page_url):
+    r = fetch(page_url)
+    if not r:
+        return []
+
+    soup = BeautifulSoup(r.text, "html.parser")
+    scripts_text = decode_embedded(
+        "\n".join(s.get_text() for s in soup.find_all("script") if s.get_text())
+    )
+
+    candidates = set(MANIFEST_REGEX.findall(scripts_text))
+    domains_txt_match = DOMAINS_TXT_REGEX.search(scripts_text)
+    subdomain_match = SUBDOMAIN_REGEX.search(scripts_text)
+    subdomain = subdomain_match.group(1) if subdomain_match else "stream"
+
+    stream_paths = []
+    for sp, sub_arg in STREAM_PATH_REGEX.findall(scripts_text):
+        sub_use = (sub_arg or subdomain or "admin").strip()
+        stream_paths.append((sp, sub_use))
+
+    if domains_txt_match and stream_paths:
+        domains_txt_url = urljoin(r.url or page_url, domains_txt_match.group(1))
+        domains = fetch_domains(domains_txt_url, r.url or page_url)
+        for sp, sub_use in stream_paths:
+            candidates.update(build_stream_urls(sub_use, domains, sp))
+
+    return list(candidates)
+
+
+def click_stream_switchers(page_obj):
+    selectors = [
+        "button:has-text('Stream')",
+        "[onclick*='playIframePlayer']",
+        "[onclick*='switchStream']",
+        "[data-stream]",
+    ]
+    for sel in selectors:
+        try:
+            loc = page_obj.locator(sel)
+            count = min(loc.count(), 6)
+            for i in range(count):
+                try:
+                    loc.nth(i).click(timeout=1200)
+                    page_obj.wait_for_timeout(1000)
+                except Exception:
+                    continue
+        except Exception:
+            continue
+
+
+def extract_streams_playwright_domains(page_obj, page_url):
+    captured_urls = set()
+    browser_ok_urls = set()
+    browser_fail_reasons: dict[str, str] = {}
+    captured_domains = []
+    captured_keys = {}
+    captured_meta = {"subdomain": None, "stream_paths": []}
+
+    def on_request(request):
+        u = unescape_js_urls(request.url)
+        if ".m3u8" in u.lower() or ".mpd" in u.lower():
+            captured_urls.update(MANIFEST_REGEX.findall(u))
+
+    def on_response(response):
+        u = unescape_js_urls(response.url)
+        low = u.lower()
+        if re.search(r"domains[^/]*\.txt", u, re.I):
+            try:
+                for line in response.text().splitlines():
+                    d = line.strip()
+                    if d and d not in captured_domains:
+                        captured_domains.append(d)
+            except Exception:
+                pass
+
+        if ".m3u8" in low or ".mpd" in low:
+            found = MANIFEST_REGEX.findall(u) or ([u] if (".m3u8" in low or ".mpd" in low) else [])
+            captured_urls.update(found)
+            if response.status in (200, 206):
+                try:
+                    body = response.text()
+                    ok, detail = looks_like_manifest(body, u)
+                    if ok:
+                        browser_ok_urls.add(u)
+                    else:
+                        browser_fail_reasons[u] = f"pw_body:{detail}"
+                except Exception as exc:
+                    browser_fail_reasons[u] = f"pw_read_err:{type(exc).__name__}"
+            else:
+                browser_fail_reasons[u] = f"pw_http_{response.status}"
+
+        ctype = (response.headers.get("content-type") or "").lower()
+        if any(ct in ctype for ct in ("text/html", "javascript", "json", "mpegurl", "dash+xml")):
+            try:
+                body = decode_embedded(response.text())
+                captured_urls.update(MANIFEST_REGEX.findall(body))
+                captured_keys.update(extract_clearkeys(body))
+                sd = SUBDOMAIN_REGEX.search(body)
+                if sd and not captured_meta["subdomain"]:
+                    captured_meta["subdomain"] = sd.group(1)
+                for sp, sub_arg in STREAM_PATH_REGEX.findall(body):
+                    entry = (sp, (sub_arg or "").strip())
+                    if entry not in captured_meta["stream_paths"]:
+                        captured_meta["stream_paths"].append(entry)
+            except Exception:
+                pass
+
+    page_obj.on("request", on_request)
+    page_obj.on("response", on_response)
+
+    log.info(f"    [playwright] {page_url}")
+    try:
+        page_obj.goto(page_url, wait_until="domcontentloaded", timeout=25000)
+    except PWTimeout:
+        log.warning(f"    Timeout: {page_url}")
+    except Exception as e:
+        log.warning(f"    Nav error: {e}")
+
+    try:
+        page_obj.wait_for_load_state("networkidle", timeout=10000)
+    except PWTimeout:
+        pass
+    time.sleep(2)
+
+    click_stream_switchers(page_obj)
+
+    try:
+        page_source = decode_embedded(page_obj.content())
+        captured_urls.update(MANIFEST_REGEX.findall(page_source))
+        captured_keys.update(extract_clearkeys(page_source))
+        sd = SUBDOMAIN_REGEX.search(page_source)
+        if sd and not captured_meta["subdomain"]:
+            captured_meta["subdomain"] = sd.group(1)
+        for sp, sub_arg in STREAM_PATH_REGEX.findall(page_source):
+            entry = (sp, (sub_arg or "").strip())
+            if entry not in captured_meta["stream_paths"]:
+                captured_meta["stream_paths"].append(entry)
+    except Exception:
+        pass
+
+    def scan_frames(frames):
+        for frame in frames:
+            try:
+                f_html = decode_embedded(frame.content())
+                captured_urls.update(MANIFEST_REGEX.findall(f_html))
+                captured_keys.update(extract_clearkeys(f_html))
+            except Exception:
+                pass
+            scan_frames(frame.child_frames)
+
+    scan_frames(page_obj.main_frame.child_frames)
+
+    try:
+        page_obj.remove_listener("request", on_request)
+        page_obj.remove_listener("response", on_response)
+    except Exception:
+        pass
+
+    synthetic = []
+    if captured_domains and captured_meta["stream_paths"]:
+        for sp, sub_arg in captured_meta["stream_paths"]:
+            sub_use = sub_arg or captured_meta["subdomain"] or "admin"
+            synthetic.extend(build_stream_urls(sub_use, captured_domains, sp))
+
+    return (
+        list(captured_urls | set(synthetic)),
+        browser_ok_urls,
+        browser_fail_reasons,
+        captured_keys,
+    )
+
+
+def main():
+    sidecar_keys = load_sidecar_keys(KEYS_SIDECAR)
+    ppv_logos = fetch_ppv_logos()
+    all_events = []
+    missing_categories = []
+
+    if USE_REQUESTS:
+        for cat_path, cat_label in CATEGORIES:
+            evs = scrape_category_page(cat_path, cat_label)
+            if evs:
+                all_events.extend(evs)
+            else:
+                missing_categories.append((cat_path, cat_label))
+    else:
+        missing_categories = list(CATEGORIES)
+
+    block_re = re.compile(
+        r"(doubleclick\.net|googlesyndication|google-analytics|googletagmanager|facebook\.net|adservice|amazon-adsystem|outbrain|taboola|\.(?:png|jpe?g|gif|svg|webp|woff2?|ttf))",
+        re.IGNORECASE,
+    )
+
+    stream_cache = {}
+    keys_cache = {}
+    diag_cache = {}
+
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch(
+            headless=True,
+            args=[
+                "--no-sandbox",
+                "--disable-dev-shm-usage",
+                "--disable-blink-features=AutomationControlled",
+            ],
+        )
+        context = browser.new_context(
+            user_agent=UA,
+            viewport={"width": 1280, "height": 720},
+            ignore_https_errors=True,
+        )
+        context.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined});")
+        context.route(
+            "**/*",
+            lambda route: route.abort() if block_re.search(route.request.url) else route.continue_(),
+        )
+        page = context.new_page()
+
+        if missing_categories:
+            pw_cats = scrape_categories_playwright(page, missing_categories)
+            for cat_path, _cat_label in missing_categories:
+                all_events.extend(pw_cats.get(cat_path, []))
+
+        all_events = [
+            ev for ev in all_events
+            if ev.get("group") in ALLOWED_GROUPS and ev.get("cat_slug") in ALLOWED_CAT_SLUGS
+        ]
+        log.info(f"\nTotal filtered events (Basketball & Combat Sports): {len(all_events)}")
+
+        if not all_events:
+            browser.close()
+            if os.path.exists(OUTPUT_M3U) and os.path.getsize(OUTPUT_M3U) > 32:
+                log.warning(f"0 events fetched; keeping existing {OUTPUT_M3U}")
+                return
+
+        pw_cookies = {}
+
+        for event in all_events:
+            url = event["stream_url"]
+            if url in stream_cache:
+                event["streams"] = stream_cache[url]
+                event["keys_map"] = keys_cache.get(url, {})
+                event["stream_diagnostics"] = diag_cache.get(url, {})
+                continue
+
+            log.info(f"\n  ▶ {event['title']} ({'LIVE' if event['is_live'] else 'UPCOMING'})")
+            static_urls = set(extract_streams_static(url)) if USE_REQUESTS else set()
+            pw_urls, pw_ok, pw_fail_reasons, pw_keys = extract_streams_playwright_domains(page, url)
+            raw = set(static_urls) | set(pw_urls)
+
+            for c in context.cookies():
+                if c.get("name") and c.get("value"):
+                    pw_cookies[c["name"]] = c["value"]
+
+            if event["is_live"]:
+                verified, diag_map = verify_urls_parallel(
+                    raw,
+                    browser_ok_urls=pw_ok,
+                    cookies=pw_cookies,
+                    referer=url,
+                )
+                for u, info in diag_map.items():
+                    info["source"] = (
+                        "both" if (u in static_urls and u in pw_urls)
+                        else ("playwright" if u in pw_urls else "static")
+                    )
+                    if info["status"] == "failed" and u in pw_fail_reasons:
+                        info["reason"] = f"{pw_fail_reasons[u]} | {info['reason']}"
+
+                log.info(f"    Live verified: {len(verified)}/{len(raw)} candidates")
+                for u, info in diag_map.items():
+                    if info["status"] == "failed":
+                        log.warning(f"      ✖ Failed [{u}] -> {info['reason']}")
+            else:
+                verified = sorted(raw, key=lambda u: (1 if ".mpd" in u.lower() else 0, u))
+                diag_map = {
+                    u: {
+                        "status": "unverified_upcoming",
+                        "method": "none",
+                        "reason": "upcoming_event_not_live_probed",
+                        "source": (
+                            "both" if (u in static_urls and u in pw_urls)
+                            else ("playwright" if u in pw_urls else "static")
+                        ),
+                    }
+                    for u in verified
+                }
+
+            stream_cache[url] = verified
+            keys_cache[url] = pw_keys
+            diag_cache[url] = diag_map
+            event["streams"] = verified
+            event["keys_map"] = pw_keys
+            event["stream_diagnostics"] = diag_map
+
+        browser.close()
+
+    playlist_lines = [f'#EXTM3U x-tvg-url="{EPG_URL}"']
+    seen_streams = set()
+    seen_queued_mpds = set()
+    title_counter = {}
+    missing_key_mpds = []
+    playable_count = 0
+    live_tvg_counter = 0
+
+    def next_live_tvg_id() -> str:
+        nonlocal live_tvg_counter
+        live_tvg_counter += 1
+        return f"live-{live_tvg_counter}"
+
+    for event in all_events:
+        if event.get("group") not in ALLOWED_GROUPS:
+            continue
+
+        tag = "[LIVE]" if event["is_live"] else "[UPCOMING]"
+        tvg_logo = match_event_logo(event["title"], ppv_logos, event.get("group", ""))
+        event["tvg_logo"] = tvg_logo
+        logo_attr = f' tvg-logo="{tvg_logo}"' if tvg_logo else ""
+        playable_links = []
+
+        for link in event["streams"]:
+            if link in seen_streams:
+                continue
+            if ".mpd" in link.lower():
+                sidecar_match, match_method = lookup_sidecar_keys(link, sidecar_keys)
+                inline_keys = event.get("keys_map") or {}
+                keys = sidecar_match or inline_keys
+                key_source = f"sidecar:{match_method}" if sidecar_match else ("inline_page" if inline_keys else "none")
+
+                if event.get("stream_diagnostics", {}).get(link):
+                    event["stream_diagnostics"][link]["key_source"] = key_source
+                    event["stream_diagnostics"][link]["has_clearkey"] = bool(keys)
+
+                if not keys:
+                    q_key = (link, event["stream_url"])
+                    if q_key not in seen_queued_mpds:
+                        seen_queued_mpds.add(q_key)
+                        diag_entry = event.get("stream_diagnostics", {}).get(link, {})
+                        missing_key_mpds.append({
+                            "category": event["category"],
+                            "title": event["title"],
+                            "start_time": event["start_time"],
+                            "is_live": event["is_live"],
+                            "referer": event["stream_url"],
+                            "mpd": link,
+                            "verification_reason": diag_entry.get("reason", "unknown"),
+                            "inline_keys_found": len(inline_keys),
+                        })
+                    continue
+                playable_links.append((link, keys, key_source))
+            else:
+                playable_links.append((link, {}, "none"))
+
+        if not playable_links:
+            if not event["is_live"] and INCLUDE_UPCOMING_PLACEHOLDERS:
+                safe_title = f"{tag} {event['start_time']} - {event['title']}"
+                tvg_id = next_live_tvg_id()
+                playlist_lines.append(
+                    f'#EXTINF:-1 tvg-id="{tvg_id}"{logo_attr} '
+                    f'group-title="{event["group"]}" live="false",{safe_title}'
+                )
+                playlist_lines.append(event["stream_url"])
+            continue
+
+        for link, keys, _key_source in playable_links:
+            base_title = f"{tag} {event['start_time']} - {event['title']}"
+            title_counter[base_title] = title_counter.get(base_title, 0) + 1
+            count = title_counter[base_title]
+            display = base_title if count == 1 else f"{base_title} (Mirror {count - 1})"
+            live_attr = "true" if event["is_live"] else "false"
+            tvg_id = next_live_tvg_id()
+
+            playlist_lines.append(
+                f'#EXTINF:-1 tvg-id="{tvg_id}"{logo_attr} '
+                f'group-title="{event["group"]}" live="{live_attr}",{display}'
+            )
+
+            hdrs = stream_headers_for(link, referer=event["stream_url"])
+            playlist_lines.append(f"#EXTVLCOPT:http-user-agent={hdrs['User-Agent']}")
+            playlist_lines.append(f"#EXTVLCOPT:http-referer={hdrs['Referer']}")
+            playlist_lines.append(f"#EXTVLCOPT:http-origin={hdrs['Origin']}")
+
+            if ".mpd" in link.lower() and keys:
+                lic = format_clearkey_license(keys)
+                if lic:
+                    playlist_lines.append("#KODIPROP:inputstream.adaptive.license_type=clearkey")
+                    playlist_lines.append(f"#KODIPROP:inputstream.adaptive.license_key={lic}")
+
+            playlist_lines.append(link)
+            seen_streams.add(link)
+            playable_count += 1
+
+    atomic_write(OUTPUT_M3U, "\n".join(playlist_lines) + "\n")
+    atomic_write(OUTPUT_MPD_QUEUE, json.dumps(missing_key_mpds, indent=2, ensure_ascii=False))
+
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    json_output = [
+        {
+            "category":           ev["category"],
+            "title":              ev["title"],
+            "start_time":         ev["start_time"],
+            "is_live":            ev["is_live"],
+            "stream_page":        ev["stream_url"],
+            "group":              ev["group"],
+            "epg_id":             ev["epg_id"],
+            "tvg_logo":           ev.get("tvg_logo", ""),
+            "streams":            ev["streams"],
+            "stream_diagnostics": ev.get("stream_diagnostics", {}),
+            "scraped_at":         now,
+        }
+        for ev in all_events
+        if ev.get("group") in ALLOWED_GROUPS
+    ]
+    atomic_write(OUTPUT_JSON, json.dumps(json_output, indent=2, ensure_ascii=False))
+
+    log.info(
+        f"Saved {OUTPUT_M3U} ({playable_count} playable entries, {len(missing_key_mpds)} keyless MPD queued) "
+        f"and {OUTPUT_JSON}"
+    )
+
+
+if __name__ == "__main__":
+    main()
