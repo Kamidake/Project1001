@@ -7,7 +7,7 @@
     "stream_page": "https://roxiestreams.su/nba-streams-1",
     "group": "Basketball",
     "epg_id": "NBA.Basketball.Dummy.us",
-    "tvg_id": "roxie-basketball-portland-trail-blazers-vs-washington-wizards-dec-26-2",
+    "tvg_id": "live-1",
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/fc4c2b4b1cf236662a51191b2efa5f3e-thumbnail.jpg",
     "logo_source": "ppv",
     "streams": [
@@ -21,7 +21,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T16:05:02Z"
+    "scraped_at": "2026-12-26T16:14:01Z"
   },
   {
     "category": "NBA",
@@ -31,7 +31,7 @@
     "stream_page": "https://roxiestreams.su/nba-streams-2",
     "group": "Basketball",
     "epg_id": "NBA.Basketball.Dummy.us",
-    "tvg_id": "roxie-basketball-charlotte-hornets-vs-atlanta-hawks-dec-26-2026-8-30-p",
+    "tvg_id": "live-2",
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/d1d7ac57f71178a1bf192fe6fca712ae-thumbnail.jpg",
     "logo_source": "ppv",
     "streams": [
@@ -45,7 +45,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T16:05:02Z"
+    "scraped_at": "2026-12-26T16:14:01Z"
   },
   {
     "category": "NBA",
@@ -55,20 +55,13 @@
     "stream_page": "https://roxiestreams.su/nba-streams-3",
     "group": "Basketball",
     "epg_id": "NBA.Basketball.Dummy.us",
-    "tvg_id": "roxie-basketball-indiana-pacers-vs-utah-jazz-dec-26-2026-10-00-pm",
+    "tvg_id": "live-3",
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/159d2d8a5b3fe1a9b62ce5c6c82cea18-thumbnail.jpg",
     "logo_source": "ppv",
     "streams": [
-      "https://admin2.formaturamaxi.com.br/nba2.m3u8",
       "https://admin2.formaturamaxi.com.br/nba3.m3u8"
     ],
     "stream_diagnostics": {
-      "https://admin2.formaturamaxi.com.br/nba2.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
-        "source": "playwright"
-      },
       "https://admin2.formaturamaxi.com.br/nba3.m3u8": {
         "status": "unverified_upcoming",
         "method": "none",
@@ -76,7 +69,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T16:05:02Z"
+    "scraped_at": "2026-12-26T16:14:01Z"
   },
   {
     "category": "NBA",
@@ -86,7 +79,7 @@
     "stream_page": "https://roxiestreams.su/nba-streams-4",
     "group": "Basketball",
     "epg_id": "NBA.Basketball.Dummy.us",
-    "tvg_id": "roxie-basketball-new-orleans-pelicans-vs-brooklyn-nets-dec-26-2026-11-",
+    "tvg_id": "live-4",
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/32be9e5c97cb2b98d89d77b94ff990b9-thumbnail.jpg",
     "logo_source": "ppv",
     "streams": [
@@ -107,7 +100,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T16:05:02Z"
+    "scraped_at": "2026-12-26T16:14:01Z"
   },
   {
     "category": "NBA",
@@ -117,27 +110,13 @@
     "stream_page": "https://roxiestreams.su/nba-streams-5",
     "group": "Basketball",
     "epg_id": "NBA.Basketball.Dummy.us",
-    "tvg_id": "roxie-basketball-toronto-raptors-vs-orlando-magic-dec-27-2026-12-00-am",
+    "tvg_id": "live-5",
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/f9fee9c4692cfde17ad540a9fcfce15c-thumbnail.jpg",
     "logo_source": "ppv",
     "streams": [
-      "https://admin.formaturamaxi.com.br/celtics.m3u8",
-      "https://admin2.formaturamaxi.com.br/nba4.m3u8",
       "https://admin2.formaturamaxi.com.br/nba5.m3u8"
     ],
     "stream_diagnostics": {
-      "https://admin.formaturamaxi.com.br/celtics.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
-        "source": "playwright"
-      },
-      "https://admin2.formaturamaxi.com.br/nba4.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
-        "source": "playwright"
-      },
       "https://admin2.formaturamaxi.com.br/nba5.m3u8": {
         "status": "unverified_upcoming",
         "method": "none",
@@ -145,7 +124,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T16:05:02Z"
+    "scraped_at": "2026-12-26T16:14:01Z"
   },
   {
     "category": "NBA",
@@ -155,7 +134,7 @@
     "stream_page": "https://roxiestreams.su/nba-streams-6",
     "group": "Basketball",
     "epg_id": "NBA.Basketball.Dummy.us",
-    "tvg_id": "roxie-basketball-detroit-pistons-vs-chicago-bulls-dec-27-2026-1-00-am",
+    "tvg_id": "live-6",
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/1114f8b36f22cd995cdc298fc56a44ec-thumbnail.jpg",
     "logo_source": "ppv",
     "streams": [
@@ -169,7 +148,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T16:05:02Z"
+    "scraped_at": "2026-12-26T16:14:01Z"
   },
   {
     "category": "NBA",
@@ -179,7 +158,7 @@
     "stream_page": "https://roxiestreams.su/nba-streams-7",
     "group": "Basketball",
     "epg_id": "NBA.Basketball.Dummy.us",
-    "tvg_id": "roxie-basketball-phoenix-suns-vs-dallas-mavericks-dec-27-2026-1-00-am",
+    "tvg_id": "live-7",
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/156f1677f1c27fdf743dd1397c68fffe-thumbnail.jpg",
     "logo_source": "ppv",
     "streams": [
@@ -193,7 +172,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T16:05:02Z"
+    "scraped_at": "2026-12-26T16:14:01Z"
   },
   {
     "category": "NBA",
@@ -203,7 +182,7 @@
     "stream_page": "https://roxiestreams.su/nba-streams-8",
     "group": "Basketball",
     "epg_id": "NBA.Basketball.Dummy.us",
-    "tvg_id": "roxie-basketball-memphis-grizzlies-vs-los-angeles-clippers-dec-27-2026",
+    "tvg_id": "live-8",
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/958b537fcd11636c07133aa1bed99950-thumbnail.jpg",
     "logo_source": "ppv",
     "streams": [
@@ -224,7 +203,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T16:05:02Z"
+    "scraped_at": "2026-12-26T16:14:01Z"
   },
   {
     "category": "Fighting",
@@ -234,7 +213,7 @@
     "stream_page": "https://roxiestreams.su/wwe-streams",
     "group": "Combat Sports",
     "epg_id": "PPV.EVENTS.Dummy.us",
-    "tvg_id": "roxie-combat-sports-wwe-raw-dec-29-2026-1-00-am",
+    "tvg_id": "live-9",
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
     "streams": [
@@ -248,7 +227,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T16:05:02Z"
+    "scraped_at": "2026-12-26T16:14:01Z"
   },
   {
     "category": "Fighting",
@@ -258,7 +237,7 @@
     "stream_page": "https://roxiestreams.su/ppv-streams-1",
     "group": "Combat Sports",
     "epg_id": "Combat.Sports.Dummy.us",
-    "tvg_id": "roxie-combat-sports-oktagon-100-jotko-vs-muradov-dec-29-2026-5-00-pm",
+    "tvg_id": "live-10",
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
     "streams": [
@@ -279,7 +258,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T16:05:02Z"
+    "scraped_at": "2026-12-26T16:14:01Z"
   },
   {
     "category": "Fighting",
@@ -289,7 +268,7 @@
     "stream_page": "https://roxiestreams.su/wwe-streams",
     "group": "Combat Sports",
     "epg_id": "PPV.EVENTS.Dummy.us",
-    "tvg_id": "roxie-combat-sports-wwe-nxt-dec-30-2026-1-00-am",
+    "tvg_id": "live-11",
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
     "streams": [
@@ -303,7 +282,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T16:05:02Z"
+    "scraped_at": "2026-12-26T16:14:01Z"
   },
   {
     "category": "Fighting",
@@ -313,7 +292,7 @@
     "stream_page": "https://roxiestreams.su/aew",
     "group": "Combat Sports",
     "epg_id": "Combat.Sports.Dummy.us",
-    "tvg_id": "roxie-combat-sports-aew-dec-31-2026-1-00-am",
+    "tvg_id": "live-12",
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
     "streams": [
@@ -334,7 +313,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T16:05:02Z"
+    "scraped_at": "2026-12-26T16:14:01Z"
   },
   {
     "category": "Fighting",
@@ -344,7 +323,7 @@
     "stream_page": "https://roxiestreams.su/ppv-streams-1",
     "group": "Combat Sports",
     "epg_id": "Combat.Sports.Dummy.us",
-    "tvg_id": "roxie-combat-sports-super-rizin-6-dec-31-2026-4-00-am",
+    "tvg_id": "live-13",
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
     "streams": [
@@ -365,7 +344,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T16:05:02Z"
+    "scraped_at": "2026-12-26T16:14:01Z"
   },
   {
     "category": "Fighting",
@@ -375,7 +354,7 @@
     "stream_page": "https://roxiestreams.su/ppv-streams-1",
     "group": "Combat Sports",
     "epg_id": "Combat.Sports.Dummy.us",
-    "tvg_id": "roxie-combat-sports-tna-jan-1-2027-1-00-am",
+    "tvg_id": "live-14",
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
     "streams": [
@@ -396,7 +375,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T16:05:02Z"
+    "scraped_at": "2026-12-26T16:14:01Z"
   },
   {
     "category": "Fighting",
@@ -406,7 +385,7 @@
     "stream_page": "https://roxiestreams.su/wwe-streams",
     "group": "Combat Sports",
     "epg_id": "PPV.EVENTS.Dummy.us",
-    "tvg_id": "roxie-combat-sports-wwe-smackdown-jan-2-2027-1-00-am",
+    "tvg_id": "live-15",
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
     "streams": [
@@ -420,6 +399,6 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T16:05:02Z"
+    "scraped_at": "2026-12-26T16:14:01Z"
   }
 ]
