@@ -15,10 +15,10 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.11'
           cache: 'pip'
@@ -27,10 +27,7 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          python -m pip install requests
-          python -m pip install beautifulsoup4
-          python -m pip install playwright
-          python -m pip install lxml
+          python -m pip install requests beautifulsoup4 playwright lxml
 
       # ── Install Playwright browsers ───────────────────────────────────
       - name: Install Playwright browsers
@@ -46,17 +43,19 @@ jobs:
           python -c "import bs4; print('beautifulsoup4 OK')"
           python -c "import playwright; print('playwright OK')"
 
-      # ── Run the scraper ───────────────────────────────────────────────
+      # ── Syntax check & run the scraper ────────────────────────────────
       - name: Run scraper
         run: |
+          python -m py_compile main.py
           python main.py
 
       # ── Commit and push output files ──────────────────────────────────
       - name: Commit and push results
         run: |
           git config --local user.email "action@github.com"
-          git config --local user.name  "GitHub Action"
-          git add playlist.m3u
-          git add Roxiestreams_schedule.json
+          git config --local user.name "GitHub Action"
+          git add playlist.m3u Roxiestreams_schedule.json
+          if [ -f mpd_needs_keys.json ]; then git add mpd_needs_keys.json; fi
           git diff --staged --quiet || git commit -m "Update streams - $(date -u '+%Y-%m-%d %H:%M UTC')"
+          git pull --rebase --autostash origin HEAD
           git push
