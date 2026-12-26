@@ -42,36 +42,29 @@ OUTPUT_JSON = os.getenv("OUTPUT_JSON", "Roxiestreams_schedule.json")
 OUTPUT_MPD_QUEUE = os.getenv("OUTPUT_MPD_QUEUE", "mpd_needs_keys.json")
 KEYS_SIDECAR = os.getenv("KEYS_SIDECAR", "clearkey_overrides.json")
 USE_REQUESTS = os.getenv("USE_REQUESTS", "0") == "1"
+INCLUDE_UPCOMING_PLACEHOLDERS = os.getenv("INCLUDE_UPCOMING_PLACEHOLDERS", "0") == "1"
 VERIFY_WORKERS = 16
 
+ALLOWED_GROUPS = {"Basketball", "Combat Sports"}
+ALLOWED_CAT_SLUGS = {"nba", "fighting"}
+
 CATEGORIES = [
-    ("/soccer",      "Soccer"),
-    ("/mlb",         "MLB"),
-    ("/nba",         "NBA"),
-    ("/nfl",         "NFL"),
-    ("/nhl",         "NHL"),
-    ("/fighting",    "Fighting"),
-    ("/motorsports", "Motorsports"),
+    ("/nba",      "NBA"),
+    ("/fighting", "Fighting"),
 ]
 
 TV_INFO = {
-    "soccer":      ("Soccer.Dummy.us",         "Soccer"),
-    "mlb":         ("MLB.Baseball.Dummy.us",   "Baseball"),
-    "nba":         ("NBA.Basketball.Dummy.us", "Basketball"),
-    "nfl":         ("Football.Dummy.us",       "Football"),
-    "nhl":         ("NHL.Hockey.Dummy.us",     "Hockey"),
-    "fighting":    ("Combat.Sports.Dummy.us",  "Combat Sports"),
-    "motorsports": ("Racing.Dummy.us",         "Motorsports"),
+    "nba":      ("NBA.Basketball.Dummy.us", "Basketball"),
+    "fighting": ("Combat.Sports.Dummy.us",  "Combat Sports"),
 }
 
 SPORT_EPG = {
-    "f1": "Racing.Dummy.us", "motogp": "Racing.Dummy.us",
-    "mxgp": "Racing.Dummy.us", "indycar": "Racing.Dummy.us",
-    "nascar": "Racing.Dummy.us", "ufc": "UFC.Fight.Pass.Dummy.us",
-    "boxing": "Combat.Sports.Dummy.us", "wwe": "PPV.EVENTS.Dummy.us",
+    "ufc":    "UFC.Fight.Pass.Dummy.us",
+    "boxing": "Combat.Sports.Dummy.us",
+    "wwe":    "PPV.EVENTS.Dummy.us",
 }
 
-DEFAULT_GROUP = "General Sports"
+DEFAULT_GROUP = "Basketball"
 DEFAULT_EPG   = "Sports.Rox.us"
 
 MANIFEST_REGEX = re.compile(
@@ -140,13 +133,18 @@ def atomic_write(filepath: str, content: str):
     os.replace(tmp, filepath)
 
 
+def unescape_js_urls(text: str) -> str:
+    return text.replace("\\/", "/")
+
+
 def decode_embedded(text: str) -> str:
-    chunks = [text]
-    for b64 in re.findall(r'atob\(\s*[\'"]([A-Za-z0-9+/=]{16,})[\'"]\s*\)', text):
+    cleaned = unescape_js_urls(text)
+    chunks = [cleaned]
+    for b64 in re.findall(r'atob\(\s*[\'"]([A-Za-z0-9+/=]{16,})[\'"]\s*\)', cleaned):
         try:
             decoded = base64.b64decode(b64).decode("utf-8", errors="ignore")
             if decoded:
-                chunks.append(decoded)
+                chunks.append(unescape_js_urls(decoded))
         except Exception:
             continue
     return "\n".join(chunks)
@@ -155,6 +153,11 @@ def decode_embedded(text: str) -> str:
 def normalize_hex_key(raw: str) -> str:
     cleaned = re.sub(r"[^0-9a-fA-F]", "", str(raw or ""))
     return cleaned.lower() if len(cleaned) == 32 else ""
+
+
+def format_clearkey_license(keys: dict[str, str]) -> str:
+    pairs = [f"{kid}:{key}" for kid, key in keys.items() if kid and key]
+    return ",".join(pairs)
 
 
 def extract_clearkeys(text: str) -> dict[str, str]:
@@ -353,7 +356,6 @@ def verify_urls_parallel(
         if u in browser_ok_urls:
             alive.add(u)
 
-    # Prefer direct HLS (.m3u8) first, then DASH (.mpd)
     return sorted(alive, key=lambda u: (1 if ".mpd" in u.lower() else 0, u))
 
 
@@ -386,6 +388,9 @@ def build_stream_urls(subdomain, domains, stream_path):
 
 def parse_category_html(html_text, page_url, cat_path, cat_label):
     cat_slug = cat_path.strip("/").lower()
+    if cat_slug not in ALLOWED_CAT_SLUGS:
+        return []
+
     epg_id, group = get_cat_info(cat_slug)
     soup = BeautifulSoup(html_text, "html.parser")
     table = soup.find("table", id="eventsTable") or soup.select_one("table.schedule-table")
@@ -415,6 +420,11 @@ def parse_category_html(html_text, page_url, cat_path, cat_label):
             continue
         seen.add(key)
 
+        event_epg = get_sport_epg(href, epg_id)
+        event_group = "Combat Sports" if cat_slug == "fighting" else group
+        if event_group not in ALLOWED_GROUPS:
+            continue
+
         events.append({
             "category":   cat_label,
             "cat_slug":   cat_slug,
@@ -423,8 +433,8 @@ def parse_category_html(html_text, page_url, cat_path, cat_label):
             "stream_url": urljoin(page_url, href),
             "start_time": start_time,
             "is_live":    is_live(row),
-            "epg_id":     get_sport_epg(href, epg_id),
-            "group":      group,
+            "epg_id":     event_epg,
+            "group":      event_group,
             "streams":    [],
         })
     return events
@@ -525,12 +535,12 @@ def extract_streams_playwright_domains(page_obj, page_url):
     captured_meta = {"subdomain": None, "stream_paths": []}
 
     def on_request(request):
-        u = request.url
+        u = unescape_js_urls(request.url)
         if ".m3u8" in u.lower() or ".mpd" in u.lower():
             captured_urls.update(MANIFEST_REGEX.findall(u))
 
     def on_response(response):
-        u = response.url
+        u = unescape_js_urls(response.url)
         low = u.lower()
         if re.search(r"domains[^/]*\.txt", u, re.I):
             try:
@@ -676,7 +686,11 @@ def main():
             for cat_path, _cat_label in missing_categories:
                 all_events.extend(pw_cats.get(cat_path, []))
 
-        log.info(f"\nTotal events: {len(all_events)}")
+        all_events = [
+            ev for ev in all_events
+            if ev.get("group") in ALLOWED_GROUPS and ev.get("cat_slug") in ALLOWED_CAT_SLUGS
+        ]
+        log.info(f"\nTotal filtered events (Basketball & Combat Sports): {len(all_events)}")
 
         if not all_events:
             browser.close()
@@ -717,11 +731,15 @@ def main():
 
     playlist_lines = [f'#EXTM3U x-tvg-url="{EPG_URL}"']
     seen_streams = set()
+    seen_queued_mpds = set()
     title_counter = {}
     missing_key_mpds = []
     playable_count = 0
 
     for event in all_events:
+        if event.get("group") not in ALLOWED_GROUPS:
+            continue
+
         tag = "[LIVE]" if event["is_live"] else "[UPCOMING]"
         playable_links = []
 
@@ -731,19 +749,24 @@ def main():
             if ".mpd" in link.lower():
                 keys = lookup_sidecar_keys(link, sidecar_keys) or event.get("keys_map") or {}
                 if not keys:
-                    missing_key_mpds.append({
-                        "title": event["title"],
-                        "is_live": event["is_live"],
-                        "referer": event["stream_url"],
-                        "mpd": link,
-                    })
+                    q_key = (link, event["stream_url"])
+                    if q_key not in seen_queued_mpds:
+                        seen_queued_mpds.add(q_key)
+                        missing_key_mpds.append({
+                            "category": event["category"],
+                            "title": event["title"],
+                            "start_time": event["start_time"],
+                            "is_live": event["is_live"],
+                            "referer": event["stream_url"],
+                            "mpd": link,
+                        })
                     continue
                 playable_links.append((link, keys))
             else:
                 playable_links.append((link, {}))
 
         if not playable_links:
-            if not event["is_live"]:
+            if not event["is_live"] and INCLUDE_UPCOMING_PLACEHOLDERS:
                 safe_title = f"{tag} {event['start_time']} - {event['title']}"
                 playlist_lines.append(
                     f'#EXTINF:-1 tvg-id="{event["epg_id"]}" '
@@ -770,9 +793,10 @@ def main():
             playlist_lines.append(f"#EXTVLCOPT:http-origin={hdrs['Origin']}")
 
             if ".mpd" in link.lower() and keys:
-                for kid, key in keys.items():
+                lic = format_clearkey_license(keys)
+                if lic:
                     playlist_lines.append("#KODIPROP:inputstream.adaptive.license_type=clearkey")
-                    playlist_lines.append(f"#KODIPROP:inputstream.adaptive.license_key={kid}:{key}")
+                    playlist_lines.append(f"#KODIPROP:inputstream.adaptive.license_key={lic}")
 
             playlist_lines.append(link)
             seen_streams.add(link)
@@ -795,6 +819,7 @@ def main():
             "scraped_at":  now,
         }
         for ev in all_events
+        if ev.get("group") in ALLOWED_GROUPS
     ]
     atomic_write(OUTPUT_JSON, json.dumps(json_output, indent=2, ensure_ascii=False))
 
