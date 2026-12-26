@@ -49,27 +49,27 @@ https://admin2.formaturamaxi.com.br/76ers.m3u8
 #EXTVLCOPT:http-referer=https://roxiestreams.su/nba-streams-8
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
 https://admin2.formaturamaxi.com.br/nba8.m3u8
-#EXTINF:-1 tvg-id="live-11" group-title="Combat Sports" live="false",[UPCOMING] Dec 29, 2026, 1:00 AM - WWE RAW
+#EXTINF:-1 tvg-id="live-11" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" live="false",[UPCOMING] Dec 29, 2026, 1:00 AM - WWE RAW
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.su/wwe-streams
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
 https://admin2.formaturamaxi.com.br/wwe.m3u8
-#EXTINF:-1 tvg-id="live-12" group-title="Combat Sports" live="false",[UPCOMING] Dec 29, 2026, 5:00 PM - OKTAGON 100: Jotko vs. Muradov
+#EXTINF:-1 tvg-id="live-12" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" live="false",[UPCOMING] Dec 29, 2026, 5:00 PM - OKTAGON 100: Jotko vs. Muradov
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.su/ppv-streams-1
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
 https://admin2.formaturamaxi.com.br/ppv.m3u8
-#EXTINF:-1 tvg-id="live-13" group-title="Combat Sports" live="false",[UPCOMING] Dec 29, 2026, 5:00 PM - OKTAGON 100: Jotko vs. Muradov (Mirror 1)
+#EXTINF:-1 tvg-id="live-13" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" live="false",[UPCOMING] Dec 29, 2026, 5:00 PM - OKTAGON 100: Jotko vs. Muradov (Mirror 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.su/ppv-streams-1
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
 https://admin2.formaturamaxi.com.br/ppvalt.m3u8
-#EXTINF:-1 tvg-id="live-14" group-title="Combat Sports" live="false",[UPCOMING] Dec 31, 2026, 1:00 AM - AEW
+#EXTINF:-1 tvg-id="live-14" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" live="false",[UPCOMING] Dec 31, 2026, 1:00 AM - AEW
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.su/aew
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
 https://admin2.formaturamaxi.com.br/aew.m3u8
-#EXTINF:-1 tvg-id="live-15" group-title="Combat Sports" live="false",[UPCOMING] Dec 31, 2026, 1:00 AM - AEW (Mirror 1)
+#EXTINF:-1 tvg-id="live-15" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" live="false",[UPCOMING] Dec 31, 2026, 1:00 AM - AEW (Mirror 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.su/aew
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
