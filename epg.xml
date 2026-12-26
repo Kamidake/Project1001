@@ -2,7 +2,7 @@
 <tv generator-info-name="Roxiestreams-EPG" source-info-name="https://roxiestreams.su">
   <channel id="live-1">
     <display-name lang="en">Basketball</display-name>
-    <icon src="https://static.ppvservices.st/assets/thumb/fc4c2b4b1cf236662a51191b2efa5f3e-thumbnail.jpg" />
+    <icon src="https://static.ppvservices.st/assets/thumb/6a792955fc1fb966614c9d2e76483a83-thumbnail.jpg" />
   </channel>
   <channel id="live-2">
     <display-name lang="en">Basketball</display-name>
@@ -63,7 +63,7 @@
   <programme start="20261226180000 +0800" stop="20261226210000 +0800" channel="live-1">
     <title lang="en">Portland Trail Blazers vs Washington Wizards</title>
     <category lang="en">Basketball</category>
-    <icon src="https://static.ppvservices.st/assets/thumb/fc4c2b4b1cf236662a51191b2efa5f3e-thumbnail.jpg" />
+    <icon src="https://static.ppvservices.st/assets/thumb/6a792955fc1fb966614c9d2e76483a83-thumbnail.jpg" />
   </programme>
   <programme start="20261226203000 +0800" stop="20261226233000 +0800" channel="live-2">
     <title lang="en">Charlotte Hornets vs Atlanta Hawks</title>
