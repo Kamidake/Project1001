@@ -161,7 +161,6 @@ def normalize_hex_key(raw: str) -> str:
     if len(hex_only) == 32:
         return hex_only.lower()
 
-    # Try base64 / base64url (typically 22-24 chars for 16 bytes)
     b64_cand = re.sub(r"\s+", "", s).replace("-", "+").replace("_", "/")
     if 20 <= len(b64_cand) <= 28:
         try:
@@ -191,7 +190,6 @@ def extract_clearkeys(text: str) -> dict[str, str]:
     if not text:
         return keys
 
-    # 1. Object blocks mentioning clearkey / drm / keys
     for block in re.findall(
         r"(?:clearkeys?|drm|keys?)\s*[:=]\s*\{([^{}]{1,2000})\}",
         text,
@@ -203,14 +201,12 @@ def extract_clearkeys(text: str) -> dict[str, str]:
         ):
             _add_key_pair(keys, raw_kid, raw_key)
 
-    # 2. Explicit kid:key or kid=key pairs anywhere in text
     for raw_kid, raw_key in re.findall(
         r'(?:kid\s*[:=]\s*)?["\']?([0-9a-fA-F-]{32,36}|[A-Za-z0-9+/=_-]{22,26})["\']?\s*[:=]\s*["\']?([0-9a-fA-F-]{32,36}|[A-Za-z0-9+/=_-]{22,26})["\']?',
         text,
     ):
         _add_key_pair(keys, raw_kid, raw_key)
 
-    # 3. JWK-style {"k": "...", "kid": "..."} objects
     for obj_match in re.findall(r"\{[^{}]*\"k\"[^{}]*\"kid\"[^{}]*\}", text):
         kid_m = re.search(r'"kid"\s*:\s*"([^"]+)"', obj_match)
         k_m = re.search(r'"k"\s*:\s*"([^"]+)"', obj_match)
@@ -519,16 +515,16 @@ def parse_category_html(html_text, page_url, cat_path, cat_label):
             continue
 
         events.append({
-            "category":   cat_label,
-            "cat_slug":   cat_slug,
-            "title":      title,
-            "href":       href,
-            "stream_url": urljoin(page_url, href),
-            "start_time": start_time,
-            "is_live":    is_live(row),
-            "epg_id":     event_epg,
-            "group":      event_group,
-            "streams":    [],
+            "category":           cat_label,
+            "cat_slug":           cat_slug,
+            "title":              title,
+            "href":               href,
+            "stream_url":         urljoin(page_url, href),
+            "start_time":         start_time,
+            "is_live":            is_live(row),
+            "epg_id":             event_epg,
+            "group":              event_group,
+            "streams":            [],
             "stream_diagnostics": {},
         })
     return events
@@ -874,6 +870,12 @@ def main():
     title_counter = {}
     missing_key_mpds = []
     playable_count = 0
+    live_tvg_counter = 0
+
+    def next_live_tvg_id() -> str:
+        nonlocal live_tvg_counter
+        live_tvg_counter += 1
+        return f"live-{live_tvg_counter}"
 
     for event in all_events:
         if event.get("group") not in ALLOWED_GROUPS:
@@ -918,8 +920,9 @@ def main():
         if not playable_links:
             if not event["is_live"] and INCLUDE_UPCOMING_PLACEHOLDERS:
                 safe_title = f"{tag} {event['start_time']} - {event['title']}"
+                tvg_id = next_live_tvg_id()
                 playlist_lines.append(
-                    f'#EXTINF:-1 tvg-id="{event["epg_id"]}" '
+                    f'#EXTINF:-1 tvg-id="{tvg_id}" '
                     f'group-title="{event["group"]}" live="false",{safe_title}'
                 )
                 playlist_lines.append(event["stream_url"])
@@ -931,9 +934,10 @@ def main():
             count = title_counter[base_title]
             display = base_title if count == 1 else f"{base_title} (Mirror {count - 1})"
             live_attr = "true" if event["is_live"] else "false"
+            tvg_id = next_live_tvg_id()
 
             playlist_lines.append(
-                f'#EXTINF:-1 tvg-id="{event["epg_id"]}" '
+                f'#EXTINF:-1 tvg-id="{tvg_id}" '
                 f'group-title="{event["group"]}" live="{live_attr}",{display}'
             )
 
