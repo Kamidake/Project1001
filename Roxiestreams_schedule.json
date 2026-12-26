@@ -7,25 +7,19 @@
     "stream_page": "https://roxiestreams.su/nba-streams-1",
     "group": "Basketball",
     "epg_id": "NBA.Basketball.Dummy.us",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/fc4c2b4b1cf236662a51191b2efa5f3e-thumbnail.jpg",
     "streams": [
-      "https://admin2.formaturamaxi.com.br/espn.m3u8",
-      "https://admin2.formaturamaxi.com.br/nba.m3u8"
+      "https://admin.formaturamaxi.com.br/nba.m3u8"
     ],
     "stream_diagnostics": {
-      "https://admin2.formaturamaxi.com.br/espn.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
-        "source": "playwright"
-      },
-      "https://admin2.formaturamaxi.com.br/nba.m3u8": {
+      "https://admin.formaturamaxi.com.br/nba.m3u8": {
         "status": "unverified_upcoming",
         "method": "none",
         "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T14:38:01Z"
+    "scraped_at": "2026-12-26T15:33:20Z"
   },
   {
     "category": "NBA",
@@ -35,6 +29,7 @@
     "stream_page": "https://roxiestreams.su/nba-streams-2",
     "group": "Basketball",
     "epg_id": "NBA.Basketball.Dummy.us",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/d1d7ac57f71178a1bf192fe6fca712ae-thumbnail.jpg",
     "streams": [
       "https://admin2.formaturamaxi.com.br/nba2.m3u8"
     ],
@@ -46,7 +41,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T14:38:01Z"
+    "scraped_at": "2026-12-26T15:33:20Z"
   },
   {
     "category": "NBA",
@@ -56,6 +51,7 @@
     "stream_page": "https://roxiestreams.su/nba-streams-3",
     "group": "Basketball",
     "epg_id": "NBA.Basketball.Dummy.us",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/159d2d8a5b3fe1a9b62ce5c6c82cea18-thumbnail.jpg",
     "streams": [
       "https://admin2.formaturamaxi.com.br/nba3.m3u8"
     ],
@@ -67,7 +63,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T14:38:01Z"
+    "scraped_at": "2026-12-26T15:33:20Z"
   },
   {
     "category": "NBA",
@@ -77,6 +73,7 @@
     "stream_page": "https://roxiestreams.su/nba-streams-4",
     "group": "Basketball",
     "epg_id": "NBA.Basketball.Dummy.us",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/32be9e5c97cb2b98d89d77b94ff990b9-thumbnail.jpg",
     "streams": [
       "https://admin.formaturamaxi.com.br/celtics.m3u8",
       "https://admin2.formaturamaxi.com.br/nba4.m3u8"
@@ -95,7 +92,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T14:38:01Z"
+    "scraped_at": "2026-12-26T15:33:20Z"
   },
   {
     "category": "NBA",
@@ -105,6 +102,7 @@
     "stream_page": "https://roxiestreams.su/nba-streams-5",
     "group": "Basketball",
     "epg_id": "NBA.Basketball.Dummy.us",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/f9fee9c4692cfde17ad540a9fcfce15c-thumbnail.jpg",
     "streams": [
       "https://admin2.formaturamaxi.com.br/nba5.m3u8"
     ],
@@ -116,7 +114,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T14:38:01Z"
+    "scraped_at": "2026-12-26T15:33:20Z"
   },
   {
     "category": "NBA",
@@ -126,6 +124,7 @@
     "stream_page": "https://roxiestreams.su/nba-streams-6",
     "group": "Basketball",
     "epg_id": "NBA.Basketball.Dummy.us",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/1114f8b36f22cd995cdc298fc56a44ec-thumbnail.jpg",
     "streams": [
       "https://admin2.formaturamaxi.com.br/nba6.m3u8"
     ],
@@ -137,7 +136,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T14:38:01Z"
+    "scraped_at": "2026-12-26T15:33:20Z"
   },
   {
     "category": "NBA",
@@ -147,6 +146,7 @@
     "stream_page": "https://roxiestreams.su/nba-streams-7",
     "group": "Basketball",
     "epg_id": "NBA.Basketball.Dummy.us",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/156f1677f1c27fdf743dd1397c68fffe-thumbnail.jpg",
     "streams": [
       "https://admin2.formaturamaxi.com.br/nba7.m3u8"
     ],
@@ -158,7 +158,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T14:38:01Z"
+    "scraped_at": "2026-12-26T15:33:20Z"
   },
   {
     "category": "NBA",
@@ -168,6 +168,7 @@
     "stream_page": "https://roxiestreams.su/nba-streams-8",
     "group": "Basketball",
     "epg_id": "NBA.Basketball.Dummy.us",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/958b537fcd11636c07133aa1bed99950-thumbnail.jpg",
     "streams": [
       "https://admin2.formaturamaxi.com.br/76ers.m3u8",
       "https://admin2.formaturamaxi.com.br/nba8.m3u8"
@@ -186,7 +187,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T14:38:01Z"
+    "scraped_at": "2026-12-26T15:33:20Z"
   },
   {
     "category": "Fighting",
@@ -196,6 +197,7 @@
     "stream_page": "https://roxiestreams.su/wwe-streams",
     "group": "Combat Sports",
     "epg_id": "PPV.EVENTS.Dummy.us",
+    "tvg_logo": "",
     "streams": [
       "https://admin2.formaturamaxi.com.br/wwe.m3u8"
     ],
@@ -207,7 +209,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T14:38:01Z"
+    "scraped_at": "2026-12-26T15:33:20Z"
   },
   {
     "category": "Fighting",
@@ -217,6 +219,7 @@
     "stream_page": "https://roxiestreams.su/ppv-streams-1",
     "group": "Combat Sports",
     "epg_id": "Combat.Sports.Dummy.us",
+    "tvg_logo": "",
     "streams": [
       "https://admin2.formaturamaxi.com.br/ppv.m3u8",
       "https://admin2.formaturamaxi.com.br/ppvalt.m3u8"
@@ -235,7 +238,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T14:38:01Z"
+    "scraped_at": "2026-12-26T15:33:20Z"
   },
   {
     "category": "Fighting",
@@ -245,6 +248,7 @@
     "stream_page": "https://roxiestreams.su/wwe-streams",
     "group": "Combat Sports",
     "epg_id": "PPV.EVENTS.Dummy.us",
+    "tvg_logo": "",
     "streams": [
       "https://admin2.formaturamaxi.com.br/wwe.m3u8"
     ],
@@ -256,7 +260,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T14:38:01Z"
+    "scraped_at": "2026-12-26T15:33:20Z"
   },
   {
     "category": "Fighting",
@@ -266,6 +270,7 @@
     "stream_page": "https://roxiestreams.su/aew",
     "group": "Combat Sports",
     "epg_id": "Combat.Sports.Dummy.us",
+    "tvg_logo": "",
     "streams": [
       "https://admin2.formaturamaxi.com.br/aew.m3u8",
       "https://admin2.formaturamaxi.com.br/aewalt.m3u8"
@@ -284,7 +289,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T14:38:01Z"
+    "scraped_at": "2026-12-26T15:33:20Z"
   },
   {
     "category": "Fighting",
@@ -294,6 +299,7 @@
     "stream_page": "https://roxiestreams.su/ppv-streams-1",
     "group": "Combat Sports",
     "epg_id": "Combat.Sports.Dummy.us",
+    "tvg_logo": "",
     "streams": [
       "https://admin2.formaturamaxi.com.br/ppv.m3u8",
       "https://admin2.formaturamaxi.com.br/ppvalt.m3u8"
@@ -312,7 +318,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T14:38:01Z"
+    "scraped_at": "2026-12-26T15:33:20Z"
   },
   {
     "category": "Fighting",
@@ -322,6 +328,7 @@
     "stream_page": "https://roxiestreams.su/ppv-streams-1",
     "group": "Combat Sports",
     "epg_id": "Combat.Sports.Dummy.us",
+    "tvg_logo": "",
     "streams": [
       "https://admin2.formaturamaxi.com.br/ppv.m3u8",
       "https://admin2.formaturamaxi.com.br/ppvalt.m3u8"
@@ -340,7 +347,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T14:38:01Z"
+    "scraped_at": "2026-12-26T15:33:20Z"
   },
   {
     "category": "Fighting",
@@ -350,6 +357,7 @@
     "stream_page": "https://roxiestreams.su/wwe-streams",
     "group": "Combat Sports",
     "epg_id": "PPV.EVENTS.Dummy.us",
+    "tvg_logo": "",
     "streams": [
       "https://admin2.formaturamaxi.com.br/wwe.m3u8"
     ],
@@ -361,6 +369,6 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-26T14:38:01Z"
+    "scraped_at": "2026-12-26T15:33:20Z"
   }
 ]
