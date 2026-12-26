@@ -7,7 +7,7 @@ import threading
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
-from urllib.parse import urljoin, urlparse
+from urllib.parse import parse_qs, urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
@@ -100,7 +100,7 @@ WARMED_ORIGINS = set()
 
 
 # ---------------------------------------------------------------------------
-# Helpers
+# Helpers & ClearKey Extraction / Matching
 # ---------------------------------------------------------------------------
 
 def candidate_bases() -> list[str]:
@@ -140,9 +140,11 @@ def unescape_js_urls(text: str) -> str:
 def decode_embedded(text: str) -> str:
     cleaned = unescape_js_urls(text)
     chunks = [cleaned]
-    for b64 in re.findall(r'atob\(\s*[\'"]([A-Za-z0-9+/=]{16,})[\'"]\s*\)', cleaned):
+    for b64 in re.findall(r'atob\(\s*[\'"]([A-Za-z0-9+/=_-]{16,})[\'"]\s*\)', cleaned):
         try:
-            decoded = base64.b64decode(b64).decode("utf-8", errors="ignore")
+            padded = b64.replace("-", "+").replace("_", "/")
+            padded += "=" * ((4 - len(padded) % 4) % 4)
+            decoded = base64.b64decode(padded).decode("utf-8", errors="ignore")
             if decoded:
                 chunks.append(unescape_js_urls(decoded))
         except Exception:
@@ -151,8 +153,25 @@ def decode_embedded(text: str) -> str:
 
 
 def normalize_hex_key(raw: str) -> str:
-    cleaned = re.sub(r"[^0-9a-fA-F]", "", str(raw or ""))
-    return cleaned.lower() if len(cleaned) == 32 else ""
+    """Normalize a 16-byte key/KID from hex (with/without dashes) or base64/base64url into 32-char hex."""
+    s = str(raw or "").strip().strip('"').strip("'")
+    if not s:
+        return ""
+    hex_only = re.sub(r"[^0-9a-fA-F]", "", s)
+    if len(hex_only) == 32:
+        return hex_only.lower()
+
+    # Try base64 / base64url (typically 22-24 chars for 16 bytes)
+    b64_cand = re.sub(r"\s+", "", s).replace("-", "+").replace("_", "/")
+    if 20 <= len(b64_cand) <= 28:
+        try:
+            padded = b64_cand + "=" * ((4 - len(b64_cand) % 4) % 4)
+            raw_bytes = base64.b64decode(padded, validate=True)
+            if len(raw_bytes) == 16:
+                return raw_bytes.hex().lower()
+        except Exception:
+            pass
+    return ""
 
 
 def format_clearkey_license(keys: dict[str, str]) -> str:
@@ -160,17 +179,44 @@ def format_clearkey_license(keys: dict[str, str]) -> str:
     return ",".join(pairs)
 
 
+def _add_key_pair(target: dict[str, str], raw_kid: str, raw_key: str):
+    kid = normalize_hex_key(raw_kid)
+    key = normalize_hex_key(raw_key)
+    if kid and key:
+        target[kid] = key
+
+
 def extract_clearkeys(text: str) -> dict[str, str]:
-    keys = {}
-    for block in re.findall(r"clearkeys?\s*:\s*\{([^}]*)\}", text, re.IGNORECASE | re.DOTALL):
+    keys: dict[str, str] = {}
+    if not text:
+        return keys
+
+    # 1. Object blocks mentioning clearkey / drm / keys
+    for block in re.findall(
+        r"(?:clearkeys?|drm|keys?)\s*[:=]\s*\{([^{}]{1,2000})\}",
+        text,
+        re.IGNORECASE | re.DOTALL,
+    ):
         for raw_kid, raw_key in re.findall(
-            r'["\']?([0-9a-fA-F-]{32,36})["\']?\s*:\s*["\']([0-9a-fA-F-]{32,36})["\']',
+            r'["\']?([0-9a-fA-F-]{32,36}|[A-Za-z0-9+/=_-]{22,26})["\']?\s*[:=]\s*["\']?([0-9a-fA-F-]{32,36}|[A-Za-z0-9+/=_-]{22,26})["\']?',
             block,
         ):
-            kid = normalize_hex_key(raw_kid)
-            key = normalize_hex_key(raw_key)
-            if kid and key:
-                keys[kid] = key
+            _add_key_pair(keys, raw_kid, raw_key)
+
+    # 2. Explicit kid:key or kid=key pairs anywhere in text
+    for raw_kid, raw_key in re.findall(
+        r'(?:kid\s*[:=]\s*)?["\']?([0-9a-fA-F-]{32,36}|[A-Za-z0-9+/=_-]{22,26})["\']?\s*[:=]\s*["\']?([0-9a-fA-F-]{32,36}|[A-Za-z0-9+/=_-]{22,26})["\']?',
+        text,
+    ):
+        _add_key_pair(keys, raw_kid, raw_key)
+
+    # 3. JWK-style {"k": "...", "kid": "..."} objects
+    for obj_match in re.findall(r"\{[^{}]*\"k\"[^{}]*\"kid\"[^{}]*\}", text):
+        kid_m = re.search(r'"kid"\s*:\s*"([^"]+)"', obj_match)
+        k_m = re.search(r'"k"\s*:\s*"([^"]+)"', obj_match)
+        if kid_m and k_m:
+            _add_key_pair(keys, kid_m.group(1), k_m.group(1))
+
     return keys
 
 
@@ -182,35 +228,47 @@ def load_sidecar_keys(path: str) -> dict[str, dict[str, str]]:
             data = json.load(f)
         if not isinstance(data, dict):
             return {}
-        out = {}
+        out: dict[str, dict[str, str]] = {}
         for k, pairs in data.items():
             if not isinstance(pairs, dict):
                 continue
-            clean = {}
+            clean: dict[str, str] = {}
             for kid, key in pairs.items():
-                nk = normalize_hex_key(kid)
-                nv = normalize_hex_key(key)
-                if nk and nv:
-                    clean[nk] = nv
+                _add_key_pair(clean, kid, key)
             if clean:
                 out[str(k).strip()] = clean
         return out
-    except Exception:
+    except Exception as e:
+        log.warning(f"Failed loading sidecar keys [{path}]: {e}")
         return {}
 
 
-def lookup_sidecar_keys(url: str, sidecar: dict[str, dict[str, str]]) -> dict[str, str]:
-    if not sidecar:
-        return {}
+def lookup_sidecar_keys(url: str, sidecar: dict[str, dict[str, str]]) -> tuple[dict[str, str], str]:
+    """Return (keys_dict, match_method)."""
+    if not sidecar or not url:
+        return {}, "none"
+
     if url in sidecar:
-        return dict(sidecar[url])
-    path = urlparse(url).path
-    if path in sidecar:
-        return dict(sidecar[path])
+        return dict(sidecar[url]), "exact_url"
+
+    parsed = urlparse(url)
+    if parsed.path and parsed.path in sidecar:
+        return dict(sidecar[parsed.path]), "exact_path"
+
+    basename = os.path.basename(parsed.path or "")
+    stem = os.path.splitext(basename)[0]
+    qs = parse_qs(parsed.query)
+    query_ids = [v for vals in qs.values() for v in vals if v]
+
+    for candidate_token in [basename, stem, *query_ids]:
+        if candidate_token and candidate_token in sidecar:
+            return dict(sidecar[candidate_token]), f"token:{candidate_token}"
+
     for k, v in sidecar.items():
         if k and k in url:
-            return dict(v)
-    return {}
+            return dict(v), f"substring:{k}"
+
+    return {}, "none"
 
 
 def get_cat_info(cat_slug):
@@ -268,32 +326,44 @@ def fetch(url, timeout=15, referer=None):
         return None
 
 
-def looks_like_manifest(text: str, url: str) -> bool:
+def looks_like_manifest(text: str, url: str) -> tuple[bool, str]:
     t = (text or "").lstrip()
     if not t:
-        return False
+        return False, "empty_body"
     low = t.lower()
-    if "<html" in low or "<!doctype html" in low or "403 forbidden" in low or "404 not found" in low:
-        return False
-    if ".mpd" in (url or "").lower() or "<mpd" in t:
-        return "<MPD" in t or "urn:mpeg:dash:schema:mpd" in t
+    if "<html" in low or "<!doctype html" in low:
+        return False, "html_instead_of_manifest"
+    if "403 forbidden" in low or "404 not found" in low or "access denied" in low:
+        return False, "error_page_body"
+
+    if ".mpd" in (url or "").lower() or "<mpd" in low:
+        if "<MPD" in t or "urn:mpeg:dash:schema:mpd" in low:
+            return True, "ok_mpd"
+        return False, "invalid_mpd_xml"
+
     if not t.startswith("#EXTM3U"):
-        return False
-    return (
+        return False, "missing_extm3u_header"
+
+    if (
         "#EXT-X-STREAM-INF" in t
         or "#EXTINF" in t
         or "#EXT-X-TARGETDURATION" in t
-    )
+        or "#EXT-X-MEDIA" in t
+    ):
+        return True, "ok_hls"
+    return False, "hls_no_tags"
 
 
 def check_stream(url, cookies: dict | None = None, referer: str | None = None) -> tuple[bool, str]:
-    variants = [stream_headers_for(url, referer=referer)]
-    fallback = stream_headers_for(url, referer=None)
-    if fallback != variants[0]:
-        variants.append(fallback)
+    variants = [
+        ("with_referer", stream_headers_for(url, referer=referer)),
+        ("origin_referer", stream_headers_for(url, referer=None)),
+    ]
+    if variants[1][1] == variants[0][1]:
+        variants.pop()
 
-    last_reason = "err"
-    for headers in variants:
+    reasons = []
+    for label, headers in variants:
         try:
             r = requests.get(
                 url,
@@ -306,19 +376,23 @@ def check_stream(url, cookies: dict | None = None, referer: str | None = None) -
             code = r.status_code
             if code not in (200, 206):
                 r.close()
-                last_reason = f"http_{code}"
+                reasons.append(f"{label}:http_{code}")
                 continue
             chunk = next(r.iter_content(chunk_size=16384), b"")
             r.close()
             text = chunk.decode("utf-8", errors="ignore")
-            if looks_like_manifest(text, url):
-                return True, f"ok_{code}"
-            last_reason = "invalid_manifest"
+            ok, detail = looks_like_manifest(text, url)
+            if ok:
+                return True, f"{detail}_{code}({label})"
+            reasons.append(f"{label}:{detail}")
         except requests.Timeout:
-            last_reason = "timeout"
+            reasons.append(f"{label}:timeout")
+        except requests.ConnectionError as exc:
+            reasons.append(f"{label}:conn_err({type(exc).__name__})")
         except Exception as exc:
-            last_reason = f"err:{type(exc).__name__}"
-    return False, last_reason
+            reasons.append(f"{label}:err({type(exc).__name__}:{str(exc)[:60]})")
+
+    return False, " | ".join(reasons) if reasons else "unknown_failure"
 
 
 def verify_urls_parallel(
@@ -326,7 +400,11 @@ def verify_urls_parallel(
     browser_ok_urls: set[str] | None = None,
     cookies: dict | None = None,
     referer: str | None = None,
-) -> list[str]:
+) -> tuple[list[str], dict[str, dict]]:
+    """
+    Returns (verified_urls, diagnostics_by_url).
+    Skips HTTP re-probing for URLs already verified in browser_ok_urls.
+    """
     browser_ok_urls = browser_ok_urls or set()
     unique = []
     seen = set()
@@ -337,27 +415,42 @@ def verify_urls_parallel(
         seen.add(u)
         unique.append(u)
 
+    diagnostics: dict[str, dict] = {}
     if not unique:
-        return []
+        return [], diagnostics
 
     alive = set()
-    with ThreadPoolExecutor(max_workers=min(VERIFY_WORKERS, len(unique))) as pool:
-        futs = {pool.submit(check_stream, u, cookies, referer): u for u in unique}
-        for fut in as_completed(futs):
-            u = futs[fut]
-            try:
-                ok, _ = fut.result()
-            except Exception:
-                ok = False
-            if ok:
-                alive.add(u)
+    to_probe = []
 
     for u in unique:
         if u in browser_ok_urls:
             alive.add(u)
+            diagnostics[u] = {"status": "verified", "method": "playwright", "reason": "browser_manifest_ok"}
+        else:
+            to_probe.append(u)
 
-    return sorted(alive, key=lambda u: (1 if ".mpd" in u.lower() else 0, u))
+    if to_probe:
+        with ThreadPoolExecutor(max_workers=min(VERIFY_WORKERS, len(to_probe))) as pool:
+            futs = {pool.submit(check_stream, u, cookies, referer): u for u in to_probe}
+            for fut in as_completed(futs):
+                u = futs[fut]
+                try:
+                    ok, reason = fut.result()
+                except Exception as exc:
+                    ok, reason = False, f"worker_err:{type(exc).__name__}"
+                if ok:
+                    alive.add(u)
+                    diagnostics[u] = {"status": "verified", "method": "http", "reason": reason}
+                else:
+                    diagnostics[u] = {"status": "failed", "method": "http", "reason": reason}
 
+    ordered = sorted(alive, key=lambda u: (1 if ".mpd" in u.lower() else 0, u))
+    return ordered, diagnostics
+
+
+# ---------------------------------------------------------------------------
+# Scraping & Extraction
+# ---------------------------------------------------------------------------
 
 def is_live(row_soup):
     tds = row_soup.find_all("td")
@@ -436,6 +529,7 @@ def parse_category_html(html_text, page_url, cat_path, cat_label):
             "epg_id":     event_epg,
             "group":      event_group,
             "streams":    [],
+            "stream_diagnostics": {},
         })
     return events
 
@@ -466,6 +560,7 @@ def scrape_categories_playwright(page_obj, missing_categories):
                 page_obj.wait_for_timeout(1500)
                 status = resp.status if resp else 0
                 if status not in (200, 304):
+                    log.warning(f"  PW category HTTP {status} on {cat_url}")
                     continue
                 events = parse_category_html(page_obj.content(), page_obj.url or cat_url, cat_path, cat_label)
                 if events:
@@ -530,6 +625,7 @@ def click_stream_switchers(page_obj):
 def extract_streams_playwright_domains(page_obj, page_url):
     captured_urls = set()
     browser_ok_urls = set()
+    browser_fail_reasons: dict[str, str] = {}
     captured_domains = []
     captured_keys = {}
     captured_meta = {"subdomain": None, "stream_paths": []}
@@ -552,14 +648,20 @@ def extract_streams_playwright_domains(page_obj, page_url):
                 pass
 
         if ".m3u8" in low or ".mpd" in low:
-            captured_urls.update(MANIFEST_REGEX.findall(u))
+            found = MANIFEST_REGEX.findall(u) or ([u] if (".m3u8" in low or ".mpd" in low) else [])
+            captured_urls.update(found)
             if response.status in (200, 206):
                 try:
                     body = response.text()
-                    if looks_like_manifest(body, u):
+                    ok, detail = looks_like_manifest(body, u)
+                    if ok:
                         browser_ok_urls.add(u)
-                except Exception:
-                    pass
+                    else:
+                        browser_fail_reasons[u] = f"pw_body:{detail}"
+                except Exception as exc:
+                    browser_fail_reasons[u] = f"pw_read_err:{type(exc).__name__}"
+            else:
+                browser_fail_reasons[u] = f"pw_http_{response.status}"
 
         ctype = (response.headers.get("content-type") or "").lower()
         if any(ct in ctype for ct in ("text/html", "javascript", "json", "mpegurl", "dash+xml")):
@@ -634,7 +736,12 @@ def extract_streams_playwright_domains(page_obj, page_url):
             sub_use = sub_arg or captured_meta["subdomain"] or "admin"
             synthetic.extend(build_stream_urls(sub_use, captured_domains, sp))
 
-    return list(captured_urls | set(synthetic)), browser_ok_urls, captured_keys
+    return (
+        list(captured_urls | set(synthetic)),
+        browser_ok_urls,
+        browser_fail_reasons,
+        captured_keys,
+    )
 
 
 def main():
@@ -659,6 +766,7 @@ def main():
 
     stream_cache = {}
     keys_cache = {}
+    diag_cache = {}
 
     with sync_playwright() as pw:
         browser = pw.chromium.launch(
@@ -705,27 +813,58 @@ def main():
             if url in stream_cache:
                 event["streams"] = stream_cache[url]
                 event["keys_map"] = keys_cache.get(url, {})
+                event["stream_diagnostics"] = diag_cache.get(url, {})
                 continue
 
             log.info(f"\n  ▶ {event['title']} ({'LIVE' if event['is_live'] else 'UPCOMING'})")
-            raw = set(extract_streams_static(url)) if USE_REQUESTS else set()
-            pw_urls, pw_ok, pw_keys = extract_streams_playwright_domains(page, url)
-            raw.update(pw_urls)
+            static_urls = set(extract_streams_static(url)) if USE_REQUESTS else set()
+            pw_urls, pw_ok, pw_fail_reasons, pw_keys = extract_streams_playwright_domains(page, url)
+            raw = set(static_urls) | set(pw_urls)
 
             for c in context.cookies():
                 if c.get("name") and c.get("value"):
                     pw_cookies[c["name"]] = c["value"]
 
             if event["is_live"]:
-                verified = verify_urls_parallel(raw, browser_ok_urls=pw_ok, cookies=pw_cookies, referer=url)
-                log.info(f"    Live verified: {len(verified)}/{len(raw)}")
+                verified, diag_map = verify_urls_parallel(
+                    raw,
+                    browser_ok_urls=pw_ok,
+                    cookies=pw_cookies,
+                    referer=url,
+                )
+                for u, info in diag_map.items():
+                    info["source"] = (
+                        "both" if (u in static_urls and u in pw_urls)
+                        else ("playwright" if u in pw_urls else "static")
+                    )
+                    if info["status"] == "failed" and u in pw_fail_reasons:
+                        info["reason"] = f"{pw_fail_reasons[u]} | {info['reason']}"
+
+                log.info(f"    Live verified: {len(verified)}/{len(raw)} candidates")
+                for u, info in diag_map.items():
+                    if info["status"] == "failed":
+                        log.warning(f"      ✖ Failed [{u}] -> {info['reason']}")
             else:
                 verified = sorted(raw, key=lambda u: (1 if ".mpd" in u.lower() else 0, u))
+                diag_map = {
+                    u: {
+                        "status": "unverified_upcoming",
+                        "method": "none",
+                        "reason": "upcoming_event_not_live_probed",
+                        "source": (
+                            "both" if (u in static_urls and u in pw_urls)
+                            else ("playwright" if u in pw_urls else "static")
+                        ),
+                    }
+                    for u in verified
+                }
 
             stream_cache[url] = verified
             keys_cache[url] = pw_keys
+            diag_cache[url] = diag_map
             event["streams"] = verified
             event["keys_map"] = pw_keys
+            event["stream_diagnostics"] = diag_map
 
         browser.close()
 
@@ -747,11 +886,20 @@ def main():
             if link in seen_streams:
                 continue
             if ".mpd" in link.lower():
-                keys = lookup_sidecar_keys(link, sidecar_keys) or event.get("keys_map") or {}
+                sidecar_match, match_method = lookup_sidecar_keys(link, sidecar_keys)
+                inline_keys = event.get("keys_map") or {}
+                keys = sidecar_match or inline_keys
+                key_source = f"sidecar:{match_method}" if sidecar_match else ("inline_page" if inline_keys else "none")
+
+                if event.get("stream_diagnostics", {}).get(link):
+                    event["stream_diagnostics"][link]["key_source"] = key_source
+                    event["stream_diagnostics"][link]["has_clearkey"] = bool(keys)
+
                 if not keys:
                     q_key = (link, event["stream_url"])
                     if q_key not in seen_queued_mpds:
                         seen_queued_mpds.add(q_key)
+                        diag_entry = event.get("stream_diagnostics", {}).get(link, {})
                         missing_key_mpds.append({
                             "category": event["category"],
                             "title": event["title"],
@@ -759,11 +907,13 @@ def main():
                             "is_live": event["is_live"],
                             "referer": event["stream_url"],
                             "mpd": link,
+                            "verification_reason": diag_entry.get("reason", "unknown"),
+                            "inline_keys_found": len(inline_keys),
                         })
                     continue
-                playable_links.append((link, keys))
+                playable_links.append((link, keys, key_source))
             else:
-                playable_links.append((link, {}))
+                playable_links.append((link, {}, "none"))
 
         if not playable_links:
             if not event["is_live"] and INCLUDE_UPCOMING_PLACEHOLDERS:
@@ -775,7 +925,7 @@ def main():
                 playlist_lines.append(event["stream_url"])
             continue
 
-        for link, keys in playable_links:
+        for link, keys, _key_source in playable_links:
             base_title = f"{tag} {event['start_time']} - {event['title']}"
             title_counter[base_title] = title_counter.get(base_title, 0) + 1
             count = title_counter[base_title]
@@ -808,15 +958,16 @@ def main():
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     json_output = [
         {
-            "category":    ev["category"],
-            "title":       ev["title"],
-            "start_time":  ev["start_time"],
-            "is_live":     ev["is_live"],
-            "stream_page": ev["stream_url"],
-            "group":       ev["group"],
-            "epg_id":      ev["epg_id"],
-            "streams":     ev["streams"],
-            "scraped_at":  now,
+            "category":           ev["category"],
+            "title":              ev["title"],
+            "start_time":         ev["start_time"],
+            "is_live":            ev["is_live"],
+            "stream_page":        ev["stream_url"],
+            "group":              ev["group"],
+            "epg_id":             ev["epg_id"],
+            "streams":            ev["streams"],
+            "stream_diagnostics": ev.get("stream_diagnostics", {}),
+            "scraped_at":         now,
         }
         for ev in all_events
         if ev.get("group") in ALLOWED_GROUPS
