@@ -1,21 +1,26 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="live-9" tvg-name="WWE RAW" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" x-stream-status="unverified",WWE RAW
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/wwe-streams
+#EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 https://admin2.formaturamaxi.com.br/wwe.m3u8
 #EXTINF:-1 tvg-id="live-10" tvg-name="OKTAGON 100: Jotko vs. Muradov" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" x-stream-status="unverified",OKTAGON 100: Jotko vs. Muradov
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-1
+#EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 https://admin2.formaturamaxi.com.br/ppv.m3u8
 #EXTINF:-1 tvg-id="live-10" tvg-name="OKTAGON 100: Jotko vs. Muradov — Feed 2" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" x-stream-status="unverified",OKTAGON 100: Jotko vs. Muradov — Feed 2
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-1
+#EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 https://admin2.formaturamaxi.com.br/ppvalt.m3u8
 #EXTINF:-1 tvg-id="live-12" tvg-name="AEW" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" x-stream-status="unverified",AEW
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/aew
+#EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 https://admin2.formaturamaxi.com.br/aew.m3u8
 #EXTINF:-1 tvg-id="live-12" tvg-name="AEW — Feed 2" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" x-stream-status="unverified",AEW — Feed 2
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/aew
+#EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 https://admin2.formaturamaxi.com.br/aewalt.m3u8

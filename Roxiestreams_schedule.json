@@ -19,7 +19,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T05:56:56Z"
+    "scraped_at": "2026-12-27T06:14:11Z"
   },
   {
     "category": "NBA",
@@ -34,6 +34,18 @@
     "logo_source": "ppv",
     "streams": [],
     "stream_diagnostics": {
+      "https://admin.formaturamaxi.com.br/nba.m3u8": {
+        "status": "failed",
+        "method": "http",
+        "reason": "with_referer:http_403 | origin_referer:http_403",
+        "source": "playwright"
+      },
+      "https://admin2.formaturamaxi.com.br/nba.m3u8": {
+        "status": "failed",
+        "method": "http",
+        "reason": "with_referer:http_403 | origin_referer:http_403",
+        "source": "playwright"
+      },
       "https://admin2.formaturamaxi.com.br/nba2.m3u8": {
         "status": "failed",
         "method": "http",
@@ -41,7 +53,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T05:56:56Z"
+    "scraped_at": "2026-12-27T06:14:11Z"
   },
   {
     "category": "NBA",
@@ -63,7 +75,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T05:56:56Z"
+    "scraped_at": "2026-12-27T06:14:11Z"
   },
   {
     "category": "NBA",
@@ -84,6 +96,12 @@
         "reason": "with_referer:http_403 | origin_referer:http_403",
         "source": "playwright"
       },
+      "https://admin2.formaturamaxi.com.br/nba3.m3u8": {
+        "status": "failed",
+        "method": "http",
+        "reason": "with_referer:http_403 | origin_referer:http_403",
+        "source": "playwright"
+      },
       "https://admin.formaturamaxi.com.br/celtics.m3u8": {
         "status": "failed",
         "method": "http",
@@ -91,7 +109,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T05:56:56Z"
+    "scraped_at": "2026-12-27T06:14:11Z"
   },
   {
     "category": "NBA",
@@ -113,7 +131,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T05:56:56Z"
+    "scraped_at": "2026-12-27T06:14:11Z"
   },
   {
     "category": "NBA",
@@ -135,7 +153,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T05:56:56Z"
+    "scraped_at": "2026-12-27T06:14:11Z"
   },
   {
     "category": "NBA",
@@ -155,9 +173,15 @@
         "method": "http",
         "reason": "with_referer:http_403 | origin_referer:http_403",
         "source": "playwright"
+      },
+      "https://admin2.formaturamaxi.com.br/nba6.m3u8": {
+        "status": "failed",
+        "method": "http",
+        "reason": "with_referer:http_403 | origin_referer:http_403",
+        "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T05:56:56Z"
+    "scraped_at": "2026-12-27T06:14:11Z"
   },
   {
     "category": "NBA",
@@ -179,7 +203,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T05:56:56Z"
+    "scraped_at": "2026-12-27T06:14:11Z"
   },
   {
     "category": "Fighting",
@@ -203,7 +227,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T05:56:56Z"
+    "scraped_at": "2026-12-27T06:14:11Z"
   },
   {
     "category": "Fighting",
@@ -234,7 +258,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T05:56:56Z"
+    "scraped_at": "2026-12-27T06:14:11Z"
   },
   {
     "category": "Fighting",
@@ -258,7 +282,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T05:56:56Z"
+    "scraped_at": "2026-12-27T06:14:11Z"
   },
   {
     "category": "Fighting",
@@ -289,7 +313,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T05:56:56Z"
+    "scraped_at": "2026-12-27T06:14:11Z"
   },
   {
     "category": "Fighting",
@@ -320,7 +344,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T05:56:56Z"
+    "scraped_at": "2026-12-27T06:14:11Z"
   },
   {
     "category": "Fighting",
@@ -351,7 +375,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T05:56:56Z"
+    "scraped_at": "2026-12-27T06:14:11Z"
   },
   {
     "category": "Fighting",
@@ -375,6 +399,6 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T05:56:56Z"
+    "scraped_at": "2026-12-27T06:14:11Z"
   }
 ]
