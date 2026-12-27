@@ -1219,6 +1219,7 @@ def main():
 
             hdrs = stream_headers_for(link, referer=event["stream_url"])
             playlist_lines.append(f"#EXTVLCOPT:http-referrer={hdrs['Referer']}")
+            playlist_lines.append(f"#EXTVLCOPT:http-origin={hdrs['Origin']}")
             playlist_lines.append(f"#EXTVLCOPT:http-user-agent={hdrs['User-Agent']}")
 
             if ".mpd" in link.lower() and keys:
