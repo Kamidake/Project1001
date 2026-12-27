@@ -6,19 +6,19 @@
   </channel>
   <channel id="live-2">
     <display-name lang="en">Basketball</display-name>
-    <icon src="https://static.ppvservices.st/assets/thumb/d1d7ac57f71178a1bf192fe6fca712ae-thumbnail.jpg" />
+    <icon src="https://static.ppvservices.st/assets/thumb/5963276f96287641b0a9e2e65697e17f-thumbnail.jpg" />
   </channel>
   <channel id="live-3">
     <display-name lang="en">Basketball</display-name>
-    <icon src="https://static.ppvservices.st/assets/thumb/159d2d8a5b3fe1a9b62ce5c6c82cea18-thumbnail.jpg" />
+    <icon src="https://static.ppvservices.st/assets/thumb/434564daf1051534f22d4ef7cdd34aed-thumbnail.jpg" />
   </channel>
   <channel id="live-4">
     <display-name lang="en">Basketball</display-name>
-    <icon src="https://static.ppvservices.st/assets/thumb/32be9e5c97cb2b98d89d77b94ff990b9-thumbnail.jpg" />
+    <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nba-us.png" />
   </channel>
   <channel id="live-5">
     <display-name lang="en">Basketball</display-name>
-    <icon src="https://static.ppvservices.st/assets/thumb/f9fee9c4692cfde17ad540a9fcfce15c-thumbnail.jpg" />
+    <icon src="https://static.ppvservices.st/assets/thumb/5dd8dde250fc2624888e63ed6e3b3967-thumbnail.jpg" />
   </channel>
   <channel id="live-6">
     <display-name lang="en">Basketball</display-name>
@@ -68,22 +68,22 @@
   <programme start="20261226203000 +0800" stop="20261226233000 +0800" channel="live-2">
     <title lang="en">Charlotte Hornets vs Atlanta Hawks</title>
     <category lang="en">Basketball</category>
-    <icon src="https://static.ppvservices.st/assets/thumb/d1d7ac57f71178a1bf192fe6fca712ae-thumbnail.jpg" />
+    <icon src="https://static.ppvservices.st/assets/thumb/5963276f96287641b0a9e2e65697e17f-thumbnail.jpg" />
   </programme>
   <programme start="20261226220000 +0800" stop="20261227010000 +0800" channel="live-3">
     <title lang="en">Indiana Pacers vs Utah Jazz</title>
     <category lang="en">Basketball</category>
-    <icon src="https://static.ppvservices.st/assets/thumb/159d2d8a5b3fe1a9b62ce5c6c82cea18-thumbnail.jpg" />
+    <icon src="https://static.ppvservices.st/assets/thumb/434564daf1051534f22d4ef7cdd34aed-thumbnail.jpg" />
   </programme>
   <programme start="20261226230000 +0800" stop="20261227020000 +0800" channel="live-4">
     <title lang="en">New Orleans Pelicans vs Brooklyn Nets</title>
     <category lang="en">Basketball</category>
-    <icon src="https://static.ppvservices.st/assets/thumb/32be9e5c97cb2b98d89d77b94ff990b9-thumbnail.jpg" />
+    <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nba-us.png" />
   </programme>
   <programme start="20261227000000 +0800" stop="20261227030000 +0800" channel="live-5">
     <title lang="en">Toronto Raptors vs Orlando Magic</title>
     <category lang="en">Basketball</category>
-    <icon src="https://static.ppvservices.st/assets/thumb/f9fee9c4692cfde17ad540a9fcfce15c-thumbnail.jpg" />
+    <icon src="https://static.ppvservices.st/assets/thumb/5dd8dde250fc2624888e63ed6e3b3967-thumbnail.jpg" />
   </programme>
   <programme start="20261227010000 +0800" stop="20261227040000 +0800" channel="live-6">
     <title lang="en">Detroit Pistons vs Chicago Bulls</title>
