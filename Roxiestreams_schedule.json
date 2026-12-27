@@ -21,7 +21,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T15:57:35Z"
+    "scraped_at": "2026-12-27T16:25:29Z"
   },
   {
     "category": "NBA",
@@ -35,9 +35,23 @@
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/7e7adb9d47b78097af1fcaa4bf2bad98-thumbnail.jpg",
     "logo_source": "ppv",
     "streams": [
+      "https://admin.formaturamaxi.com.br/nba.m3u8",
+      "https://admin2.formaturamaxi.com.br/nba.m3u8",
       "https://admin2.formaturamaxi.com.br/nba2.m3u8"
     ],
     "stream_diagnostics": {
+      "https://admin.formaturamaxi.com.br/nba.m3u8": {
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
+        "source": "playwright"
+      },
+      "https://admin2.formaturamaxi.com.br/nba.m3u8": {
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
+        "source": "playwright"
+      },
       "https://admin2.formaturamaxi.com.br/nba2.m3u8": {
         "status": "unverified_upcoming",
         "method": "none",
@@ -45,7 +59,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T15:57:35Z"
+    "scraped_at": "2026-12-27T16:25:29Z"
   },
   {
     "category": "NBA",
@@ -69,7 +83,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T15:57:35Z"
+    "scraped_at": "2026-12-27T16:25:29Z"
   },
   {
     "category": "NBA",
@@ -100,7 +114,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T15:57:35Z"
+    "scraped_at": "2026-12-27T16:25:29Z"
   },
   {
     "category": "NBA",
@@ -124,7 +138,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T15:57:35Z"
+    "scraped_at": "2026-12-27T16:25:29Z"
   },
   {
     "category": "NBA",
@@ -148,7 +162,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T15:57:35Z"
+    "scraped_at": "2026-12-27T16:25:29Z"
   },
   {
     "category": "NBA",
@@ -172,7 +186,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T15:57:35Z"
+    "scraped_at": "2026-12-27T16:25:29Z"
   },
   {
     "category": "NBA",
@@ -196,7 +210,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T15:57:35Z"
+    "scraped_at": "2026-12-27T16:25:29Z"
   },
   {
     "category": "NBA",
@@ -220,7 +234,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T15:57:35Z"
+    "scraped_at": "2026-12-27T16:25:29Z"
   },
   {
     "category": "NBA",
@@ -244,7 +258,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T15:57:35Z"
+    "scraped_at": "2026-12-27T16:25:29Z"
   },
   {
     "category": "NBA",
@@ -268,7 +282,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T15:57:35Z"
+    "scraped_at": "2026-12-27T16:25:29Z"
   },
   {
     "category": "NBA",
@@ -282,9 +296,16 @@
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/958b537fcd11636c07133aa1bed99950-thumbnail.jpg",
     "logo_source": "ppv",
     "streams": [
+      "https://admin2.formaturamaxi.com.br/nba11.m3u8",
       "https://admin2.formaturamaxi.com.br/nba12.m3u8"
     ],
     "stream_diagnostics": {
+      "https://admin2.formaturamaxi.com.br/nba11.m3u8": {
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
+        "source": "playwright"
+      },
       "https://admin2.formaturamaxi.com.br/nba12.m3u8": {
         "status": "unverified_upcoming",
         "method": "none",
@@ -292,7 +313,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T15:57:35Z"
+    "scraped_at": "2026-12-27T16:25:29Z"
   },
   {
     "category": "Fighting",
@@ -306,9 +327,16 @@
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
     "streams": [
+      "https://admin2.formaturamaxi.com.br/nba11.m3u8",
       "https://admin2.formaturamaxi.com.br/wwe.m3u8"
     ],
     "stream_diagnostics": {
+      "https://admin2.formaturamaxi.com.br/nba11.m3u8": {
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
+        "source": "playwright"
+      },
       "https://admin2.formaturamaxi.com.br/wwe.m3u8": {
         "status": "unverified_upcoming",
         "method": "none",
@@ -316,7 +344,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T15:57:35Z"
+    "scraped_at": "2026-12-27T16:25:29Z"
   },
   {
     "category": "Fighting",
@@ -330,10 +358,17 @@
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
     "streams": [
+      "https://admin2.formaturamaxi.com.br/nba11.m3u8",
       "https://admin2.formaturamaxi.com.br/ppv.m3u8",
       "https://admin2.formaturamaxi.com.br/ppvalt.m3u8"
     ],
     "stream_diagnostics": {
+      "https://admin2.formaturamaxi.com.br/nba11.m3u8": {
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
+        "source": "playwright"
+      },
       "https://admin2.formaturamaxi.com.br/ppv.m3u8": {
         "status": "unverified_upcoming",
         "method": "none",
@@ -347,7 +382,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T15:57:35Z"
+    "scraped_at": "2026-12-27T16:25:29Z"
   },
   {
     "category": "Fighting",
@@ -361,9 +396,16 @@
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
     "streams": [
+      "https://admin2.formaturamaxi.com.br/nba11.m3u8",
       "https://admin2.formaturamaxi.com.br/wwe.m3u8"
     ],
     "stream_diagnostics": {
+      "https://admin2.formaturamaxi.com.br/nba11.m3u8": {
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
+        "source": "playwright"
+      },
       "https://admin2.formaturamaxi.com.br/wwe.m3u8": {
         "status": "unverified_upcoming",
         "method": "none",
@@ -371,7 +413,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T15:57:35Z"
+    "scraped_at": "2026-12-27T16:25:29Z"
   },
   {
     "category": "Fighting",
@@ -386,7 +428,9 @@
     "logo_source": "fallback",
     "streams": [
       "https://admin2.formaturamaxi.com.br/aew.m3u8",
-      "https://admin2.formaturamaxi.com.br/aewalt.m3u8"
+      "https://admin2.formaturamaxi.com.br/aewalt.m3u8",
+      "https://admin2.formaturamaxi.com.br/nba10.m3u8",
+      "https://admin2.formaturamaxi.com.br/nba11.m3u8"
     ],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/aew.m3u8": {
@@ -400,9 +444,21 @@
         "method": "none",
         "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
+      },
+      "https://admin2.formaturamaxi.com.br/nba10.m3u8": {
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
+        "source": "playwright"
+      },
+      "https://admin2.formaturamaxi.com.br/nba11.m3u8": {
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
+        "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T15:57:35Z"
+    "scraped_at": "2026-12-27T16:25:29Z"
   },
   {
     "category": "Fighting",
@@ -416,10 +472,17 @@
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
     "streams": [
+      "https://admin2.formaturamaxi.com.br/nba11.m3u8",
       "https://admin2.formaturamaxi.com.br/ppv.m3u8",
       "https://admin2.formaturamaxi.com.br/ppvalt.m3u8"
     ],
     "stream_diagnostics": {
+      "https://admin2.formaturamaxi.com.br/nba11.m3u8": {
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
+        "source": "playwright"
+      },
       "https://admin2.formaturamaxi.com.br/ppv.m3u8": {
         "status": "unverified_upcoming",
         "method": "none",
@@ -433,7 +496,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T15:57:35Z"
+    "scraped_at": "2026-12-27T16:25:29Z"
   },
   {
     "category": "Fighting",
@@ -447,10 +510,17 @@
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
     "streams": [
+      "https://admin2.formaturamaxi.com.br/nba11.m3u8",
       "https://admin2.formaturamaxi.com.br/ppv.m3u8",
       "https://admin2.formaturamaxi.com.br/ppvalt.m3u8"
     ],
     "stream_diagnostics": {
+      "https://admin2.formaturamaxi.com.br/nba11.m3u8": {
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
+        "source": "playwright"
+      },
       "https://admin2.formaturamaxi.com.br/ppv.m3u8": {
         "status": "unverified_upcoming",
         "method": "none",
@@ -464,7 +534,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T15:57:35Z"
+    "scraped_at": "2026-12-27T16:25:29Z"
   },
   {
     "category": "Fighting",
@@ -478,9 +548,16 @@
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
     "streams": [
+      "https://admin2.formaturamaxi.com.br/nba11.m3u8",
       "https://admin2.formaturamaxi.com.br/wwe.m3u8"
     ],
     "stream_diagnostics": {
+      "https://admin2.formaturamaxi.com.br/nba11.m3u8": {
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
+        "source": "playwright"
+      },
       "https://admin2.formaturamaxi.com.br/wwe.m3u8": {
         "status": "unverified_upcoming",
         "method": "none",
@@ -488,6 +565,6 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T15:57:35Z"
+    "scraped_at": "2026-12-27T16:25:29Z"
   }
 ]

@@ -8,6 +8,11 @@ https://admin.formaturamaxi.com.br/nba.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-2
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
 #EXTVLCOPT:http-user-agent=RoxiePlayer/1.0 (Linux;Android 14) AndroidXMedia3/1.5.1
+https://admin2.formaturamaxi.com.br/nba.m3u8
+#EXTINF:-1 tvg-id="live-2" tvg-name="Washington Wizards vs Cleveland Cavaliers — Feed 2" tvg-logo="https://static.ppvservices.st/assets/thumb/7e7adb9d47b78097af1fcaa4bf2bad98-thumbnail.jpg" group-title="Basketball" x-stream-status="unverified",Washington Wizards vs Cleveland Cavaliers — Feed 2
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-2
+#EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
+#EXTVLCOPT:http-user-agent=RoxiePlayer/1.0 (Linux;Android 14) AndroidXMedia3/1.5.1
 https://admin2.formaturamaxi.com.br/nba2.m3u8
 #EXTINF:-1 tvg-id="live-3" tvg-name="Charlotte Hornets vs Miami Heat" tvg-logo="https://static.ppvservices.st/assets/thumb/5963276f96287641b0a9e2e65697e17f-thumbnail.jpg" group-title="Basketball" x-stream-status="unverified",Charlotte Hornets vs Miami Heat
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-3
