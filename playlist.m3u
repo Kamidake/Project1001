@@ -29,6 +29,11 @@ https://admin2.formaturamaxi.com.br/nba4.m3u8
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
 #EXTVLCOPT:http-user-agent=ExoPlayer
 https://admin2.formaturamaxi.com.br/nba5.m3u8
+#EXTINF:-1 tvg-id="live-6" tvg-name="Utah Jazz vs Sacramento Kings" tvg-logo="https://static.ppvservices.st/assets/thumb/814858e3f40f81b875f862331fc8a4ff-thumbnail.jpg" group-title="Basketball" x-stream-status="unverified",Utah Jazz vs Sacramento Kings
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-6
+#EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
+#EXTVLCOPT:http-user-agent=ExoPlayer
+https://admin2.formaturamaxi.com.br/nba6.m3u8
 #EXTINF:-1 tvg-id="live-7" tvg-name="Portland Trail Blazers vs Detroit Pistons" tvg-logo="https://static.ppvservices.st/assets/thumb/6a792955fc1fb966614c9d2e76483a83-thumbnail.jpg" group-title="Basketball" x-stream-status="unverified",Portland Trail Blazers vs Detroit Pistons
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-7
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
@@ -44,6 +49,11 @@ https://admin2.formaturamaxi.com.br/nba8.m3u8
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
 #EXTVLCOPT:http-user-agent=ExoPlayer
 https://admin2.formaturamaxi.com.br/nba9.m3u8
+#EXTINF:-1 tvg-id="live-9" tvg-name="Indiana Pacers vs Denver Nuggets — Feed 2" tvg-logo="https://static.ppvservices.st/assets/thumb/434564daf1051534f22d4ef7cdd34aed-thumbnail.jpg" group-title="Basketball" x-stream-status="unverified",Indiana Pacers vs Denver Nuggets — Feed 2
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-9
+#EXTVLCOPT:http-origin=https://admin2.shadow-ran.online
+#EXTVLCOPT:http-user-agent=ExoPlayer
+https://admin2.shadow-ran.online/nba8.m3u8
 #EXTINF:-1 tvg-id="live-10" tvg-name="Minnesota Timberwolves vs Golden State Warriors" tvg-logo="https://static.ppvservices.st/assets/thumb/8c86109955f7c5dbd82f2578ea2fff05-thumbnail.jpg" group-title="Basketball" x-stream-status="unverified",Minnesota Timberwolves vs Golden State Warriors
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-10
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
