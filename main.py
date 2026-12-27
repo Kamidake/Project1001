@@ -3,6 +3,7 @@ import json
 import logging
 import os
 import re
+import subprocess
 import threading
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -20,11 +21,12 @@ from playwright.sync_api import TimeoutError as PWTimeout, sync_playwright
 # then: playwright install chromium
 # ---------------------------------------------------------------------------
 
-UA = (
+UA = os.getenv(
+    "USER_AGENT",
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
     "AppleWebKit/537.36 (KHTML, like Gecko) "
-    "Chrome/159.0.0.0 Safari/537.36"
-)
+    "Chrome/159.0.0.0 Safari/537.36",
+).strip()
 
 BASE_URL = os.getenv("ROXIE_BASE", "https://roxiestreams.su").rstrip("/")
 MIRRORS = [
@@ -55,6 +57,8 @@ EPG_DURATION_HOURS = float(os.getenv("EPG_DURATION_HOURS", "3.0"))
 EPG_TIMEZONE = os.getenv("EPG_TIMEZONE", "Asia/Manila").strip() or "Asia/Manila"
 EPG_OFFSET_HOURS = float(os.getenv("EPG_OFFSET_HOURS", "8.0"))
 KEYS_SIDECAR = os.getenv("KEYS_SIDECAR", "clearkey_overrides.json")
+OUTPUT_STATUS_LOG = os.getenv("OUTPUT_STATUS_LOG", "stream_status.jsonl")
+CHECK_EXOPLAYER = os.getenv("CHECK_EXOPLAYER", "1") == "1"
 USE_REQUESTS = os.getenv("USE_REQUESTS", "0") == "1"
 INCLUDE_UPCOMING_PLACEHOLDERS = os.getenv("INCLUDE_UPCOMING_PLACEHOLDERS", "0") == "1"
 ALLOW_NBA_STREAMS = os.getenv("ALLOW_NBA_STREAMS", "1") == "1"
@@ -496,7 +500,7 @@ def check_stream(url, cookies: dict | None = None, referer: str | None = None) -
                 stream=True,
             )
             code = r.status_code
-            if code not in (200, 206):
+            if code != 200:
                 r.close()
                 reasons.append(f"{label}:http_{code}")
                 continue
@@ -571,6 +575,103 @@ def verify_urls_parallel(
 
     ordered = sorted(alive, key=lambda u: (1 if ".mpd" in u.lower() else 0, u))
     return ordered, diagnostics
+
+
+def check_exoplayer_compatible(
+    url: str,
+    referer: str | None = None,
+    cookies: dict | None = None,
+    timeout: int = 12,
+) -> tuple[bool, str]:
+    """Best-effort ExoPlayer/Media3 pre-check: HLS variant/segment probe + ffprobe track check."""
+    hdrs = stream_headers_for(url, referer=referer)
+    low = (url or "").lower()
+
+    if ".m3u8" in low:
+        try:
+            r = requests.get(
+                url,
+                headers=hdrs,
+                cookies=cookies or {},
+                timeout=timeout,
+                allow_redirects=True,
+            )
+            if r.status_code != 200:
+                return False, f"hls_http_{r.status_code}"
+            lines = [
+                ln.strip()
+                for ln in (r.text or "").splitlines()
+                if ln.strip() and not ln.startswith("#")
+            ]
+            if not lines:
+                return False, "hls_empty_variants_or_segments"
+
+            first_uri = urljoin(r.url, lines[0])
+            vr = requests.get(
+                first_uri,
+                headers=hdrs,
+                cookies=cookies or {},
+                timeout=timeout,
+                allow_redirects=True,
+            )
+            if vr.status_code != 200:
+                return False, f"variant_http_{vr.status_code}"
+
+            if "#EXTINF" in (vr.text or ""):
+                seg_lines = [
+                    ln.strip()
+                    for ln in vr.text.splitlines()
+                    if ln.strip() and not ln.startswith("#")
+                ]
+                if not seg_lines:
+                    return False, "media_playlist_no_segments"
+                seg_url = urljoin(vr.url, seg_lines[0])
+                sr = requests.get(
+                    seg_url,
+                    headers=hdrs,
+                    cookies=cookies or {},
+                    timeout=timeout,
+                    allow_redirects=True,
+                    stream=True,
+                )
+                seg_code = sr.status_code
+                sr.close()
+                if seg_code not in (200, 206):
+                    return False, f"segment_http_{seg_code}"
+        except Exception as exc:
+            return False, f"hls_probe_err:{type(exc).__name__}"
+
+    raw_headers = (
+        f"User-Agent: {hdrs['User-Agent']}\r\n"
+        f"Referer: {hdrs['Referer']}\r\n"
+        f"Origin: {hdrs['Origin']}\r\n"
+    )
+    cmd = [
+        "ffprobe",
+        "-v", "error",
+        "-headers", raw_headers,
+        "-analyzeduration", "2000000",
+        "-probesize", "2000000",
+        "-show_streams",
+        "-of", "json",
+        url,
+    ]
+    try:
+        proc = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+        if proc.returncode != 0:
+            err = (proc.stderr or "").strip().splitlines()[-1:] or ["ffprobe_failed"]
+            return False, f"ffprobe:{err[0][:100]}"
+        info = json.loads(proc.stdout or "{}")
+        codecs = {s.get("codec_type") for s in (info.get("streams") or [])}
+        if "video" not in codecs:
+            return False, "no_video_track"
+        return True, f"exoplayer_probe_ok({','.join(sorted(c for c in codecs if c))})"
+    except FileNotFoundError:
+        return False, "ffprobe_not_installed"
+    except subprocess.TimeoutExpired:
+        return False, "ffprobe_timeout"
+    except Exception as exc:
+        return False, f"ffprobe_err:{type(exc).__name__}"
 
 
 # ---------------------------------------------------------------------------
@@ -776,7 +877,7 @@ def extract_streams_playwright_domains(page_obj, page_url):
         if ".m3u8" in low or ".mpd" in low:
             found = MANIFEST_REGEX.findall(u) or ([u] if (".m3u8" in low or ".mpd" in low) else [])
             captured_urls.update(found)
-            if response.status in (200, 206):
+            if response.status == 200:
                 try:
                     body = response.text()
                     ok, detail = looks_like_manifest(body, u)
@@ -1095,6 +1196,22 @@ def main():
                     if info["status"] == "failed" and u in pw_fail_reasons:
                         info["reason"] = f"{pw_fail_reasons[u]} | {info['reason']}"
 
+                if CHECK_EXOPLAYER and verified:
+                    with ThreadPoolExecutor(max_workers=min(VERIFY_WORKERS, len(verified))) as pool:
+                        exo_futs = {
+                            pool.submit(check_exoplayer_compatible, u, url, pw_cookies): u
+                            for u in verified
+                        }
+                        for fut in as_completed(exo_futs):
+                            u = exo_futs[fut]
+                            try:
+                                exo_ok, exo_reason = fut.result()
+                            except Exception as exc:
+                                exo_ok, exo_reason = False, f"exo_err:{type(exc).__name__}"
+                            if u in diag_map:
+                                diag_map[u]["exoplayer_playable"] = exo_ok
+                                diag_map[u]["exoplayer_reason"] = exo_reason
+
                 log.info(f"    Live verified: {len(verified)}/{len(raw)} candidates")
                 for u, info in diag_map.items():
                     if info["status"] == "failed":
@@ -1258,6 +1375,43 @@ def main():
     atomic_write(OUTPUT_JSON, json.dumps(json_output, indent=2, ensure_ascii=False))
     epg_xml = build_epg_xml(all_events, now_utc=datetime.now(timezone.utc))
     atomic_write(OUTPUT_EPG, epg_xml)
+
+    status_records = []
+    for ev in json_output:
+        diags = ev.get("stream_diagnostics") or {}
+        if not diags:
+            status_records.append({
+                "scraped_at": ev["scraped_at"],
+                "tvg_id": ev["tvg_id"],
+                "category": ev["category"],
+                "title": ev["title"],
+                "is_live": ev["is_live"],
+                "url": "",
+                "status": "no_streams",
+                "method": "none",
+                "reason": "no_streams_found",
+            })
+            continue
+        for u, diag in diags.items():
+            status_records.append({
+                "scraped_at": ev["scraped_at"],
+                "tvg_id": ev["tvg_id"],
+                "category": ev["category"],
+                "title": ev["title"],
+                "is_live": ev["is_live"],
+                "url": u,
+                **diag,
+            })
+    jsonl_content = "\n".join(json.dumps(rec, ensure_ascii=False) for rec in status_records)
+    if os.getenv("APPEND_STATUS_LOG", "0") == "1":
+        parent = os.path.dirname(os.path.abspath(OUTPUT_STATUS_LOG))
+        if parent:
+            os.makedirs(parent, exist_ok=True)
+        if jsonl_content:
+            with open(OUTPUT_STATUS_LOG, "a", encoding="utf-8", newline="\n") as f:
+                f.write(jsonl_content + "\n")
+    else:
+        atomic_write(OUTPUT_STATUS_LOG, (jsonl_content + "\n") if jsonl_content else "")
 
     log.info(
         f"Saved {OUTPUT_M3U} ({playable_count} playable entries, {len(missing_key_mpds)} keyless MPD queued) "
