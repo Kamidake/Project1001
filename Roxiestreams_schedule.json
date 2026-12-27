@@ -21,7 +21,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T12:44:48Z"
+    "scraped_at": "2026-12-27T13:20:16Z"
   },
   {
     "category": "NBA",
@@ -45,7 +45,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T12:44:48Z"
+    "scraped_at": "2026-12-27T13:20:16Z"
   },
   {
     "category": "NBA",
@@ -69,7 +69,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T12:44:48Z"
+    "scraped_at": "2026-12-27T13:20:16Z"
   },
   {
     "category": "NBA",
@@ -100,7 +100,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T12:44:48Z"
+    "scraped_at": "2026-12-27T13:20:16Z"
   },
   {
     "category": "NBA",
@@ -124,7 +124,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T12:44:48Z"
+    "scraped_at": "2026-12-27T13:20:16Z"
   },
   {
     "category": "NBA",
@@ -137,18 +137,9 @@
     "tvg_id": "live-6",
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/814858e3f40f81b875f862331fc8a4ff-thumbnail.jpg",
     "logo_source": "ppv",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/nba6.m3u8"
-    ],
-    "stream_diagnostics": {
-      "https://admin2.formaturamaxi.com.br/nba6.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
-        "source": "playwright"
-      }
-    },
-    "scraped_at": "2026-12-27T12:44:48Z"
+    "streams": [],
+    "stream_diagnostics": {},
+    "scraped_at": "2026-12-27T13:20:16Z"
   },
   {
     "category": "NBA",
@@ -172,7 +163,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T12:44:48Z"
+    "scraped_at": "2026-12-27T13:20:16Z"
   },
   {
     "category": "NBA",
@@ -196,7 +187,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T12:44:48Z"
+    "scraped_at": "2026-12-27T13:20:16Z"
   },
   {
     "category": "NBA",
@@ -220,7 +211,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T12:44:48Z"
+    "scraped_at": "2026-12-27T13:20:16Z"
   },
   {
     "category": "NBA",
@@ -244,7 +235,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T12:44:48Z"
+    "scraped_at": "2026-12-27T13:20:16Z"
   },
   {
     "category": "NBA",
@@ -268,7 +259,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T12:44:48Z"
+    "scraped_at": "2026-12-27T13:20:16Z"
   },
   {
     "category": "NBA",
@@ -292,7 +283,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T12:44:48Z"
+    "scraped_at": "2026-12-27T13:20:16Z"
   },
   {
     "category": "Fighting",
@@ -316,7 +307,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T12:44:48Z"
+    "scraped_at": "2026-12-27T13:20:16Z"
   },
   {
     "category": "Fighting",
@@ -347,7 +338,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T12:44:48Z"
+    "scraped_at": "2026-12-27T13:20:16Z"
   },
   {
     "category": "Fighting",
@@ -371,7 +362,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T12:44:48Z"
+    "scraped_at": "2026-12-27T13:20:16Z"
   },
   {
     "category": "Fighting",
@@ -402,7 +393,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T12:44:48Z"
+    "scraped_at": "2026-12-27T13:20:16Z"
   },
   {
     "category": "Fighting",
@@ -433,7 +424,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T12:44:48Z"
+    "scraped_at": "2026-12-27T13:20:16Z"
   },
   {
     "category": "Fighting",
@@ -464,7 +455,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T12:44:48Z"
+    "scraped_at": "2026-12-27T13:20:16Z"
   },
   {
     "category": "Fighting",
@@ -488,6 +479,6 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T12:44:48Z"
+    "scraped_at": "2026-12-27T13:20:16Z"
   }
 ]
