@@ -7,9 +7,9 @@ import threading
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
-from zoneinfo import ZoneInfo
 from difflib import SequenceMatcher
 from urllib.parse import parse_qs, urljoin, urlparse
+from zoneinfo import ZoneInfo
 
 import requests
 from bs4 import BeautifulSoup
@@ -53,7 +53,7 @@ OUTPUT_MPD_QUEUE = os.getenv("OUTPUT_MPD_QUEUE", "mpd_needs_keys.json")
 OUTPUT_EPG = os.getenv("OUTPUT_EPG", "epg.xml")
 EPG_DURATION_HOURS = float(os.getenv("EPG_DURATION_HOURS", "3.0"))
 EPG_TIMEZONE = os.getenv("EPG_TIMEZONE", "Asia/Manila").strip() or "Asia/Manila"
-EPG_OFFSET_HOURS = float(os.getenv("EPG_OFFSET_HOURS", "16.0"))
+EPG_OFFSET_HOURS = float(os.getenv("EPG_OFFSET_HOURS", "8.0"))
 KEYS_SIDECAR = os.getenv("KEYS_SIDECAR", "clearkey_overrides.json")
 USE_REQUESTS = os.getenv("USE_REQUESTS", "0") == "1"
 INCLUDE_UPCOMING_PLACEHOLDERS = os.getenv("INCLUDE_UPCOMING_PLACEHOLDERS", "0") == "1"
@@ -869,20 +869,19 @@ def extract_streams_playwright_domains(page_obj, page_url):
     )
 
 
-
 def _epg_tz():
     if EPG_OFFSET_HOURS is not None:
         return timezone(timedelta(hours=EPG_OFFSET_HOURS))
     try:
         return ZoneInfo(EPG_TIMEZONE)
     except Exception:
-        return timezone(timedelta(hours=16))
+        return timezone(timedelta(hours=8))
 
 
 def _xmltv_ts(dt: datetime) -> str:
     tz = _epg_tz()
     local_dt = dt.astimezone(tz)
-    offset = local_dt.strftime("%z") or "+1600"
+    offset = local_dt.strftime("%z") or "+0800"
     return f"{local_dt.strftime('%Y%m%d%H%M%S')} {offset}"
 
 
@@ -937,7 +936,6 @@ def make_event_tvg_id(event: dict, fallback_idx: int = 0) -> str:
     return f"live-{num}"
 
 
-
 def build_epg_xml(events: list[dict], now_utc: datetime | None = None) -> str:
     """Build an XMLTV EPG document from scraped Roxiestreams events."""
     now_dt = now_utc or datetime.now(timezone.utc)
@@ -962,8 +960,6 @@ def build_epg_xml(events: list[dict], now_utc: datetime | None = None) -> str:
         stop_dt = datetime.fromtimestamp(start_dt.timestamp() + duration_sec, tz=timezone.utc)
 
         title = ev.get("title") or "Live Event"
-        status_tag = "LIVE" if ev.get("is_live") else "UPCOMING"
-        desc = f"{status_tag} - {ev.get('category', 'Sports')} ({ev.get('start_time', 'N/A')}) | {ev.get('stream_url', '')}"
 
         prog_lines = [
             f'  <programme start="{_xmltv_ts(start_dt)}" stop="{_xmltv_ts(stop_dt)}" channel="{_xml_escape(ch_id)}">',
@@ -1128,7 +1124,6 @@ def main():
             continue
 
         live_tvg_counter += 1
-        tag = "[LIVE]" if event["is_live"] else "[UPCOMING]"
         tvg_logo = match_event_logo(event["title"], ppv_logos, event.get("group", ""))
         fallback_used = bool(tvg_logo) and tvg_logo == fallback_logo_for_group(event.get("group", ""))
         event["tvg_logo"] = tvg_logo
@@ -1245,3 +1240,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+```[cite: 6]
