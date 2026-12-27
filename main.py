@@ -7,9 +7,9 @@ import threading
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
-from zoneinfo import ZoneInfo
 from difflib import SequenceMatcher
 from urllib.parse import parse_qs, urljoin, urlparse
+from zoneinfo import ZoneInfo
 
 import requests
 from bs4 import BeautifulSoup
@@ -57,6 +57,7 @@ EPG_OFFSET_HOURS = float(os.getenv("EPG_OFFSET_HOURS", "8.0"))
 KEYS_SIDECAR = os.getenv("KEYS_SIDECAR", "clearkey_overrides.json")
 USE_REQUESTS = os.getenv("USE_REQUESTS", "0") == "1"
 INCLUDE_UPCOMING_PLACEHOLDERS = os.getenv("INCLUDE_UPCOMING_PLACEHOLDERS", "0") == "1"
+ALLOW_NBA_STREAMS = os.getenv("ALLOW_NBA_STREAMS", "1") == "1"
 VERIFY_WORKERS = 16
 
 ALLOWED_GROUPS = {"Basketball", "Combat Sports"}
@@ -869,7 +870,6 @@ def extract_streams_playwright_domains(page_obj, page_url):
     )
 
 
-
 def _epg_tz():
     if EPG_OFFSET_HOURS is not None:
         return timezone(timedelta(hours=EPG_OFFSET_HOURS))
@@ -935,7 +935,6 @@ def make_event_tvg_id(event: dict, fallback_idx: int = 0) -> str:
         return existing
     num = fallback_idx if fallback_idx > 0 else 1
     return f"live-{num}"
-
 
 
 def build_epg_xml(events: list[dict], now_utc: datetime | None = None) -> str:
@@ -1041,9 +1040,18 @@ def main():
             for cat_path, _cat_label in missing_categories:
                 all_events.extend(pw_cats.get(cat_path, []))
 
+        allowed_groups = set(ALLOWED_GROUPS)
+        allowed_cats = set(ALLOWED_CAT_SLUGS)
+        if ALLOW_NBA_STREAMS:
+            allowed_groups.add("Basketball")
+            allowed_cats.add("nba")
+        else:
+            allowed_groups.discard("Basketball")
+            allowed_cats.discard("nba")
+
         all_events = [
             ev for ev in all_events
-            if ev.get("group") in ALLOWED_GROUPS and ev.get("cat_slug") in ALLOWED_CAT_SLUGS
+            if ev.get("group") in allowed_groups and ev.get("cat_slug") in allowed_cats
         ]
         log.info(f"\nTotal filtered events (Basketball & Combat Sports): {len(all_events)}")
 
@@ -1124,7 +1132,12 @@ def main():
     live_tvg_counter = 0
 
     for event in all_events:
-        if event.get("group") not in ALLOWED_GROUPS:
+        active_groups = set(ALLOWED_GROUPS)
+        if ALLOW_NBA_STREAMS:
+            active_groups.add("Basketball")
+        else:
+            active_groups.discard("Basketball")
+        if event.get("group") not in active_groups:
             continue
 
         live_tvg_counter += 1
@@ -1239,7 +1252,7 @@ def main():
             "scraped_at":         now,
         }
         for ev in all_events
-        if ev.get("group") in ALLOWED_GROUPS
+        if ev.get("group") in active_groups
     ]
     atomic_write(OUTPUT_JSON, json.dumps(json_output, indent=2, ensure_ascii=False))
     epg_xml = build_epg_xml(all_events, now_utc=datetime.now(timezone.utc))
