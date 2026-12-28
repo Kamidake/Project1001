@@ -1,267 +1,99 @@
 [
   {
     "category": "NBA",
-    "title": "Oklahoma City Thunder vs Houston Rockets",
-    "start_time": "Dec 27, 2026, 8:30 PM",
-    "is_live": true,
+    "title": "New Orleans Pelicans vs Toronto Raptors",
+    "start_time": "Dec 29, 2026, 12:30 AM",
+    "is_live": false,
     "stream_page": "https://roxiestreams.su/nba-streams-1",
     "group": "Basketball",
     "epg_id": "live-1",
     "tvg_id": "live-1",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/db7256f893de96c1eeb3db7a272ef4a8-thumbnail.jpg",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/22b477266cbf95c2c4106bd5ddcf3f2b-thumbnail.jpg",
     "logo_source": "ppv",
-    "streams": [],
+    "streams": [
+      "https://admin2.formaturamaxi.com.br/nba.m3u8"
+    ],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/nba.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T05:15:24Z"
+    "scraped_at": "2026-12-28T09:01:54Z"
   },
   {
     "category": "NBA",
-    "title": "Washington Wizards vs Cleveland Cavaliers",
-    "start_time": "Dec 27, 2026, 11:00 PM",
-    "is_live": true,
+    "title": "Cleveland Cavaliers vs Boston Celtics",
+    "start_time": "Dec 29, 2026, 1:00 AM",
+    "is_live": false,
     "stream_page": "https://roxiestreams.su/nba-streams-2",
     "group": "Basketball",
     "epg_id": "live-2",
     "tvg_id": "live-2",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/bc42d26eae70fe793f0a6a014bf9cfc7-thumbnail.jpg",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/486afb96e279db41b8b59bccb5b68368-thumbnail.jpg",
     "logo_source": "ppv",
-    "streams": [],
+    "streams": [
+      "https://admin2.formaturamaxi.com.br/nba2.m3u8"
+    ],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/nba2.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T05:15:24Z"
+    "scraped_at": "2026-12-28T09:01:54Z"
   },
   {
     "category": "NBA",
-    "title": "Charlotte Hornets vs Miami Heat",
-    "start_time": "Dec 27, 2026, 11:00 PM",
-    "is_live": true,
+    "title": "Golden State Warriors vs Phoenix Suns",
+    "start_time": "Dec 29, 2026, 2:00 AM",
+    "is_live": false,
     "stream_page": "https://roxiestreams.su/nba-streams-3",
     "group": "Basketball",
     "epg_id": "live-3",
     "tvg_id": "live-3",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/ad52638bf4ad1e67ec333813493db956-thumbnail.jpg",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/dfc64f7d53acd09851dc99a6dea3bcae-thumbnail.jpg",
     "logo_source": "ppv",
-    "streams": [],
+    "streams": [
+      "https://admin2.formaturamaxi.com.br/nba3.m3u8"
+    ],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/nba3.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T05:15:24Z"
+    "scraped_at": "2026-12-28T09:01:54Z"
   },
   {
     "category": "NBA",
-    "title": "Brooklyn Nets vs New York Knicks",
-    "start_time": "Dec 27, 2026, 11:00 PM",
-    "is_live": true,
+    "title": "Minnesota Timberwolves vs Denver Nuggets",
+    "start_time": "Dec 29, 2026, 3:30 AM",
+    "is_live": false,
     "stream_page": "https://roxiestreams.su/nba-streams-4",
     "group": "Basketball",
     "epg_id": "live-4",
     "tvg_id": "live-4",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/99240bbab98d8e67e443c69b2a5717cc-thumbnail.jpg",
-    "logo_source": "ppv",
-    "streams": [],
-    "stream_diagnostics": {
-      "https://admin2.formaturamaxi.com.br/nba4.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
-        "source": "playwright"
-      }
-    },
-    "scraped_at": "2026-12-28T05:15:24Z"
-  },
-  {
-    "category": "NBA",
-    "title": "Milwaukee Bucks vs Orlando Magic",
-    "start_time": "Dec 27, 2026, 11:00 PM",
-    "is_live": true,
-    "stream_page": "https://roxiestreams.su/nba-streams-5",
-    "group": "Basketball",
-    "epg_id": "live-5",
-    "tvg_id": "live-5",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/db7256f893de96c1eeb3db7a272ef4a8-thumbnail.jpg",
-    "logo_source": "ppv",
-    "streams": [],
-    "stream_diagnostics": {
-      "https://admin2.formaturamaxi.com.br/nba5.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
-        "source": "playwright"
-      }
-    },
-    "scraped_at": "2026-12-28T05:15:24Z"
-  },
-  {
-    "category": "NBA",
-    "title": "Utah Jazz vs Sacramento Kings",
-    "start_time": "Dec 27, 2026, 11:00 PM",
-    "is_live": true,
-    "stream_page": "https://roxiestreams.su/nba-streams-6",
-    "group": "Basketball",
-    "epg_id": "live-6",
-    "tvg_id": "live-6",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/4b38da6dcaa310e133163318ea160bed-thumbnail.jpg",
-    "logo_source": "ppv",
-    "streams": [],
-    "stream_diagnostics": {
-      "https://admin2.formaturamaxi.com.br/nba6.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
-        "source": "playwright"
-      }
-    },
-    "scraped_at": "2026-12-28T05:15:24Z"
-  },
-  {
-    "category": "NBA",
-    "title": "Portland Trail Blazers vs Detroit Pistons",
-    "start_time": "Dec 28, 2026, 12:00 AM",
-    "is_live": true,
-    "stream_page": "https://roxiestreams.su/nba-streams-7",
-    "group": "Basketball",
-    "epg_id": "live-7",
-    "tvg_id": "live-7",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/99240bbab98d8e67e443c69b2a5717cc-thumbnail.jpg",
-    "logo_source": "ppv",
-    "streams": [],
-    "stream_diagnostics": {
-      "https://admin2.formaturamaxi.com.br/nba7.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
-        "source": "playwright"
-      }
-    },
-    "scraped_at": "2026-12-28T05:15:24Z"
-  },
-  {
-    "category": "NBA",
-    "title": "Atlanta Hawks vs San Antonio Spurs",
-    "start_time": "Dec 28, 2026, 12:00 AM",
-    "is_live": true,
-    "stream_page": "https://roxiestreams.su/nba-streams-8",
-    "group": "Basketball",
-    "epg_id": "live-8",
-    "tvg_id": "live-8",
-    "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nba-us.png",
-    "logo_source": "fallback",
-    "streams": [],
-    "stream_diagnostics": {
-      "https://admin2.formaturamaxi.com.br/nba8.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
-        "source": "playwright"
-      }
-    },
-    "scraped_at": "2026-12-28T05:15:24Z"
-  },
-  {
-    "category": "NBA",
-    "title": "Indiana Pacers vs Denver Nuggets",
-    "start_time": "Dec 28, 2026, 1:00 AM",
-    "is_live": true,
-    "stream_page": "https://roxiestreams.su/nba-streams-9",
-    "group": "Basketball",
-    "epg_id": "live-9",
-    "tvg_id": "live-9",
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/f8a670bae2ec5c3260b7117b80250254-thumbnail.jpg",
     "logo_source": "ppv",
-    "streams": [],
-    "stream_diagnostics": {
-      "https://admin2.formaturamaxi.com.br/nba9.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
-        "source": "playwright"
-      }
-    },
-    "scraped_at": "2026-12-28T05:15:24Z"
-  },
-  {
-    "category": "NBA",
-    "title": "Minnesota Timberwolves vs Golden State Warriors",
-    "start_time": "Dec 28, 2026, 1:30 AM",
-    "is_live": true,
-    "stream_page": "https://roxiestreams.su/nba-streams-10",
-    "group": "Basketball",
-    "epg_id": "live-10",
-    "tvg_id": "live-10",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/f8a670bae2ec5c3260b7117b80250254-thumbnail.jpg",
-    "logo_source": "ppv",
-    "streams": [],
+    "streams": [
+      "https://admin2.formaturamaxi.com.br/nba4.m3u8"
+    ],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/nba4.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T05:15:24Z"
-  },
-  {
-    "category": "NBA",
-    "title": "Philadelphia 76ers vs Los Angeles Clippers",
-    "start_time": "Dec 28, 2026, 2:00 AM",
-    "is_live": true,
-    "stream_page": "https://roxiestreams.su/nba-streams-11",
-    "group": "Basketball",
-    "epg_id": "live-11",
-    "tvg_id": "live-11",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/4b38da6dcaa310e133163318ea160bed-thumbnail.jpg",
-    "logo_source": "ppv",
-    "streams": [],
-    "stream_diagnostics": {
-      "https://admin2.formaturamaxi.com.br/nba11.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
-        "source": "playwright"
-      }
-    },
-    "scraped_at": "2026-12-28T05:15:24Z"
-  },
-  {
-    "category": "NBA",
-    "title": "Memphis Grizzlies vs Los Angeles Lakers",
-    "start_time": "Dec 28, 2026, 2:00 AM",
-    "is_live": true,
-    "stream_page": "https://roxiestreams.su/nba-streams-12",
-    "group": "Basketball",
-    "epg_id": "live-12",
-    "tvg_id": "live-12",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/46198e35ec537a639b27a94122a9dab6-thumbnail.jpg",
-    "logo_source": "ppv",
-    "streams": [],
-    "stream_diagnostics": {
-      "https://admin2.formaturamaxi.com.br/nba12.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
-        "source": "playwright"
-      }
-    },
-    "scraped_at": "2026-12-28T05:15:24Z"
+    "scraped_at": "2026-12-28T09:01:54Z"
   },
   {
     "category": "Fighting",
@@ -270,8 +102,8 @@
     "is_live": false,
     "stream_page": "https://roxiestreams.su/wwe-streams",
     "group": "Combat Sports",
-    "epg_id": "live-13",
-    "tvg_id": "live-13",
+    "epg_id": "live-5",
+    "tvg_id": "live-5",
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
     "streams": [
@@ -285,7 +117,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T05:15:24Z"
+    "scraped_at": "2026-12-28T09:01:54Z"
   },
   {
     "category": "Fighting",
@@ -294,8 +126,8 @@
     "is_live": false,
     "stream_page": "https://roxiestreams.su/ppv-streams-1",
     "group": "Combat Sports",
-    "epg_id": "live-14",
-    "tvg_id": "live-14",
+    "epg_id": "live-6",
+    "tvg_id": "live-6",
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
     "streams": [
@@ -316,7 +148,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T05:15:24Z"
+    "scraped_at": "2026-12-28T09:01:54Z"
   },
   {
     "category": "Fighting",
@@ -325,8 +157,8 @@
     "is_live": false,
     "stream_page": "https://roxiestreams.su/wwe-streams",
     "group": "Combat Sports",
-    "epg_id": "live-15",
-    "tvg_id": "live-15",
+    "epg_id": "live-7",
+    "tvg_id": "live-7",
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/ef5595e08561ede45c52b36a0b62af76-thumbnail.jpg",
     "logo_source": "ppv",
     "streams": [
@@ -340,7 +172,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T05:15:24Z"
+    "scraped_at": "2026-12-28T09:01:54Z"
   },
   {
     "category": "Fighting",
@@ -349,8 +181,8 @@
     "is_live": false,
     "stream_page": "https://roxiestreams.su/aew",
     "group": "Combat Sports",
-    "epg_id": "live-16",
-    "tvg_id": "live-16",
+    "epg_id": "live-8",
+    "tvg_id": "live-8",
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
     "streams": [
@@ -371,7 +203,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T05:15:24Z"
+    "scraped_at": "2026-12-28T09:01:54Z"
   },
   {
     "category": "Fighting",
@@ -380,8 +212,8 @@
     "is_live": false,
     "stream_page": "https://roxiestreams.su/ppv-streams-1",
     "group": "Combat Sports",
-    "epg_id": "live-17",
-    "tvg_id": "live-17",
+    "epg_id": "live-9",
+    "tvg_id": "live-9",
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
     "streams": [
@@ -402,7 +234,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T05:15:24Z"
+    "scraped_at": "2026-12-28T09:01:54Z"
   },
   {
     "category": "Fighting",
@@ -411,8 +243,8 @@
     "is_live": false,
     "stream_page": "https://roxiestreams.su/ppv-streams-1",
     "group": "Combat Sports",
-    "epg_id": "live-18",
-    "tvg_id": "live-18",
+    "epg_id": "live-10",
+    "tvg_id": "live-10",
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
     "streams": [
@@ -433,7 +265,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T05:15:24Z"
+    "scraped_at": "2026-12-28T09:01:54Z"
   },
   {
     "category": "Fighting",
@@ -442,8 +274,8 @@
     "is_live": false,
     "stream_page": "https://roxiestreams.su/wwe-streams",
     "group": "Combat Sports",
-    "epg_id": "live-19",
-    "tvg_id": "live-19",
+    "epg_id": "live-11",
+    "tvg_id": "live-11",
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg",
     "logo_source": "ppv",
     "streams": [
@@ -457,6 +289,6 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T05:15:24Z"
+    "scraped_at": "2026-12-28T09:01:54Z"
   }
 ]
