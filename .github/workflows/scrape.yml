@@ -2,13 +2,17 @@ name: Roxie Streams Scraper
 
 on:
   schedule:
-    - cron: '0 * * * *'
+    - cron: '*/30 * * * *'
   workflow_dispatch:
+
+concurrency:
+  group: roxie-streams-scraper-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   scrape:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 15
 
     permissions:
       contents: write
@@ -18,6 +22,7 @@ jobs:
       COMBAT_FALLBACK_LOGO: "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png"
       DEFAULT_LOGO: ""
       EPG_DURATION_HOURS: "3.0"
+      PYTHONUNBUFFERED: "1"
 
     steps:
       - name: Checkout repository
@@ -34,17 +39,9 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install requests beautifulsoup4 playwright lxml
 
-      - name: Install Playwright browsers
+      - name: Install Playwright Chromium
         run: |
-          python -m playwright install chromium
-          python -m playwright install-deps chromium
-
-      - name: Verify installs
-        run: |
-          python -m pip list
-          python -c "import requests; print('requests OK')"
-          python -c "import bs4; print('beautifulsoup4 OK')"
-          python -c "import playwright; print('playwright OK')"
+          python -m playwright install --with-deps chromium
 
       - name: Run scraper
         run: |
@@ -53,10 +50,20 @@ jobs:
 
       - name: Commit and push results
         run: |
-          git config --local user.email "action@github.com"
-          git config --local user.name "GitHub Action"
-          git add playlist.m3u Roxiestreams_schedule.json epg.xml
-          if [ -f mpd_needs_keys.json ]; then git add mpd_needs_keys.json; fi
-          git diff --staged --quiet || git commit -m "Update streams and EPG - $(date -u '+%Y-%m-%d %H:%M UTC')"
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+
+          for file in playlist.m3u Roxiestreams_schedule.json epg.xml mpd_needs_keys.json; do
+            if [ -f "$file" ]; then
+              git add "$file"
+            fi
+          done
+
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+
+          git commit -m "Update streams and EPG - $(date -u '+%Y-%m-%d %H:%M UTC')"
           git pull --rebase --autostash origin HEAD
           git push
