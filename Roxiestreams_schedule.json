@@ -8,24 +8,28 @@
     "group": "Basketball",
     "epg_id": "live-1",
     "tvg_id": "live-1",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/7640679185fa59ca0f2d2713ffde7853-thumbnail.jpg",
-    "logo_source": "ppv",
-    "streams": [],
+    "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nba-us.png",
+    "logo_source": "fallback",
+    "streams": [
+      "https://admin2.formaturamaxi.com.br/nba.m3u8"
+    ],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/nba.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
-        "source": "playwright"
+        "status": "verified",
+        "method": "playwright",
+        "reason": "browser_manifest_ok",
+        "source": "playwright",
+        "exoplayer_playable": false,
+        "exoplayer_reason": "hls_http_403"
       }
     },
-    "scraped_at": "2026-12-27T21:40:59Z"
+    "scraped_at": "2026-12-28T01:00:38Z"
   },
   {
     "category": "NBA",
     "title": "Washington Wizards vs Cleveland Cavaliers",
     "start_time": "Dec 27, 2026, 11:00 PM",
-    "is_live": false,
+    "is_live": true,
     "stream_page": "https://roxiestreams.su/nba-streams-2",
     "group": "Basketball",
     "epg_id": "live-2",
@@ -33,23 +37,31 @@
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/7e7adb9d47b78097af1fcaa4bf2bad98-thumbnail.jpg",
     "logo_source": "ppv",
     "streams": [
-      "https://admin2.formaturamaxi.com.br/nba2.m3u8"
+      "https://admin2.formaturamaxi.com.br/nba.m3u8"
     ],
     "stream_diagnostics": {
+      "https://admin2.formaturamaxi.com.br/nba.m3u8": {
+        "status": "verified",
+        "method": "playwright",
+        "reason": "browser_manifest_ok",
+        "source": "playwright",
+        "exoplayer_playable": false,
+        "exoplayer_reason": "hls_http_403"
+      },
       "https://admin2.formaturamaxi.com.br/nba2.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
+        "status": "failed",
+        "method": "http",
+        "reason": "with_referer:http_403 | origin_referer:http_403",
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T21:40:59Z"
+    "scraped_at": "2026-12-28T01:00:38Z"
   },
   {
     "category": "NBA",
     "title": "Charlotte Hornets vs Miami Heat",
     "start_time": "Dec 27, 2026, 11:00 PM",
-    "is_live": false,
+    "is_live": true,
     "stream_page": "https://roxiestreams.su/nba-streams-3",
     "group": "Basketball",
     "epg_id": "live-3",
@@ -61,19 +73,21 @@
     ],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/nba3.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
-        "source": "playwright"
+        "status": "verified",
+        "method": "playwright",
+        "reason": "browser_manifest_ok",
+        "source": "playwright",
+        "exoplayer_playable": false,
+        "exoplayer_reason": "hls_http_403"
       }
     },
-    "scraped_at": "2026-12-27T21:40:59Z"
+    "scraped_at": "2026-12-28T01:00:38Z"
   },
   {
     "category": "NBA",
     "title": "Brooklyn Nets vs New York Knicks",
     "start_time": "Dec 27, 2026, 11:00 PM",
-    "is_live": false,
+    "is_live": true,
     "stream_page": "https://roxiestreams.su/nba-streams-4",
     "group": "Basketball",
     "epg_id": "live-4",
@@ -81,37 +95,25 @@
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/c171b492bb6cbc3277867ea9fe15d3a9-thumbnail.jpg",
     "logo_source": "ppv",
     "streams": [
-      "https://admin.formaturamaxi.com.br/celtics.m3u8",
-      "https://admin2.formaturamaxi.com.br/nba3.m3u8",
       "https://admin2.formaturamaxi.com.br/nba4.m3u8"
     ],
     "stream_diagnostics": {
-      "https://admin.formaturamaxi.com.br/celtics.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
-        "source": "playwright"
-      },
-      "https://admin2.formaturamaxi.com.br/nba3.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
-        "source": "playwright"
-      },
       "https://admin2.formaturamaxi.com.br/nba4.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
-        "source": "playwright"
+        "status": "verified",
+        "method": "playwright",
+        "reason": "browser_manifest_ok",
+        "source": "playwright",
+        "exoplayer_playable": false,
+        "exoplayer_reason": "hls_http_403"
       }
     },
-    "scraped_at": "2026-12-27T21:40:59Z"
+    "scraped_at": "2026-12-28T01:00:38Z"
   },
   {
     "category": "NBA",
     "title": "Milwaukee Bucks vs Orlando Magic",
     "start_time": "Dec 27, 2026, 11:00 PM",
-    "is_live": false,
+    "is_live": true,
     "stream_page": "https://roxiestreams.su/nba-streams-5",
     "group": "Basketball",
     "epg_id": "live-5",
@@ -119,30 +121,25 @@
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/5dd8dde250fc2624888e63ed6e3b3967-thumbnail.jpg",
     "logo_source": "ppv",
     "streams": [
-      "https://admin2.formaturamaxi.com.br/nba3.m3u8",
       "https://admin2.formaturamaxi.com.br/nba5.m3u8"
     ],
     "stream_diagnostics": {
-      "https://admin2.formaturamaxi.com.br/nba3.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
-        "source": "playwright"
-      },
       "https://admin2.formaturamaxi.com.br/nba5.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
-        "source": "playwright"
+        "status": "verified",
+        "method": "playwright",
+        "reason": "browser_manifest_ok",
+        "source": "playwright",
+        "exoplayer_playable": false,
+        "exoplayer_reason": "hls_http_403"
       }
     },
-    "scraped_at": "2026-12-27T21:40:59Z"
+    "scraped_at": "2026-12-28T01:00:38Z"
   },
   {
     "category": "NBA",
     "title": "Utah Jazz vs Sacramento Kings",
     "start_time": "Dec 27, 2026, 11:00 PM",
-    "is_live": false,
+    "is_live": true,
     "stream_page": "https://roxiestreams.su/nba-streams-6",
     "group": "Basketball",
     "epg_id": "live-6",
@@ -150,37 +147,31 @@
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/814858e3f40f81b875f862331fc8a4ff-thumbnail.jpg",
     "logo_source": "ppv",
     "streams": [
-      "https://admin2.formaturamaxi.com.br/nba2.m3u8",
-      "https://admin2.formaturamaxi.com.br/nba3.m3u8",
-      "https://admin2.formaturamaxi.com.br/nba6.m3u8"
+      "https://admin2.formaturamaxi.com.br/nba5.m3u8"
     ],
     "stream_diagnostics": {
-      "https://admin2.formaturamaxi.com.br/nba2.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
-        "source": "playwright"
-      },
-      "https://admin2.formaturamaxi.com.br/nba3.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
-        "source": "playwright"
+      "https://admin2.formaturamaxi.com.br/nba5.m3u8": {
+        "status": "verified",
+        "method": "playwright",
+        "reason": "browser_manifest_ok",
+        "source": "playwright",
+        "exoplayer_playable": false,
+        "exoplayer_reason": "hls_http_403"
       },
       "https://admin2.formaturamaxi.com.br/nba6.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
+        "status": "failed",
+        "method": "http",
+        "reason": "with_referer:http_403 | origin_referer:http_403",
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T21:40:59Z"
+    "scraped_at": "2026-12-28T01:00:38Z"
   },
   {
     "category": "NBA",
     "title": "Portland Trail Blazers vs Detroit Pistons",
     "start_time": "Dec 28, 2026, 12:00 AM",
-    "is_live": false,
+    "is_live": true,
     "stream_page": "https://roxiestreams.su/nba-streams-7",
     "group": "Basketball",
     "epg_id": "live-7",
@@ -188,23 +179,31 @@
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/6a792955fc1fb966614c9d2e76483a83-thumbnail.jpg",
     "logo_source": "ppv",
     "streams": [
-      "https://admin2.formaturamaxi.com.br/nba7.m3u8"
+      "https://admin2.formaturamaxi.com.br/nba5.m3u8"
     ],
     "stream_diagnostics": {
+      "https://admin2.formaturamaxi.com.br/nba5.m3u8": {
+        "status": "verified",
+        "method": "playwright",
+        "reason": "browser_manifest_ok",
+        "source": "playwright",
+        "exoplayer_playable": false,
+        "exoplayer_reason": "hls_http_403"
+      },
       "https://admin2.formaturamaxi.com.br/nba7.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
+        "status": "failed",
+        "method": "http",
+        "reason": "with_referer:http_403 | origin_referer:http_403",
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T21:40:59Z"
+    "scraped_at": "2026-12-28T01:00:38Z"
   },
   {
     "category": "NBA",
     "title": "Atlanta Hawks vs San Antonio Spurs",
     "start_time": "Dec 28, 2026, 12:00 AM",
-    "is_live": false,
+    "is_live": true,
     "stream_page": "https://roxiestreams.su/nba-streams-8",
     "group": "Basketball",
     "epg_id": "live-8",
@@ -216,13 +215,15 @@
     ],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/nba8.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
-        "source": "playwright"
+        "status": "verified",
+        "method": "playwright",
+        "reason": "browser_manifest_ok",
+        "source": "playwright",
+        "exoplayer_playable": false,
+        "exoplayer_reason": "hls_http_403"
       }
     },
-    "scraped_at": "2026-12-27T21:40:59Z"
+    "scraped_at": "2026-12-28T01:00:38Z"
   },
   {
     "category": "NBA",
@@ -246,7 +247,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T21:40:59Z"
+    "scraped_at": "2026-12-28T01:00:38Z"
   },
   {
     "category": "NBA",
@@ -260,17 +261,17 @@
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/8c86109955f7c5dbd82f2578ea2fff05-thumbnail.jpg",
     "logo_source": "ppv",
     "streams": [
-      "https://admin2.formaturamaxi.com.br/nba10.m3u8"
+      "https://admin2.formaturamaxi.com.br/nba4.m3u8"
     ],
     "stream_diagnostics": {
-      "https://admin2.formaturamaxi.com.br/nba10.m3u8": {
+      "https://admin2.formaturamaxi.com.br/nba4.m3u8": {
         "status": "unverified_upcoming",
         "method": "none",
         "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T21:40:59Z"
+    "scraped_at": "2026-12-28T01:00:38Z"
   },
   {
     "category": "NBA",
@@ -294,7 +295,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T21:40:59Z"
+    "scraped_at": "2026-12-28T01:00:38Z"
   },
   {
     "category": "NBA",
@@ -318,7 +319,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T21:40:59Z"
+    "scraped_at": "2026-12-28T01:00:38Z"
   },
   {
     "category": "Fighting",
@@ -342,7 +343,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T21:40:59Z"
+    "scraped_at": "2026-12-28T01:00:38Z"
   },
   {
     "category": "Fighting",
@@ -357,8 +358,7 @@
     "logo_source": "fallback",
     "streams": [
       "https://admin2.formaturamaxi.com.br/ppv.m3u8",
-      "https://admin2.formaturamaxi.com.br/ppvalt.m3u8",
-      "https://admin2.formaturamaxi.com.br/wwe.m3u8"
+      "https://admin2.formaturamaxi.com.br/ppvalt.m3u8"
     ],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/ppv.m3u8": {
@@ -372,15 +372,9 @@
         "method": "none",
         "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
-      },
-      "https://admin2.formaturamaxi.com.br/wwe.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
-        "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T21:40:59Z"
+    "scraped_at": "2026-12-28T01:00:38Z"
   },
   {
     "category": "Fighting",
@@ -404,7 +398,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T21:40:59Z"
+    "scraped_at": "2026-12-28T01:00:38Z"
   },
   {
     "category": "Fighting",
@@ -420,6 +414,8 @@
     "streams": [
       "https://admin2.formaturamaxi.com.br/aew.m3u8",
       "https://admin2.formaturamaxi.com.br/aewalt.m3u8",
+      "https://admin2.formaturamaxi.com.br/ppv.m3u8",
+      "https://admin2.formaturamaxi.com.br/ppvalt.m3u8",
       "https://admin2.formaturamaxi.com.br/wwe.m3u8"
     ],
     "stream_diagnostics": {
@@ -435,6 +431,18 @@
         "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       },
+      "https://admin2.formaturamaxi.com.br/ppv.m3u8": {
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
+        "source": "playwright"
+      },
+      "https://admin2.formaturamaxi.com.br/ppvalt.m3u8": {
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
+        "source": "playwright"
+      },
       "https://admin2.formaturamaxi.com.br/wwe.m3u8": {
         "status": "unverified_upcoming",
         "method": "none",
@@ -442,7 +450,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T21:40:59Z"
+    "scraped_at": "2026-12-28T01:00:38Z"
   },
   {
     "category": "Fighting",
@@ -457,8 +465,7 @@
     "logo_source": "fallback",
     "streams": [
       "https://admin2.formaturamaxi.com.br/ppv.m3u8",
-      "https://admin2.formaturamaxi.com.br/ppvalt.m3u8",
-      "https://admin2.formaturamaxi.com.br/wwe.m3u8"
+      "https://admin2.formaturamaxi.com.br/ppvalt.m3u8"
     ],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/ppv.m3u8": {
@@ -472,15 +479,9 @@
         "method": "none",
         "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
-      },
-      "https://admin2.formaturamaxi.com.br/wwe.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
-        "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T21:40:59Z"
+    "scraped_at": "2026-12-28T01:00:38Z"
   },
   {
     "category": "Fighting",
@@ -495,8 +496,7 @@
     "logo_source": "fallback",
     "streams": [
       "https://admin2.formaturamaxi.com.br/ppv.m3u8",
-      "https://admin2.formaturamaxi.com.br/ppvalt.m3u8",
-      "https://admin2.formaturamaxi.com.br/wwe.m3u8"
+      "https://admin2.formaturamaxi.com.br/ppvalt.m3u8"
     ],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/ppv.m3u8": {
@@ -510,15 +510,9 @@
         "method": "none",
         "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
-      },
-      "https://admin2.formaturamaxi.com.br/wwe.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
-        "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T21:40:59Z"
+    "scraped_at": "2026-12-28T01:00:38Z"
   },
   {
     "category": "Fighting",
@@ -542,6 +536,6 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-27T21:40:59Z"
+    "scraped_at": "2026-12-28T01:00:38Z"
   }
 ]

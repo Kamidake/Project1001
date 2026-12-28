@@ -2,7 +2,7 @@
 <tv generator-info-name="Roxiestreams-EPG" source-info-name="https://roxiestreams.su">
   <channel id="live-1">
     <display-name lang="en">Basketball</display-name>
-    <icon src="https://static.ppvservices.st/assets/thumb/7640679185fa59ca0f2d2713ffde7853-thumbnail.jpg" />
+    <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nba-us.png" />
   </channel>
   <channel id="live-2">
     <display-name lang="en">Basketball</display-name>
@@ -79,7 +79,7 @@
   <programme start="20261227203000 +0800" stop="20261227233000 +0800" channel="live-1">
     <title lang="en">Oklahoma City Thunder vs Houston Rockets</title>
     <category lang="en">Basketball</category>
-    <icon src="https://static.ppvservices.st/assets/thumb/7640679185fa59ca0f2d2713ffde7853-thumbnail.jpg" />
+    <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nba-us.png" />
   </programme>
   <programme start="20261227230000 +0800" stop="20261228020000 +0800" channel="live-2">
     <title lang="en">Washington Wizards vs Cleveland Cavaliers</title>
