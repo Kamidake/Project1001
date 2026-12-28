@@ -8,8 +8,8 @@
     "group": "Basketball",
     "epg_id": "live-1",
     "tvg_id": "live-1",
-    "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nba-us.png",
-    "logo_source": "fallback",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/db7256f893de96c1eeb3db7a272ef4a8-thumbnail.jpg",
+    "logo_source": "ppv",
     "streams": [],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/nba.m3u8": {
@@ -19,7 +19,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:49:24Z"
+    "scraped_at": "2026-12-28T05:15:24Z"
   },
   {
     "category": "NBA",
@@ -30,7 +30,7 @@
     "group": "Basketball",
     "epg_id": "live-2",
     "tvg_id": "live-2",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/7e7adb9d47b78097af1fcaa4bf2bad98-thumbnail.jpg",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/bc42d26eae70fe793f0a6a014bf9cfc7-thumbnail.jpg",
     "logo_source": "ppv",
     "streams": [],
     "stream_diagnostics": {
@@ -41,7 +41,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:49:24Z"
+    "scraped_at": "2026-12-28T05:15:24Z"
   },
   {
     "category": "NBA",
@@ -52,22 +52,18 @@
     "group": "Basketball",
     "epg_id": "live-3",
     "tvg_id": "live-3",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/5963276f96287641b0a9e2e65697e17f-thumbnail.jpg",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/ad52638bf4ad1e67ec333813493db956-thumbnail.jpg",
     "logo_source": "ppv",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/nba3.m3u8"
-    ],
+    "streams": [],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/nba3.m3u8": {
-        "status": "verified",
-        "method": "playwright",
-        "reason": "browser_manifest_ok",
-        "source": "playwright",
-        "exoplayer_playable": false,
-        "exoplayer_reason": "hls_http_403"
+        "status": "failed",
+        "method": "http",
+        "reason": "with_referer:http_403 | origin_referer:http_403",
+        "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:49:24Z"
+    "scraped_at": "2026-12-28T05:15:24Z"
   },
   {
     "category": "NBA",
@@ -78,22 +74,18 @@
     "group": "Basketball",
     "epg_id": "live-4",
     "tvg_id": "live-4",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/c171b492bb6cbc3277867ea9fe15d3a9-thumbnail.jpg",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/99240bbab98d8e67e443c69b2a5717cc-thumbnail.jpg",
     "logo_source": "ppv",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/nba4.m3u8"
-    ],
+    "streams": [],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/nba4.m3u8": {
-        "status": "verified",
-        "method": "playwright",
-        "reason": "browser_manifest_ok",
-        "source": "playwright",
-        "exoplayer_playable": false,
-        "exoplayer_reason": "hls_http_403"
+        "status": "failed",
+        "method": "http",
+        "reason": "with_referer:http_403 | origin_referer:http_403",
+        "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:49:24Z"
+    "scraped_at": "2026-12-28T05:15:24Z"
   },
   {
     "category": "NBA",
@@ -104,7 +96,7 @@
     "group": "Basketball",
     "epg_id": "live-5",
     "tvg_id": "live-5",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/5dd8dde250fc2624888e63ed6e3b3967-thumbnail.jpg",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/db7256f893de96c1eeb3db7a272ef4a8-thumbnail.jpg",
     "logo_source": "ppv",
     "streams": [],
     "stream_diagnostics": {
@@ -115,7 +107,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:49:24Z"
+    "scraped_at": "2026-12-28T05:15:24Z"
   },
   {
     "category": "NBA",
@@ -126,7 +118,7 @@
     "group": "Basketball",
     "epg_id": "live-6",
     "tvg_id": "live-6",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/814858e3f40f81b875f862331fc8a4ff-thumbnail.jpg",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/4b38da6dcaa310e133163318ea160bed-thumbnail.jpg",
     "logo_source": "ppv",
     "streams": [],
     "stream_diagnostics": {
@@ -137,7 +129,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:49:24Z"
+    "scraped_at": "2026-12-28T05:15:24Z"
   },
   {
     "category": "NBA",
@@ -148,7 +140,7 @@
     "group": "Basketball",
     "epg_id": "live-7",
     "tvg_id": "live-7",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/6a792955fc1fb966614c9d2e76483a83-thumbnail.jpg",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/99240bbab98d8e67e443c69b2a5717cc-thumbnail.jpg",
     "logo_source": "ppv",
     "streams": [],
     "stream_diagnostics": {
@@ -159,7 +151,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:49:24Z"
+    "scraped_at": "2026-12-28T05:15:24Z"
   },
   {
     "category": "NBA",
@@ -170,8 +162,8 @@
     "group": "Basketball",
     "epg_id": "live-8",
     "tvg_id": "live-8",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/a80dac850716b2a8e8cc50d8a2e11db3-thumbnail.jpg",
-    "logo_source": "ppv",
+    "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nba-us.png",
+    "logo_source": "fallback",
     "streams": [],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/nba8.m3u8": {
@@ -181,7 +173,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:49:24Z"
+    "scraped_at": "2026-12-28T05:15:24Z"
   },
   {
     "category": "NBA",
@@ -192,7 +184,7 @@
     "group": "Basketball",
     "epg_id": "live-9",
     "tvg_id": "live-9",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/434564daf1051534f22d4ef7cdd34aed-thumbnail.jpg",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/f8a670bae2ec5c3260b7117b80250254-thumbnail.jpg",
     "logo_source": "ppv",
     "streams": [],
     "stream_diagnostics": {
@@ -203,7 +195,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:49:24Z"
+    "scraped_at": "2026-12-28T05:15:24Z"
   },
   {
     "category": "NBA",
@@ -214,70 +206,62 @@
     "group": "Basketball",
     "epg_id": "live-10",
     "tvg_id": "live-10",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/8c86109955f7c5dbd82f2578ea2fff05-thumbnail.jpg",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/f8a670bae2ec5c3260b7117b80250254-thumbnail.jpg",
     "logo_source": "ppv",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/nba4.m3u8"
-    ],
+    "streams": [],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/nba4.m3u8": {
-        "status": "verified",
-        "method": "playwright",
-        "reason": "browser_manifest_ok",
-        "source": "playwright",
-        "exoplayer_playable": false,
-        "exoplayer_reason": "hls_http_403"
+        "status": "failed",
+        "method": "http",
+        "reason": "with_referer:http_403 | origin_referer:http_403",
+        "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:49:24Z"
+    "scraped_at": "2026-12-28T05:15:24Z"
   },
   {
     "category": "NBA",
     "title": "Philadelphia 76ers vs Los Angeles Clippers",
     "start_time": "Dec 28, 2026, 2:00 AM",
-    "is_live": false,
+    "is_live": true,
     "stream_page": "https://roxiestreams.su/nba-streams-11",
     "group": "Basketball",
     "epg_id": "live-11",
     "tvg_id": "live-11",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/921eede82ca86d69efe2c889736f6315-thumbnail.jpg",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/4b38da6dcaa310e133163318ea160bed-thumbnail.jpg",
     "logo_source": "ppv",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/nba11.m3u8"
-    ],
+    "streams": [],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/nba11.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
+        "status": "failed",
+        "method": "http",
+        "reason": "with_referer:http_403 | origin_referer:http_403",
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:49:24Z"
+    "scraped_at": "2026-12-28T05:15:24Z"
   },
   {
     "category": "NBA",
     "title": "Memphis Grizzlies vs Los Angeles Lakers",
     "start_time": "Dec 28, 2026, 2:00 AM",
-    "is_live": false,
+    "is_live": true,
     "stream_page": "https://roxiestreams.su/nba-streams-12",
     "group": "Basketball",
     "epg_id": "live-12",
     "tvg_id": "live-12",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/958b537fcd11636c07133aa1bed99950-thumbnail.jpg",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/46198e35ec537a639b27a94122a9dab6-thumbnail.jpg",
     "logo_source": "ppv",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/nba12.m3u8"
-    ],
+    "streams": [],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/nba12.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
+        "status": "failed",
+        "method": "http",
+        "reason": "with_referer:http_403 | origin_referer:http_403",
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:49:24Z"
+    "scraped_at": "2026-12-28T05:15:24Z"
   },
   {
     "category": "Fighting",
@@ -301,7 +285,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:49:24Z"
+    "scraped_at": "2026-12-28T05:15:24Z"
   },
   {
     "category": "Fighting",
@@ -332,7 +316,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:49:24Z"
+    "scraped_at": "2026-12-28T05:15:24Z"
   },
   {
     "category": "Fighting",
@@ -343,8 +327,8 @@
     "group": "Combat Sports",
     "epg_id": "live-15",
     "tvg_id": "live-15",
-    "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
-    "logo_source": "fallback",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/ef5595e08561ede45c52b36a0b62af76-thumbnail.jpg",
+    "logo_source": "ppv",
     "streams": [
       "https://admin2.formaturamaxi.com.br/wwe.m3u8"
     ],
@@ -356,7 +340,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:49:24Z"
+    "scraped_at": "2026-12-28T05:15:24Z"
   },
   {
     "category": "Fighting",
@@ -387,7 +371,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:49:24Z"
+    "scraped_at": "2026-12-28T05:15:24Z"
   },
   {
     "category": "Fighting",
@@ -418,7 +402,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:49:24Z"
+    "scraped_at": "2026-12-28T05:15:24Z"
   },
   {
     "category": "Fighting",
@@ -449,7 +433,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:49:24Z"
+    "scraped_at": "2026-12-28T05:15:24Z"
   },
   {
     "category": "Fighting",
@@ -460,8 +444,8 @@
     "group": "Combat Sports",
     "epg_id": "live-19",
     "tvg_id": "live-19",
-    "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
-    "logo_source": "fallback",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg",
+    "logo_source": "ppv",
     "streams": [
       "https://admin2.formaturamaxi.com.br/wwe.m3u8"
     ],
@@ -473,6 +457,6 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:49:24Z"
+    "scraped_at": "2026-12-28T05:15:24Z"
   }
 ]
