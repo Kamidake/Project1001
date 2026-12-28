@@ -10,20 +10,16 @@
     "tvg_id": "live-1",
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nba-us.png",
     "logo_source": "fallback",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/nba.m3u8"
-    ],
+    "streams": [],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/nba.m3u8": {
-        "status": "verified",
-        "method": "playwright",
-        "reason": "browser_manifest_ok",
-        "source": "playwright",
-        "exoplayer_playable": false,
-        "exoplayer_reason": "hls_http_403"
+        "status": "failed",
+        "method": "http",
+        "reason": "with_referer:http_403 | origin_referer:http_403",
+        "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:00:38Z"
+    "scraped_at": "2026-12-28T01:49:24Z"
   },
   {
     "category": "NBA",
@@ -36,18 +32,8 @@
     "tvg_id": "live-2",
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/7e7adb9d47b78097af1fcaa4bf2bad98-thumbnail.jpg",
     "logo_source": "ppv",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/nba.m3u8"
-    ],
+    "streams": [],
     "stream_diagnostics": {
-      "https://admin2.formaturamaxi.com.br/nba.m3u8": {
-        "status": "verified",
-        "method": "playwright",
-        "reason": "browser_manifest_ok",
-        "source": "playwright",
-        "exoplayer_playable": false,
-        "exoplayer_reason": "hls_http_403"
-      },
       "https://admin2.formaturamaxi.com.br/nba2.m3u8": {
         "status": "failed",
         "method": "http",
@@ -55,7 +41,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:00:38Z"
+    "scraped_at": "2026-12-28T01:49:24Z"
   },
   {
     "category": "NBA",
@@ -81,7 +67,7 @@
         "exoplayer_reason": "hls_http_403"
       }
     },
-    "scraped_at": "2026-12-28T01:00:38Z"
+    "scraped_at": "2026-12-28T01:49:24Z"
   },
   {
     "category": "NBA",
@@ -107,7 +93,7 @@
         "exoplayer_reason": "hls_http_403"
       }
     },
-    "scraped_at": "2026-12-28T01:00:38Z"
+    "scraped_at": "2026-12-28T01:49:24Z"
   },
   {
     "category": "NBA",
@@ -120,20 +106,16 @@
     "tvg_id": "live-5",
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/5dd8dde250fc2624888e63ed6e3b3967-thumbnail.jpg",
     "logo_source": "ppv",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/nba5.m3u8"
-    ],
+    "streams": [],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/nba5.m3u8": {
-        "status": "verified",
-        "method": "playwright",
-        "reason": "browser_manifest_ok",
-        "source": "playwright",
-        "exoplayer_playable": false,
-        "exoplayer_reason": "hls_http_403"
+        "status": "failed",
+        "method": "http",
+        "reason": "with_referer:http_403 | origin_referer:http_403",
+        "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:00:38Z"
+    "scraped_at": "2026-12-28T01:49:24Z"
   },
   {
     "category": "NBA",
@@ -146,18 +128,8 @@
     "tvg_id": "live-6",
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/814858e3f40f81b875f862331fc8a4ff-thumbnail.jpg",
     "logo_source": "ppv",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/nba5.m3u8"
-    ],
+    "streams": [],
     "stream_diagnostics": {
-      "https://admin2.formaturamaxi.com.br/nba5.m3u8": {
-        "status": "verified",
-        "method": "playwright",
-        "reason": "browser_manifest_ok",
-        "source": "playwright",
-        "exoplayer_playable": false,
-        "exoplayer_reason": "hls_http_403"
-      },
       "https://admin2.formaturamaxi.com.br/nba6.m3u8": {
         "status": "failed",
         "method": "http",
@@ -165,7 +137,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:00:38Z"
+    "scraped_at": "2026-12-28T01:49:24Z"
   },
   {
     "category": "NBA",
@@ -178,18 +150,8 @@
     "tvg_id": "live-7",
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/6a792955fc1fb966614c9d2e76483a83-thumbnail.jpg",
     "logo_source": "ppv",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/nba5.m3u8"
-    ],
+    "streams": [],
     "stream_diagnostics": {
-      "https://admin2.formaturamaxi.com.br/nba5.m3u8": {
-        "status": "verified",
-        "method": "playwright",
-        "reason": "browser_manifest_ok",
-        "source": "playwright",
-        "exoplayer_playable": false,
-        "exoplayer_reason": "hls_http_403"
-      },
       "https://admin2.formaturamaxi.com.br/nba7.m3u8": {
         "status": "failed",
         "method": "http",
@@ -197,7 +159,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:00:38Z"
+    "scraped_at": "2026-12-28T01:49:24Z"
   },
   {
     "category": "NBA",
@@ -210,50 +172,44 @@
     "tvg_id": "live-8",
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/a80dac850716b2a8e8cc50d8a2e11db3-thumbnail.jpg",
     "logo_source": "ppv",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/nba8.m3u8"
-    ],
+    "streams": [],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/nba8.m3u8": {
-        "status": "verified",
-        "method": "playwright",
-        "reason": "browser_manifest_ok",
-        "source": "playwright",
-        "exoplayer_playable": false,
-        "exoplayer_reason": "hls_http_403"
+        "status": "failed",
+        "method": "http",
+        "reason": "with_referer:http_403 | origin_referer:http_403",
+        "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:00:38Z"
+    "scraped_at": "2026-12-28T01:49:24Z"
   },
   {
     "category": "NBA",
     "title": "Indiana Pacers vs Denver Nuggets",
     "start_time": "Dec 28, 2026, 1:00 AM",
-    "is_live": false,
+    "is_live": true,
     "stream_page": "https://roxiestreams.su/nba-streams-9",
     "group": "Basketball",
     "epg_id": "live-9",
     "tvg_id": "live-9",
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/434564daf1051534f22d4ef7cdd34aed-thumbnail.jpg",
     "logo_source": "ppv",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/nba9.m3u8"
-    ],
+    "streams": [],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/nba9.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
+        "status": "failed",
+        "method": "http",
+        "reason": "with_referer:http_403 | origin_referer:http_403",
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:00:38Z"
+    "scraped_at": "2026-12-28T01:49:24Z"
   },
   {
     "category": "NBA",
     "title": "Minnesota Timberwolves vs Golden State Warriors",
     "start_time": "Dec 28, 2026, 1:30 AM",
-    "is_live": false,
+    "is_live": true,
     "stream_page": "https://roxiestreams.su/nba-streams-10",
     "group": "Basketball",
     "epg_id": "live-10",
@@ -265,13 +221,15 @@
     ],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/nba4.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
-        "source": "playwright"
+        "status": "verified",
+        "method": "playwright",
+        "reason": "browser_manifest_ok",
+        "source": "playwright",
+        "exoplayer_playable": false,
+        "exoplayer_reason": "hls_http_403"
       }
     },
-    "scraped_at": "2026-12-28T01:00:38Z"
+    "scraped_at": "2026-12-28T01:49:24Z"
   },
   {
     "category": "NBA",
@@ -295,7 +253,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:00:38Z"
+    "scraped_at": "2026-12-28T01:49:24Z"
   },
   {
     "category": "NBA",
@@ -319,7 +277,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:00:38Z"
+    "scraped_at": "2026-12-28T01:49:24Z"
   },
   {
     "category": "Fighting",
@@ -343,7 +301,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:00:38Z"
+    "scraped_at": "2026-12-28T01:49:24Z"
   },
   {
     "category": "Fighting",
@@ -374,7 +332,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:00:38Z"
+    "scraped_at": "2026-12-28T01:49:24Z"
   },
   {
     "category": "Fighting",
@@ -398,7 +356,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:00:38Z"
+    "scraped_at": "2026-12-28T01:49:24Z"
   },
   {
     "category": "Fighting",
@@ -413,10 +371,7 @@
     "logo_source": "fallback",
     "streams": [
       "https://admin2.formaturamaxi.com.br/aew.m3u8",
-      "https://admin2.formaturamaxi.com.br/aewalt.m3u8",
-      "https://admin2.formaturamaxi.com.br/ppv.m3u8",
-      "https://admin2.formaturamaxi.com.br/ppvalt.m3u8",
-      "https://admin2.formaturamaxi.com.br/wwe.m3u8"
+      "https://admin2.formaturamaxi.com.br/aewalt.m3u8"
     ],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/aew.m3u8": {
@@ -430,27 +385,9 @@
         "method": "none",
         "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
-      },
-      "https://admin2.formaturamaxi.com.br/ppv.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
-        "source": "playwright"
-      },
-      "https://admin2.formaturamaxi.com.br/ppvalt.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
-        "source": "playwright"
-      },
-      "https://admin2.formaturamaxi.com.br/wwe.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
-        "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:00:38Z"
+    "scraped_at": "2026-12-28T01:49:24Z"
   },
   {
     "category": "Fighting",
@@ -481,7 +418,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:00:38Z"
+    "scraped_at": "2026-12-28T01:49:24Z"
   },
   {
     "category": "Fighting",
@@ -512,7 +449,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:00:38Z"
+    "scraped_at": "2026-12-28T01:49:24Z"
   },
   {
     "category": "Fighting",
@@ -536,6 +473,6 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-28T01:00:38Z"
+    "scraped_at": "2026-12-28T01:49:24Z"
   }
 ]
