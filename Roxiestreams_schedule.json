@@ -21,7 +21,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-29T16:20:44Z"
+    "scraped_at": "2026-12-29T22:21:22Z"
   },
   {
     "category": "NBA",
@@ -70,7 +70,7 @@
         "has_clearkey": true
       }
     },
-    "scraped_at": "2026-12-29T16:20:44Z"
+    "scraped_at": "2026-12-29T22:21:22Z"
   },
   {
     "category": "NBA",
@@ -94,7 +94,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-29T16:20:44Z"
+    "scraped_at": "2026-12-29T22:21:22Z"
   },
   {
     "category": "NBA",
@@ -139,7 +139,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-29T16:20:44Z"
+    "scraped_at": "2026-12-29T22:21:22Z"
   },
   {
     "category": "NBA",
@@ -163,7 +163,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-29T16:20:44Z"
+    "scraped_at": "2026-12-29T22:21:22Z"
   },
   {
     "category": "NBA",
@@ -187,7 +187,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-29T16:20:44Z"
+    "scraped_at": "2026-12-29T22:21:22Z"
   },
   {
     "category": "NBA",
@@ -211,7 +211,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-29T16:20:44Z"
+    "scraped_at": "2026-12-29T22:21:22Z"
   },
   {
     "category": "NBA",
@@ -235,7 +235,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-29T16:20:44Z"
+    "scraped_at": "2026-12-29T22:21:22Z"
   },
   {
     "category": "NBA",
@@ -259,51 +259,55 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-29T16:20:44Z"
+    "scraped_at": "2026-12-29T22:21:22Z"
   },
   {
     "category": "Fighting",
     "title": "K-1 World MAX",
     "start_time": "Dec 29, 2026, 5:00 AM Dec 29, 5:00 AM",
-    "is_live": true,
+    "is_live": false,
     "stream_page": "https://roxiestreams.su/ppv-streams-1",
     "group": "Combat Sports",
     "epg_id": "live-10",
     "tvg_id": "live-10",
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
-    "streams": [],
+    "streams": [
+      "https://admin2.formaturamaxi.com.br/ppv.m3u8"
+    ],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/ppv.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-29T16:20:44Z"
+    "scraped_at": "2026-12-29T22:21:22Z"
   },
   {
     "category": "Fighting",
     "title": "OKTAGON 100: Jotko vs. Muradov",
     "start_time": "Dec 29, 2026, 5:00 PM Dec 29, 5:00 PM",
-    "is_live": false,
+    "is_live": true,
     "stream_page": "https://roxiestreams.su/ppv-streams-1",
     "group": "Combat Sports",
     "epg_id": "live-11",
     "tvg_id": "live-11",
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
-    "streams": [],
+    "streams": [
+      "https://admin2.formaturamaxi.com.br/ppv.m3u8"
+    ],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/ppv.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-29T16:20:44Z"
+    "scraped_at": "2026-12-29T22:21:22Z"
   },
   {
     "category": "Fighting",
@@ -327,7 +331,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-29T16:20:44Z"
+    "scraped_at": "2026-12-29T22:21:22Z"
   },
   {
     "category": "Fighting",
@@ -358,7 +362,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-29T16:20:44Z"
+    "scraped_at": "2026-12-29T22:21:22Z"
   },
   {
     "category": "Fighting",
@@ -371,16 +375,18 @@
     "tvg_id": "live-14",
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
-    "streams": [],
+    "streams": [
+      "https://admin2.formaturamaxi.com.br/ppv.m3u8"
+    ],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/ppv.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-29T16:20:44Z"
+    "scraped_at": "2026-12-29T22:21:22Z"
   },
   {
     "category": "Fighting",
@@ -393,16 +399,18 @@
     "tvg_id": "live-15",
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
-    "streams": [],
+    "streams": [
+      "https://admin2.formaturamaxi.com.br/ppv.m3u8"
+    ],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/ppv.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-29T16:20:44Z"
+    "scraped_at": "2026-12-29T22:21:22Z"
   },
   {
     "category": "Fighting",
@@ -426,7 +434,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-29T16:20:44Z"
+    "scraped_at": "2026-12-29T22:21:22Z"
   },
   {
     "category": "Fighting",
@@ -450,6 +458,6 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-29T16:20:44Z"
+    "scraped_at": "2026-12-29T22:21:22Z"
   }
 ]
