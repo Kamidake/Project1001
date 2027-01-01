@@ -3,29 +3,32 @@
     "category": "NBA",
     "title": "San Antonio Spurs vs Charlotte Hornets",
     "start_time": "Dec 31, 2026, 6:00 PM Dec 31, 6:00 PM",
-    "is_live": true,
+    "is_live": false,
     "stream_page": "https://roxiestreams.su/nba-streams-1",
     "group": "Basketball",
     "epg_id": "live-1",
     "tvg_id": "live-1",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/5cf2b5357963182641dad754e3dd5b5f-thumbnail.jpg",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/ebcfd8add79614db7a7421cf8a3567d1-thumbnail.jpg",
     "logo_source": "ppv",
-    "streams": [],
+    "streams": [
+      "https://admin.formaturamaxi.com.br/nba.m3u8",
+      "https://admin2.formaturamaxi.com.br/nba.m3u8"
+    ],
     "stream_diagnostics": {
-      "https://admin2.formaturamaxi.com.br/nba.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
+      "https://admin.formaturamaxi.com.br/nba.m3u8": {
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       },
-      "https://admin.formaturamaxi.com.br/nba.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
+      "https://admin2.formaturamaxi.com.br/nba.m3u8": {
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-31T19:46:50Z"
+    "scraped_at": "2027-01-01T01:17:02Z"
   },
   {
     "category": "NBA",
@@ -36,8 +39,8 @@
     "group": "Basketball",
     "epg_id": "live-2",
     "tvg_id": "live-2",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/2a41b9eec2d643241638af5b3c5c4897-thumbnail.jpg",
-    "logo_source": "ppv",
+    "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nba-us.png",
+    "logo_source": "fallback",
     "streams": [
       "https://admin2.formaturamaxi.com.br/nba2.m3u8"
     ],
@@ -49,7 +52,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-31T19:46:50Z"
+    "scraped_at": "2027-01-01T01:17:02Z"
   },
   {
     "category": "NBA",
@@ -60,7 +63,7 @@
     "group": "Basketball",
     "epg_id": "live-3",
     "tvg_id": "live-3",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/fb13ddea00e3b31b22f2f000290d2a17-thumbnail.jpg",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/ee8c170abe547f6de54dd03fbba20ba0-thumbnail.jpg",
     "logo_source": "ppv",
     "streams": [
       "https://admin2.formaturamaxi.com.br/nba3.m3u8"
@@ -73,7 +76,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-31T19:46:50Z"
+    "scraped_at": "2027-01-01T01:17:02Z"
   },
   {
     "category": "NBA",
@@ -84,7 +87,7 @@
     "group": "Basketball",
     "epg_id": "live-4",
     "tvg_id": "live-4",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/a166d6a1d1194cfae35f52aa3343752e-thumbnail.jpg",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/5a1989b847f4d7a9161e93d7d94c2e6c-thumbnail.jpg",
     "logo_source": "ppv",
     "streams": [
       "https://admin2.formaturamaxi.com.br/nba4.m3u8"
@@ -97,7 +100,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-31T19:46:50Z"
+    "scraped_at": "2027-01-01T01:17:02Z"
   },
   {
     "category": "NBA",
@@ -108,8 +111,8 @@
     "group": "Basketball",
     "epg_id": "live-5",
     "tvg_id": "live-5",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/1647eea0d9fb22cf04c96ee88d07f215-thumbnail.jpg",
-    "logo_source": "ppv",
+    "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nba-us.png",
+    "logo_source": "fallback",
     "streams": [
       "https://admin2.formaturamaxi.com.br/nba5.m3u8"
     ],
@@ -121,79 +124,73 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-31T19:46:50Z"
+    "scraped_at": "2027-01-01T01:17:02Z"
   },
   {
     "category": "NBA",
     "title": "Brooklyn Nets vs Sacramento Kings",
     "start_time": "Dec 31, 2026, 11:00 PM Dec 31, 11:00 PM",
-    "is_live": false,
+    "is_live": true,
     "stream_page": "https://roxiestreams.su/nba-streams-6",
     "group": "Basketball",
     "epg_id": "live-6",
     "tvg_id": "live-6",
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/ab28692d12509ff8fe4523b0ce516f7a-thumbnail.jpg",
     "logo_source": "ppv",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/nba6.m3u8"
-    ],
+    "streams": [],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/nba6.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
+        "status": "failed",
+        "method": "http",
+        "reason": "with_referer:http_403 | origin_referer:http_403",
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-31T19:46:50Z"
+    "scraped_at": "2027-01-01T01:17:02Z"
   },
   {
     "category": "NBA",
     "title": "Los Angeles Lakers vs New Orleans Pelicans",
     "start_time": "Jan 1, 2027, 1:00 AM Jan 1, 1:00 AM",
-    "is_live": false,
+    "is_live": true,
     "stream_page": "https://roxiestreams.su/nba-streams-7",
     "group": "Basketball",
     "epg_id": "live-7",
     "tvg_id": "live-7",
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/ee8c170abe547f6de54dd03fbba20ba0-thumbnail.jpg",
     "logo_source": "ppv",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/nba7.m3u8"
-    ],
+    "streams": [],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/nba7.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
+        "status": "failed",
+        "method": "http",
+        "reason": "with_referer:http_403 | origin_referer:http_403",
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-31T19:46:50Z"
+    "scraped_at": "2027-01-01T01:17:02Z"
   },
   {
     "category": "NBA",
     "title": "Miami Heat vs Oklahoma City Thunder",
     "start_time": "Jan 1, 2027, 1:00 AM Jan 1, 1:00 AM",
-    "is_live": false,
+    "is_live": true,
     "stream_page": "https://roxiestreams.su/nba-streams-8",
     "group": "Basketball",
     "epg_id": "live-8",
     "tvg_id": "live-8",
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/9754b3e36138c919a7cb9c182e3bb87d-thumbnail.jpg",
     "logo_source": "ppv",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/nba8.m3u8"
-    ],
+    "streams": [],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/nba8.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
+        "status": "failed",
+        "method": "http",
+        "reason": "with_referer:http_403 | origin_referer:http_403",
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-31T19:46:50Z"
+    "scraped_at": "2027-01-01T01:17:02Z"
   },
   {
     "category": "NBA",
@@ -206,101 +203,47 @@
     "tvg_id": "live-9",
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/60888975143fbd3598471c596f56227f-thumbnail.jpg",
     "logo_source": "ppv",
-    "streams": [],
+    "streams": [
+      "https://admin.formaturamaxi.com.br/nba.m3u8",
+      "https://admin2.formaturamaxi.com.br/nba.m3u8"
+    ],
     "stream_diagnostics": {
-      "https://admin2.formaturamaxi.com.br/nba.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
-        "source": "playwright"
-      },
       "https://admin.formaturamaxi.com.br/nba.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
-        "source": "playwright"
-      }
-    },
-    "scraped_at": "2026-12-31T19:46:50Z"
-  },
-  {
-    "category": "Fighting",
-    "title": "Super RIZIN.5",
-    "start_time": "Dec 31, 2026, 4:00 AM Dec 31, 4:00 AM",
-    "is_live": false,
-    "stream_page": "https://roxiestreams.su/ppv-streams-1",
-    "group": "Combat Sports",
-    "epg_id": "live-10",
-    "tvg_id": "live-10",
-    "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
-    "logo_source": "fallback",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/ppv.m3u8",
-      "https://admin2.formaturamaxi.com.br/ppvalt.m3u8"
-    ],
-    "stream_diagnostics": {
-      "https://admin2.formaturamaxi.com.br/ppv.m3u8": {
         "status": "unverified_upcoming",
         "method": "none",
         "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       },
-      "https://admin2.formaturamaxi.com.br/ppvalt.m3u8": {
+      "https://admin2.formaturamaxi.com.br/nba.m3u8": {
         "status": "unverified_upcoming",
         "method": "none",
         "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-31T19:46:50Z"
-  },
-  {
-    "category": "Fighting",
-    "title": "U-NEXT BOXING",
-    "start_time": "Dec 31, 2026, 4:00 AM Dec 31, 4:00 AM",
-    "is_live": false,
-    "stream_page": "https://roxiestreams.su/ppv-streams-2",
-    "group": "Combat Sports",
-    "epg_id": "live-11",
-    "tvg_id": "live-11",
-    "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
-    "logo_source": "fallback",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/ppv2.m3u8"
-    ],
-    "stream_diagnostics": {
-      "https://admin2.formaturamaxi.com.br/ppv2.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
-        "source": "playwright"
-      }
-    },
-    "scraped_at": "2026-12-31T19:46:50Z"
+    "scraped_at": "2027-01-01T01:17:02Z"
   },
   {
     "category": "Fighting",
     "title": "TNA",
     "start_time": "Jan 1, 2027, 1:00 AM Jan 1, 1:00 AM",
-    "is_live": false,
+    "is_live": true,
     "stream_page": "https://roxiestreams.su/ppv-streams-2",
     "group": "Combat Sports",
-    "epg_id": "live-12",
-    "tvg_id": "live-12",
+    "epg_id": "live-10",
+    "tvg_id": "live-10",
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/ppv2.m3u8"
-    ],
+    "streams": [],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/ppv2.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
+        "status": "failed",
+        "method": "http",
+        "reason": "with_referer:http_403 | origin_referer:http_403",
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-31T19:46:50Z"
+    "scraped_at": "2027-01-01T01:17:02Z"
   },
   {
     "category": "Fighting",
@@ -309,8 +252,8 @@
     "is_live": false,
     "stream_page": "https://roxiestreams.su/aew",
     "group": "Combat Sports",
-    "epg_id": "live-13",
-    "tvg_id": "live-13",
+    "epg_id": "live-11",
+    "tvg_id": "live-11",
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
     "streams": [
@@ -331,7 +274,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-31T19:46:50Z"
+    "scraped_at": "2027-01-01T01:17:02Z"
   },
   {
     "category": "Fighting",
@@ -340,8 +283,8 @@
     "is_live": false,
     "stream_page": "https://roxiestreams.su/wwe-streams",
     "group": "Combat Sports",
-    "epg_id": "live-14",
-    "tvg_id": "live-14",
+    "epg_id": "live-12",
+    "tvg_id": "live-12",
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg",
     "logo_source": "ppv",
     "streams": [
@@ -355,7 +298,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-31T19:46:50Z"
+    "scraped_at": "2027-01-01T01:17:02Z"
   },
   {
     "category": "Fighting",
@@ -364,8 +307,8 @@
     "is_live": false,
     "stream_page": "https://roxiestreams.su/wwe-streams",
     "group": "Combat Sports",
-    "epg_id": "live-15",
-    "tvg_id": "live-15",
+    "epg_id": "live-13",
+    "tvg_id": "live-13",
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
     "streams": [
@@ -379,7 +322,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-31T19:46:50Z"
+    "scraped_at": "2027-01-01T01:17:02Z"
   },
   {
     "category": "Fighting",
@@ -388,8 +331,8 @@
     "is_live": false,
     "stream_page": "https://roxiestreams.su/wwe-streams",
     "group": "Combat Sports",
-    "epg_id": "live-16",
-    "tvg_id": "live-16",
+    "epg_id": "live-14",
+    "tvg_id": "live-14",
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
     "streams": [
@@ -403,6 +346,6 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2026-12-31T19:46:50Z"
+    "scraped_at": "2027-01-01T01:17:02Z"
   }
 ]
