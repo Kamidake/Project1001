@@ -6,35 +6,35 @@
   </channel>
   <channel id="live-2">
     <display-name lang="en">Basketball</display-name>
-    <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nba-us.png" />
+    <icon src="https://static.ppvservices.st/assets/thumb/5a1989b847f4d7a9161e93d7d94c2e6c-thumbnail.jpg" />
   </channel>
   <channel id="live-3">
     <display-name lang="en">Basketball</display-name>
-    <icon src="https://static.ppvservices.st/assets/thumb/ee8c170abe547f6de54dd03fbba20ba0-thumbnail.jpg" />
+    <icon src="https://static.ppvservices.st/assets/thumb/6aeb18e95845b52484bbe6c8cc1d13cd-thumbnail.jpg" />
   </channel>
   <channel id="live-4">
     <display-name lang="en">Basketball</display-name>
-    <icon src="https://static.ppvservices.st/assets/thumb/5a1989b847f4d7a9161e93d7d94c2e6c-thumbnail.jpg" />
+    <icon src="https://static.ppvservices.st/assets/thumb/6da702ff924381e780d596db83c6adfb-thumbnail.jpg" />
   </channel>
   <channel id="live-5">
     <display-name lang="en">Basketball</display-name>
-    <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nba-us.png" />
+    <icon src="https://static.ppvservices.st/assets/thumb/80411e5a3d947113875c2bb519b7b347-thumbnail.jpg" />
   </channel>
   <channel id="live-6">
     <display-name lang="en">Basketball</display-name>
-    <icon src="https://static.ppvservices.st/assets/thumb/ab28692d12509ff8fe4523b0ce516f7a-thumbnail.jpg" />
+    <icon src="https://static.ppvservices.st/assets/thumb/ca292f4bfa6da6f9b2e5eec2a3f329ae-thumbnail.jpg" />
   </channel>
   <channel id="live-7">
-    <display-name lang="en">Basketball</display-name>
-    <icon src="https://static.ppvservices.st/assets/thumb/ee8c170abe547f6de54dd03fbba20ba0-thumbnail.jpg" />
+    <display-name lang="en">Combat Sports</display-name>
+    <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" />
   </channel>
   <channel id="live-8">
-    <display-name lang="en">Basketball</display-name>
-    <icon src="https://static.ppvservices.st/assets/thumb/9754b3e36138c919a7cb9c182e3bb87d-thumbnail.jpg" />
+    <display-name lang="en">Combat Sports</display-name>
+    <icon src="https://static.ppvservices.st/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg" />
   </channel>
   <channel id="live-9">
-    <display-name lang="en">Basketball</display-name>
-    <icon src="https://static.ppvservices.st/assets/thumb/60888975143fbd3598471c596f56227f-thumbnail.jpg" />
+    <display-name lang="en">Combat Sports</display-name>
+    <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" />
   </channel>
   <channel id="live-10">
     <display-name lang="en">Combat Sports</display-name>
@@ -46,83 +46,65 @@
   </channel>
   <channel id="live-12">
     <display-name lang="en">Combat Sports</display-name>
-    <icon src="https://static.ppvservices.st/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg" />
-  </channel>
-  <channel id="live-13">
-    <display-name lang="en">Combat Sports</display-name>
     <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" />
   </channel>
-  <channel id="live-14">
-    <display-name lang="en">Combat Sports</display-name>
-    <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" />
-  </channel>
-  <programme start="20270101091702 +0800" stop="20270101121702 +0800" channel="live-1">
-    <title lang="en">San Antonio Spurs vs Charlotte Hornets</title>
+  <programme start="20270101164854 +0800" stop="20270101194854 +0800" channel="live-1">
+    <title lang="en">San Antonio Spurs vs Washington Wizards</title>
     <category lang="en">Basketball</category>
     <icon src="https://static.ppvservices.st/assets/thumb/ebcfd8add79614db7a7421cf8a3567d1-thumbnail.jpg" />
   </programme>
-  <programme start="20270101091702 +0800" stop="20270101121702 +0800" channel="live-2">
-    <title lang="en">Milwaukee Bucks vs Atlanta Hawks</title>
-    <category lang="en">Basketball</category>
-    <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nba-us.png" />
-  </programme>
-  <programme start="20270101091702 +0800" stop="20270101121702 +0800" channel="live-3">
-    <title lang="en">Los Angeles Clippers vs Cleveland Cavaliers</title>
-    <category lang="en">Basketball</category>
-    <icon src="https://static.ppvservices.st/assets/thumb/ee8c170abe547f6de54dd03fbba20ba0-thumbnail.jpg" />
-  </programme>
-  <programme start="20270101091702 +0800" stop="20270101121702 +0800" channel="live-4">
-    <title lang="en">Orlando Magic vs Indiana Pacers</title>
+  <programme start="20270101164854 +0800" stop="20270101194854 +0800" channel="live-2">
+    <title lang="en">Orlando Magic vs Detroit Pistons</title>
     <category lang="en">Basketball</category>
     <icon src="https://static.ppvservices.st/assets/thumb/5a1989b847f4d7a9161e93d7d94c2e6c-thumbnail.jpg" />
   </programme>
-  <programme start="20270101091702 +0800" stop="20270101121702 +0800" channel="live-5">
-    <title lang="en">Denver Nuggets vs Minnesota Timberwolves</title>
+  <programme start="20270101164854 +0800" stop="20270101194854 +0800" channel="live-3">
+    <title lang="en">Los Angeles Clippers vs Toronto Raptors</title>
     <category lang="en">Basketball</category>
-    <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nba-us.png" />
+    <icon src="https://static.ppvservices.st/assets/thumb/6aeb18e95845b52484bbe6c8cc1d13cd-thumbnail.jpg" />
   </programme>
-  <programme start="20270101091702 +0800" stop="20270101121702 +0800" channel="live-6">
-    <title lang="en">Brooklyn Nets vs Sacramento Kings</title>
+  <programme start="20270101164854 +0800" stop="20270101194854 +0800" channel="live-4">
+    <title lang="en">Philadelphia 76ers vs Milwaukee Bucks</title>
     <category lang="en">Basketball</category>
-    <icon src="https://static.ppvservices.st/assets/thumb/ab28692d12509ff8fe4523b0ce516f7a-thumbnail.jpg" />
+    <icon src="https://static.ppvservices.st/assets/thumb/6da702ff924381e780d596db83c6adfb-thumbnail.jpg" />
   </programme>
-  <programme start="20270101091702 +0800" stop="20270101121702 +0800" channel="live-7">
-    <title lang="en">Los Angeles Lakers vs New Orleans Pelicans</title>
+  <programme start="20270101164854 +0800" stop="20270101194854 +0800" channel="live-5">
+    <title lang="en">Dallas Mavericks vs Houston Rockets</title>
     <category lang="en">Basketball</category>
-    <icon src="https://static.ppvservices.st/assets/thumb/ee8c170abe547f6de54dd03fbba20ba0-thumbnail.jpg" />
+    <icon src="https://static.ppvservices.st/assets/thumb/80411e5a3d947113875c2bb519b7b347-thumbnail.jpg" />
   </programme>
-  <programme start="20270101091702 +0800" stop="20270101121702 +0800" channel="live-8">
-    <title lang="en">Miami Heat vs Oklahoma City Thunder</title>
+  <programme start="20270101164854 +0800" stop="20270101194854 +0800" channel="live-6">
+    <title lang="en">Boston Celtics vs Utah Jazz</title>
     <category lang="en">Basketball</category>
-    <icon src="https://static.ppvservices.st/assets/thumb/9754b3e36138c919a7cb9c182e3bb87d-thumbnail.jpg" />
+    <icon src="https://static.ppvservices.st/assets/thumb/ca292f4bfa6da6f9b2e5eec2a3f329ae-thumbnail.jpg" />
   </programme>
-  <programme start="20270101091702 +0800" stop="20270101121702 +0800" channel="live-9">
-    <title lang="en">New York Knicks vs Phoenix Suns</title>
-    <category lang="en">Basketball</category>
-    <icon src="https://static.ppvservices.st/assets/thumb/60888975143fbd3598471c596f56227f-thumbnail.jpg" />
-  </programme>
-  <programme start="20270101091702 +0800" stop="20270101121702 +0800" channel="live-10">
-    <title lang="en">TNA</title>
-    <category lang="en">Combat Sports</category>
-    <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" />
-  </programme>
-  <programme start="20270101091702 +0800" stop="20270101121702 +0800" channel="live-11">
+  <programme start="20270101164854 +0800" stop="20270101194854 +0800" channel="live-7">
     <title lang="en">AEW: New Years Smash</title>
     <category lang="en">Combat Sports</category>
     <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" />
   </programme>
-  <programme start="20270101091702 +0800" stop="20270101121702 +0800" channel="live-12">
+  <programme start="20270101164854 +0800" stop="20270101194854 +0800" channel="live-8">
     <title lang="en">WWE Smackdown</title>
     <category lang="en">Combat Sports</category>
     <icon src="https://static.ppvservices.st/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg" />
   </programme>
-  <programme start="20270101091702 +0800" stop="20270101121702 +0800" channel="live-13">
+  <programme start="20270101164854 +0800" stop="20270101194854 +0800" channel="live-9">
     <title lang="en">WWE RAW</title>
     <category lang="en">Combat Sports</category>
     <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" />
   </programme>
-  <programme start="20270101091702 +0800" stop="20270101121702 +0800" channel="live-14">
+  <programme start="20270101164854 +0800" stop="20270101194854 +0800" channel="live-10">
     <title lang="en">WWE NXT</title>
+    <category lang="en">Combat Sports</category>
+    <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" />
+  </programme>
+  <programme start="20270101164854 +0800" stop="20270101194854 +0800" channel="live-11">
+    <title lang="en">AEW</title>
+    <category lang="en">Combat Sports</category>
+    <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" />
+  </programme>
+  <programme start="20270101164854 +0800" stop="20270101194854 +0800" channel="live-12">
+    <title lang="en">TNA</title>
     <category lang="en">Combat Sports</category>
     <icon src="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" />
   </programme>
