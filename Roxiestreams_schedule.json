@@ -11,17 +11,17 @@
     "tvg_logo": "https://static.ppvservices.st/assets/thumb/a3f7a7908881877a32ce19e4ac7c92aa-thumbnail.jpg",
     "logo_source": "ppv",
     "streams": [
-      "https://admin2.formaturamaxi.com.br/nba.m3u8"
+      "https://admin2.formaturamaxi.com.br/plus.m3u8"
     ],
     "stream_diagnostics": {
-      "https://admin2.formaturamaxi.com.br/nba.m3u8": {
+      "https://admin2.formaturamaxi.com.br/plus.m3u8": {
         "status": "unverified_upcoming",
         "method": "none",
         "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       }
     },
-    "scraped_at": "2027-01-02T10:44:55Z"
+    "scraped_at": "2027-01-02T17:17:57Z"
   },
   {
     "category": "NBA",
@@ -45,7 +45,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2027-01-02T10:44:55Z"
+    "scraped_at": "2027-01-02T17:17:57Z"
   },
   {
     "category": "NBA",
@@ -69,7 +69,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2027-01-02T10:44:55Z"
+    "scraped_at": "2027-01-02T17:17:57Z"
   },
   {
     "category": "NBA",
@@ -93,7 +93,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2027-01-02T10:44:55Z"
+    "scraped_at": "2027-01-02T17:17:57Z"
   },
   {
     "category": "NBA",
@@ -117,7 +117,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2027-01-02T10:44:55Z"
+    "scraped_at": "2027-01-02T17:17:57Z"
   },
   {
     "category": "NBA",
@@ -141,7 +141,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2027-01-02T10:44:55Z"
+    "scraped_at": "2027-01-02T17:17:57Z"
   },
   {
     "category": "NBA",
@@ -172,7 +172,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2027-01-02T10:44:55Z"
+    "scraped_at": "2027-01-02T17:17:57Z"
   },
   {
     "category": "NBA",
@@ -196,7 +196,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2027-01-02T10:44:55Z"
+    "scraped_at": "2027-01-02T17:17:57Z"
   },
   {
     "category": "NBA",
@@ -245,7 +245,7 @@
         "has_clearkey": true
       }
     },
-    "scraped_at": "2027-01-02T10:44:55Z"
+    "scraped_at": "2027-01-02T17:17:57Z"
   },
   {
     "category": "NBA",
@@ -269,31 +269,29 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2027-01-02T10:44:55Z"
+    "scraped_at": "2027-01-02T17:17:57Z"
   },
   {
     "category": "Fighting",
     "title": "Floyd Mayweather vs Matty Floyd",
     "start_time": "Jan 2, 2027, 11:00 AM Jan 2, 11:00 AM",
-    "is_live": false,
+    "is_live": true,
     "stream_page": "https://roxiestreams.su/ppv-streams-1",
     "group": "Combat Sports",
     "epg_id": "live-11",
     "tvg_id": "live-11",
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/abbiecadabri.m3u8"
-    ],
+    "streams": [],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/abbiecadabri.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
+        "status": "failed",
+        "method": "http",
+        "reason": "with_referer:http_403 | origin_referer:http_403",
         "source": "playwright"
       }
     },
-    "scraped_at": "2027-01-02T10:44:55Z"
+    "scraped_at": "2027-01-02T17:17:57Z"
   },
   {
     "category": "Fighting",
@@ -317,7 +315,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2027-01-02T10:44:55Z"
+    "scraped_at": "2027-01-02T17:17:57Z"
   },
   {
     "category": "Fighting",
@@ -341,7 +339,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2027-01-02T10:44:55Z"
+    "scraped_at": "2027-01-02T17:17:57Z"
   },
   {
     "category": "Fighting",
@@ -372,7 +370,7 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2027-01-02T10:44:55Z"
+    "scraped_at": "2027-01-02T17:17:57Z"
   },
   {
     "category": "Fighting",
@@ -385,18 +383,16 @@
     "tvg_id": "live-15",
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
-    "streams": [
-      "https://admin2.formaturamaxi.com.br/abbiecadabri.m3u8"
-    ],
+    "streams": [],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/abbiecadabri.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
+        "status": "failed",
+        "method": "http",
+        "reason": "with_referer:http_403 | origin_referer:http_403",
         "source": "playwright"
       }
     },
-    "scraped_at": "2027-01-02T10:44:55Z"
+    "scraped_at": "2027-01-02T17:17:57Z"
   },
   {
     "category": "Fighting",
@@ -420,6 +416,6 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2027-01-02T10:44:55Z"
+    "scraped_at": "2027-01-02T17:17:57Z"
   }
 ]

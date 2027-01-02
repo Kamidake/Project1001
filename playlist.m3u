@@ -2,84 +2,84 @@
 #EXTINF:-1 tvg-id="live-1" tvg-name="Cleveland Cavaliers vs Charlotte Hornets" tvg-logo="https://static.ppvservices.st/assets/thumb/a3f7a7908881877a32ce19e4ac7c92aa-thumbnail.jpg" group-title="Basketball" x-stream-status="unverified",Cleveland Cavaliers vs Charlotte Hornets
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-1
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.109 Mobile Safari/537.36
-https://admin2.formaturamaxi.com.br/nba.m3u8
+#EXTVLCOPT:http-user-agent=VLC/3.0.21 LibVLC/3.0.21
+https://admin2.formaturamaxi.com.br/plus.m3u8
 #EXTINF:-1 tvg-id="live-2" tvg-name="New York Knicks vs Denver Nuggets" tvg-logo="https://static.ppvservices.st/assets/thumb/87207f1512dcf76e0a5d427e913e0fd2-thumbnail.jpg" group-title="Basketball" x-stream-status="unverified",New York Knicks vs Denver Nuggets
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-2
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/160.0.8195.43 Mobile/15E148 Safari/604.1
+#EXTVLCOPT:http-user-agent=Lavf/61.1.100
 https://admin2.formaturamaxi.com.br/nba2.m3u8
 #EXTINF:-1 tvg-id="live-3" tvg-name="Minnesota Timberwolves vs Indiana Pacers" tvg-logo="https://static.ppvservices.st/assets/thumb/f0c0b35ddaa1aa961adb05593336956d-thumbnail.jpg" group-title="Basketball" x-stream-status="unverified",Minnesota Timberwolves vs Indiana Pacers
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-3
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
-#EXTVLCOPT:http-user-agent=VLC/3.0.21 LibVLC/3.0.21
+#EXTVLCOPT:http-user-agent=ExoPlayerLib/2.19.1 (Linux; Android 14) ExoPlayerLib/2.19.1
 https://admin2.formaturamaxi.com.br/nba3.m3u8
+#EXTINF:-1 tvg-id="live-4" tvg-name="Miami Heat vs New Orleans Pelicans" tvg-logo="https://static.ppvservices.st/assets/thumb/dfff35a2a7f6e37d7f6347ca914df8cd-thumbnail.jpg" group-title="Basketball" x-stream-status="unverified",Miami Heat vs New Orleans Pelicans
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-4
+#EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
+#EXTVLCOPT:http-user-agent=curl/8.10.1
+https://admin2.formaturamaxi.com.br/nba.m3u8
 #EXTINF:-1 tvg-id="live-5" tvg-name="Dallas Mavericks vs Atlanta Hawks" tvg-logo="https://static.ppvservices.st/assets/thumb/25be88ffdb612813db912ed80468ce5b-thumbnail.jpg" group-title="Basketball" x-stream-status="unverified",Dallas Mavericks vs Atlanta Hawks
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-5
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
-#EXTVLCOPT:http-user-agent=Lavf/61.1.100
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://admin2.formaturamaxi.com.br/nba5.m3u8
 #EXTINF:-1 tvg-id="live-6" tvg-name="Los Angeles Lakers vs Chicago Bulls" tvg-logo="https://static.ppvservices.st/assets/thumb/c15975c8e1109c525346f2f665f514bd-thumbnail.jpg" group-title="Basketball" x-stream-status="unverified",Los Angeles Lakers vs Chicago Bulls
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-6
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
-#EXTVLCOPT:http-user-agent=ExoPlayerLib/2.19.1 (Linux; Android 14) ExoPlayerLib/2.19.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 https://admin2.formaturamaxi.com.br/nba6.m3u8
 #EXTINF:-1 tvg-id="live-7" tvg-name="Utah Jazz vs Oklahoma City Thunder" tvg-logo="https://static.ppvservices.st/assets/thumb/0afad4bdbb154cce2df710ba49a0bff6-thumbnail.jpg" group-title="Basketball" x-stream-status="unverified",Utah Jazz vs Oklahoma City Thunder
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-7
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
-#EXTVLCOPT:http-user-agent=curl/8.10.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 https://admin2.formaturamaxi.com.br/lakers.m3u8
 #EXTINF:-1 tvg-id="live-7" tvg-name="Utah Jazz vs Oklahoma City Thunder — Feed 2" tvg-logo="https://static.ppvservices.st/assets/thumb/0afad4bdbb154cce2df710ba49a0bff6-thumbnail.jpg" group-title="Basketball" x-stream-status="unverified",Utah Jazz vs Oklahoma City Thunder — Feed 2
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-7
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.109 Mobile Safari/537.36
 https://admin2.formaturamaxi.com.br/nba7.m3u8
 #EXTINF:-1 tvg-id="live-8" tvg-name="Brooklyn Nets vs Golden State Warriors" tvg-logo="https://static.ppvservices.st/assets/thumb/400f1305eba20b168be73963d42743c3-thumbnail.jpg" group-title="Basketball" x-stream-status="unverified",Brooklyn Nets vs Golden State Warriors
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-8
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/160.0.8195.43 Mobile/15E148 Safari/604.1
 https://admin2.formaturamaxi.com.br/nba8.m3u8
 #EXTINF:-1 tvg-id="live-9" tvg-name="Sacramento Kings vs Phoenix Suns" tvg-logo="https://static.ppvservices.st/assets/thumb/930aa102b79e1f08504276eb74283f03-thumbnail.jpg" group-title="Basketball" x-stream-status="unverified",Sacramento Kings vs Phoenix Suns
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-9
 #EXTVLCOPT:http-origin=https://admin.formaturamaxi.com.br
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent=VLC/3.0.21 LibVLC/3.0.21
 https://admin.formaturamaxi.com.br/nba4.m3u8
 #EXTINF:-1 tvg-id="live-9" tvg-name="Sacramento Kings vs Phoenix Suns — Feed 2" tvg-logo="https://static.ppvservices.st/assets/thumb/930aa102b79e1f08504276eb74283f03-thumbnail.jpg" group-title="Basketball" x-stream-status="unverified",Sacramento Kings vs Phoenix Suns — Feed 2
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-9
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.109 Mobile Safari/537.36
+#EXTVLCOPT:http-user-agent=Lavf/61.1.100
 https://admin2.formaturamaxi.com.br/nba4.m3u8
 #EXTINF:-1 tvg-id="live-9" tvg-name="Sacramento Kings vs Phoenix Suns — Feed 3" tvg-logo="https://static.ppvservices.st/assets/thumb/930aa102b79e1f08504276eb74283f03-thumbnail.jpg" group-title="Basketball" x-stream-status="unverified",Sacramento Kings vs Phoenix Suns — Feed 3
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-9
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/160.0.8195.43 Mobile/15E148 Safari/604.1
+#EXTVLCOPT:http-user-agent=ExoPlayerLib/2.19.1 (Linux; Android 14) ExoPlayerLib/2.19.1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c1e6e48ad7ee965b1cade7a77216a781:85a9dd95e16e965b1cade7a70a16a781,14f4bf0d138ffcb11510bfc200f3c834:865b05a6c0eba292debde9426a9a629e,00b2ce5bf39120435301320e37f2ce08:6a5968c3ea2b89e9ed6ad8a89fe96872,4d100d485111fd24c04c4fd434a34e58:4d100d485111fd24c04c4fd434a34e58,0ce58d2ce003fd24c04c4fd434a34e58:0ce58d2ce003fd24c04c4fd434a34e58,99a9da81e3eeadc85ab1e127769a229e:99a9da81e3eeadc85ab1e127769a229e,ade96869d0a89ed8a7b9ab62a270dab5:cadfab7a5a1a77e7289ed8a7b9ab62a2
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd
 #EXTINF:-1 tvg-id="live-9" tvg-name="Sacramento Kings vs Phoenix Suns — Feed 4" tvg-logo="https://static.ppvservices.st/assets/thumb/930aa102b79e1f08504276eb74283f03-thumbnail.jpg" group-title="Basketball" x-stream-status="unverified",Sacramento Kings vs Phoenix Suns — Feed 4
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-9
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-user-agent=VLC/3.0.21 LibVLC/3.0.21
+#EXTVLCOPT:http-user-agent=curl/8.10.1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c1e6e48ad7ee965b1cade7a77216a781:85a9dd95e16e965b1cade7a70a16a781,14f4bf0d138ffcb11510bfc200f3c834:865b05a6c0eba292debde9426a9a629e,00b2ce5bf39120435301320e37f2ce08:6a5968c3ea2b89e9ed6ad8a89fe96872,4d100d485111fd24c04c4fd434a34e58:4d100d485111fd24c04c4fd434a34e58,0ce58d2ce003fd24c04c4fd434a34e58:0ce58d2ce003fd24c04c4fd434a34e58,99a9da81e3eeadc85ab1e127769a229e:99a9da81e3eeadc85ab1e127769a229e,ade96869d0a89ed8a7b9ab62a270dab5:cadfab7a5a1a77e7289ed8a7b9ab62a2
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vdvoy68xd0/out/v1/e20553bb54a2432380925bb88b27b466/cenc.mpd
-#EXTINF:-1 tvg-id="live-11" tvg-name="Floyd Mayweather vs Matty Floyd" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" x-stream-status="unverified",Floyd Mayweather vs Matty Floyd
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-1
-#EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
-#EXTVLCOPT:http-user-agent=Lavf/61.1.100
-https://admin2.formaturamaxi.com.br/abbiecadabri.m3u8
 #EXTINF:-1 tvg-id="live-12" tvg-name="WWE RAW" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" x-stream-status="unverified",WWE RAW
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/wwe-streams
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
-#EXTVLCOPT:http-user-agent=ExoPlayerLib/2.19.1 (Linux; Android 14) ExoPlayerLib/2.19.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://admin2.formaturamaxi.com.br/wwe.m3u8
 #EXTINF:-1 tvg-id="live-14" tvg-name="AEW" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" x-stream-status="unverified",AEW
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/aew
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
-#EXTVLCOPT:http-user-agent=curl/8.10.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 https://admin2.formaturamaxi.com.br/aew.m3u8
 #EXTINF:-1 tvg-id="live-14" tvg-name="AEW — Feed 2" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" x-stream-status="unverified",AEW — Feed 2
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/aew
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 https://admin2.formaturamaxi.com.br/ncaa.m3u8
