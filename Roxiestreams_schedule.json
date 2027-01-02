@@ -1,15 +1,15 @@
 [
   {
     "category": "NBA",
-    "title": "San Antonio Spurs vs Washington Wizards",
-    "start_time": "Jan 1, 2027, 10:00 PM Jan 1, 10:00 PM",
+    "title": "Cleveland Cavaliers vs Charlotte Hornets",
+    "start_time": "Jan 2, 2027, 6:00 PM Jan 2, 6:00 PM",
     "is_live": false,
     "stream_page": "https://roxiestreams.su/nba-streams-1",
     "group": "Basketball",
     "epg_id": "live-1",
     "tvg_id": "live-1",
-    "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nba-us.png",
-    "logo_source": "fallback",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/a3f7a7908881877a32ce19e4ac7c92aa-thumbnail.jpg",
+    "logo_source": "ppv",
     "streams": [
       "https://admin2.formaturamaxi.com.br/nba.m3u8"
     ],
@@ -21,167 +21,279 @@
         "source": "playwright"
       }
     },
-    "scraped_at": "2027-01-02T03:10:55Z"
+    "scraped_at": "2027-01-02T10:44:55Z"
   },
   {
     "category": "NBA",
-    "title": "Orlando Magic vs Detroit Pistons",
-    "start_time": "Jan 2, 2027, 12:30 AM Jan 2, 12:30 AM",
-    "is_live": true,
+    "title": "New York Knicks vs Denver Nuggets",
+    "start_time": "Jan 2, 2027, 10:00 PM Jan 2, 10:00 PM",
+    "is_live": false,
     "stream_page": "https://roxiestreams.su/nba-streams-2",
     "group": "Basketball",
     "epg_id": "live-2",
     "tvg_id": "live-2",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/5a1989b847f4d7a9161e93d7d94c2e6c-thumbnail.jpg",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/87207f1512dcf76e0a5d427e913e0fd2-thumbnail.jpg",
     "logo_source": "ppv",
-    "streams": [],
+    "streams": [
+      "https://admin2.formaturamaxi.com.br/nba2.m3u8"
+    ],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/nba2.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       }
     },
-    "scraped_at": "2027-01-02T03:10:55Z"
+    "scraped_at": "2027-01-02T10:44:55Z"
   },
   {
     "category": "NBA",
-    "title": "Los Angeles Clippers vs Toronto Raptors",
-    "start_time": "Jan 2, 2027, 12:30 AM Jan 2, 12:30 AM",
-    "is_live": true,
+    "title": "Minnesota Timberwolves vs Indiana Pacers",
+    "start_time": "Jan 3, 2027, 12:00 AM Jan 3, 12:00 AM",
+    "is_live": false,
     "stream_page": "https://roxiestreams.su/nba-streams-3",
     "group": "Basketball",
     "epg_id": "live-3",
     "tvg_id": "live-3",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/6aeb18e95845b52484bbe6c8cc1d13cd-thumbnail.jpg",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/f0c0b35ddaa1aa961adb05593336956d-thumbnail.jpg",
     "logo_source": "ppv",
-    "streams": [],
+    "streams": [
+      "https://admin2.formaturamaxi.com.br/nba3.m3u8"
+    ],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/nba3.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       }
     },
-    "scraped_at": "2027-01-02T03:10:55Z"
+    "scraped_at": "2027-01-02T10:44:55Z"
   },
   {
     "category": "NBA",
-    "title": "Philadelphia 76ers vs Milwaukee Bucks",
-    "start_time": "Jan 2, 2027, 1:00 AM Jan 2, 1:00 AM",
-    "is_live": true,
+    "title": "Miami Heat vs New Orleans Pelicans",
+    "start_time": "Jan 3, 2027, 12:00 AM Jan 3, 12:00 AM",
+    "is_live": false,
     "stream_page": "https://roxiestreams.su/nba-streams-4",
     "group": "Basketball",
     "epg_id": "live-4",
     "tvg_id": "live-4",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/6da702ff924381e780d596db83c6adfb-thumbnail.jpg",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/dfff35a2a7f6e37d7f6347ca914df8cd-thumbnail.jpg",
     "logo_source": "ppv",
-    "streams": [],
+    "streams": [
+      "https://admin2.formaturamaxi.com.br/nba.m3u8"
+    ],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/nba.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       }
     },
-    "scraped_at": "2027-01-02T03:10:55Z"
+    "scraped_at": "2027-01-02T10:44:55Z"
   },
   {
     "category": "NBA",
-    "title": "Dallas Mavericks vs Houston Rockets",
-    "start_time": "Jan 2, 2027, 1:30 AM Jan 2, 1:30 AM",
-    "is_live": true,
+    "title": "Dallas Mavericks vs Atlanta Hawks",
+    "start_time": "Jan 3, 2027, 12:30 AM Jan 3, 12:30 AM",
+    "is_live": false,
     "stream_page": "https://roxiestreams.su/nba-streams-5",
     "group": "Basketball",
     "epg_id": "live-5",
     "tvg_id": "live-5",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/80411e5a3d947113875c2bb519b7b347-thumbnail.jpg",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/25be88ffdb612813db912ed80468ce5b-thumbnail.jpg",
     "logo_source": "ppv",
-    "streams": [],
+    "streams": [
+      "https://admin2.formaturamaxi.com.br/nba5.m3u8"
+    ],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/nba5.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       }
     },
-    "scraped_at": "2027-01-02T03:10:55Z"
+    "scraped_at": "2027-01-02T10:44:55Z"
   },
   {
     "category": "NBA",
-    "title": "Boston Celtics vs Utah Jazz",
-    "start_time": "Jan 2, 2027, 2:30 AM Jan 2, 2:30 AM",
-    "is_live": true,
+    "title": "Los Angeles Lakers vs Chicago Bulls",
+    "start_time": "Jan 3, 2027, 1:00 AM Jan 3, 1:00 AM",
+    "is_live": false,
     "stream_page": "https://roxiestreams.su/nba-streams-6",
     "group": "Basketball",
     "epg_id": "live-6",
     "tvg_id": "live-6",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/ca292f4bfa6da6f9b2e5eec2a3f329ae-thumbnail.jpg",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/c15975c8e1109c525346f2f665f514bd-thumbnail.jpg",
     "logo_source": "ppv",
-    "streams": [],
+    "streams": [
+      "https://admin2.formaturamaxi.com.br/nba6.m3u8"
+    ],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/nba6.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       }
     },
-    "scraped_at": "2027-01-02T03:10:55Z"
+    "scraped_at": "2027-01-02T10:44:55Z"
   },
   {
-    "category": "Fighting",
-    "title": "AEW: New Years Smash",
-    "start_time": "Jan 1, 2027, 8:45 PM Jan 1, 8:45 PM",
-    "is_live": true,
-    "stream_page": "https://roxiestreams.su/aew",
-    "group": "Combat Sports",
+    "category": "NBA",
+    "title": "Utah Jazz vs Oklahoma City Thunder",
+    "start_time": "Jan 3, 2027, 1:00 AM Jan 3, 1:00 AM",
+    "is_live": false,
+    "stream_page": "https://roxiestreams.su/nba-streams-7",
+    "group": "Basketball",
     "epg_id": "live-7",
     "tvg_id": "live-7",
-    "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
-    "logo_source": "fallback",
-    "streams": [],
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/0afad4bdbb154cce2df710ba49a0bff6-thumbnail.jpg",
+    "logo_source": "ppv",
+    "streams": [
+      "https://admin2.formaturamaxi.com.br/lakers.m3u8",
+      "https://admin2.formaturamaxi.com.br/nba7.m3u8"
+    ],
     "stream_diagnostics": {
-      "https://admin2.formaturamaxi.com.br/aew.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
+      "https://admin2.formaturamaxi.com.br/lakers.m3u8": {
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       },
-      "https://admin2.formaturamaxi.com.br/ncaa.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
+      "https://admin2.formaturamaxi.com.br/nba7.m3u8": {
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       }
     },
-    "scraped_at": "2027-01-02T03:10:55Z"
+    "scraped_at": "2027-01-02T10:44:55Z"
+  },
+  {
+    "category": "NBA",
+    "title": "Brooklyn Nets vs Golden State Warriors",
+    "start_time": "Jan 3, 2027, 1:30 AM Jan 3, 1:30 AM",
+    "is_live": false,
+    "stream_page": "https://roxiestreams.su/nba-streams-8",
+    "group": "Basketball",
+    "epg_id": "live-8",
+    "tvg_id": "live-8",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/400f1305eba20b168be73963d42743c3-thumbnail.jpg",
+    "logo_source": "ppv",
+    "streams": [
+      "https://admin2.formaturamaxi.com.br/nba8.m3u8"
+    ],
+    "stream_diagnostics": {
+      "https://admin2.formaturamaxi.com.br/nba8.m3u8": {
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
+        "source": "playwright"
+      }
+    },
+    "scraped_at": "2027-01-02T10:44:55Z"
+  },
+  {
+    "category": "NBA",
+    "title": "Sacramento Kings vs Phoenix Suns",
+    "start_time": "Jan 3, 2027, 2:00 AM Jan 3, 2:00 AM",
+    "is_live": false,
+    "stream_page": "https://roxiestreams.su/nba-streams-9",
+    "group": "Basketball",
+    "epg_id": "live-9",
+    "tvg_id": "live-9",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/930aa102b79e1f08504276eb74283f03-thumbnail.jpg",
+    "logo_source": "ppv",
+    "streams": [
+      "https://admin.formaturamaxi.com.br/nba4.m3u8",
+      "https://admin2.formaturamaxi.com.br/nba4.m3u8",
+      "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd",
+      "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vdvoy68xd0/out/v1/e20553bb54a2432380925bb88b27b466/cenc.mpd"
+    ],
+    "stream_diagnostics": {
+      "https://admin.formaturamaxi.com.br/nba4.m3u8": {
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
+        "source": "playwright"
+      },
+      "https://admin2.formaturamaxi.com.br/nba4.m3u8": {
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
+        "source": "playwright"
+      },
+      "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd": {
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
+        "source": "playwright",
+        "key_source": "inline_page",
+        "has_clearkey": true
+      },
+      "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vdvoy68xd0/out/v1/e20553bb54a2432380925bb88b27b466/cenc.mpd": {
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
+        "source": "playwright",
+        "key_source": "inline_page",
+        "has_clearkey": true
+      }
+    },
+    "scraped_at": "2027-01-02T10:44:55Z"
+  },
+  {
+    "category": "NBA",
+    "title": "Boston Celtics vs Portland Trail Blazers",
+    "start_time": "Jan 3, 2027, 3:00 AM Jan 3, 3:00 AM",
+    "is_live": false,
+    "stream_page": "https://roxiestreams.su/nba-streams-10",
+    "group": "Basketball",
+    "epg_id": "live-10",
+    "tvg_id": "live-10",
+    "tvg_logo": "https://static.ppvservices.st/assets/thumb/25d6a206ef6b452bbcdfb9b81bd43ef4-thumbnail.jpg",
+    "logo_source": "ppv",
+    "streams": [
+      "https://admin2.formaturamaxi.com.br/nba4.m3u8"
+    ],
+    "stream_diagnostics": {
+      "https://admin2.formaturamaxi.com.br/nba4.m3u8": {
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
+        "source": "playwright"
+      }
+    },
+    "scraped_at": "2027-01-02T10:44:55Z"
   },
   {
     "category": "Fighting",
-    "title": "WWE Smackdown",
-    "start_time": "Jan 2, 2027, 1:00 AM Jan 2, 1:00 AM",
-    "is_live": true,
-    "stream_page": "https://roxiestreams.su/wwe-streams",
+    "title": "Floyd Mayweather vs Matty Floyd",
+    "start_time": "Jan 2, 2027, 11:00 AM Jan 2, 11:00 AM",
+    "is_live": false,
+    "stream_page": "https://roxiestreams.su/ppv-streams-1",
     "group": "Combat Sports",
-    "epg_id": "live-8",
-    "tvg_id": "live-8",
-    "tvg_logo": "https://static.ppvservices.st/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg",
-    "logo_source": "ppv",
-    "streams": [],
+    "epg_id": "live-11",
+    "tvg_id": "live-11",
+    "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
+    "logo_source": "fallback",
+    "streams": [
+      "https://admin2.formaturamaxi.com.br/abbiecadabri.m3u8"
+    ],
     "stream_diagnostics": {
-      "https://admin2.formaturamaxi.com.br/wwe.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
+      "https://admin2.formaturamaxi.com.br/abbiecadabri.m3u8": {
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       }
     },
-    "scraped_at": "2027-01-02T03:10:55Z"
+    "scraped_at": "2027-01-02T10:44:55Z"
   },
   {
     "category": "Fighting",
@@ -190,20 +302,22 @@
     "is_live": false,
     "stream_page": "https://roxiestreams.su/wwe-streams",
     "group": "Combat Sports",
-    "epg_id": "live-9",
-    "tvg_id": "live-9",
+    "epg_id": "live-12",
+    "tvg_id": "live-12",
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
-    "streams": [],
+    "streams": [
+      "https://admin2.formaturamaxi.com.br/wwe.m3u8"
+    ],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/wwe.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       }
     },
-    "scraped_at": "2027-01-02T03:10:55Z"
+    "scraped_at": "2027-01-02T10:44:55Z"
   },
   {
     "category": "Fighting",
@@ -212,20 +326,22 @@
     "is_live": false,
     "stream_page": "https://roxiestreams.su/wwe-streams",
     "group": "Combat Sports",
-    "epg_id": "live-10",
-    "tvg_id": "live-10",
+    "epg_id": "live-13",
+    "tvg_id": "live-13",
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
-    "streams": [],
+    "streams": [
+      "https://admin2.formaturamaxi.com.br/wwe.m3u8"
+    ],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/wwe.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       }
     },
-    "scraped_at": "2027-01-02T03:10:55Z"
+    "scraped_at": "2027-01-02T10:44:55Z"
   },
   {
     "category": "Fighting",
@@ -234,26 +350,29 @@
     "is_live": false,
     "stream_page": "https://roxiestreams.su/aew",
     "group": "Combat Sports",
-    "epg_id": "live-11",
-    "tvg_id": "live-11",
+    "epg_id": "live-14",
+    "tvg_id": "live-14",
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
-    "streams": [],
+    "streams": [
+      "https://admin2.formaturamaxi.com.br/aew.m3u8",
+      "https://admin2.formaturamaxi.com.br/ncaa.m3u8"
+    ],
     "stream_diagnostics": {
       "https://admin2.formaturamaxi.com.br/aew.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       },
       "https://admin2.formaturamaxi.com.br/ncaa.m3u8": {
-        "status": "failed",
-        "method": "http",
-        "reason": "with_referer:http_403 | origin_referer:http_403",
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       }
     },
-    "scraped_at": "2027-01-02T03:10:55Z"
+    "scraped_at": "2027-01-02T10:44:55Z"
   },
   {
     "category": "Fighting",
@@ -262,49 +381,45 @@
     "is_live": false,
     "stream_page": "https://roxiestreams.su/ppv-streams-1",
     "group": "Combat Sports",
-    "epg_id": "live-12",
-    "tvg_id": "live-12",
+    "epg_id": "live-15",
+    "tvg_id": "live-15",
     "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
     "logo_source": "fallback",
     "streams": [
-      "https://admin2.formaturamaxi.com.br/abc.m3u8",
-      "https://admin2.formaturamaxi.com.br/cbs.m3u8",
-      "https://admin2.formaturamaxi.com.br/cnn.m3u8",
-      "https://admin2.formaturamaxi.com.br/nbc.m3u8",
-      "https://admin2.formaturamaxi.com.br/ncaa.m3u8"
+      "https://admin2.formaturamaxi.com.br/abbiecadabri.m3u8"
     ],
     "stream_diagnostics": {
-      "https://admin2.formaturamaxi.com.br/abc.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
-        "source": "playwright"
-      },
-      "https://admin2.formaturamaxi.com.br/cbs.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
-        "source": "playwright"
-      },
-      "https://admin2.formaturamaxi.com.br/cnn.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
-        "source": "playwright"
-      },
-      "https://admin2.formaturamaxi.com.br/nbc.m3u8": {
-        "status": "unverified_upcoming",
-        "method": "none",
-        "reason": "upcoming_event_not_live_probed",
-        "source": "playwright"
-      },
-      "https://admin2.formaturamaxi.com.br/ncaa.m3u8": {
+      "https://admin2.formaturamaxi.com.br/abbiecadabri.m3u8": {
         "status": "unverified_upcoming",
         "method": "none",
         "reason": "upcoming_event_not_live_probed",
         "source": "playwright"
       }
     },
-    "scraped_at": "2027-01-02T03:10:55Z"
+    "scraped_at": "2027-01-02T10:44:55Z"
+  },
+  {
+    "category": "Fighting",
+    "title": "WWE Smackdown",
+    "start_time": "Jan 9, 2027, 1:00 AM Jan 9, 1:00 AM",
+    "is_live": false,
+    "stream_page": "https://roxiestreams.su/wwe-streams",
+    "group": "Combat Sports",
+    "epg_id": "live-16",
+    "tvg_id": "live-16",
+    "tvg_logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
+    "logo_source": "fallback",
+    "streams": [
+      "https://admin2.formaturamaxi.com.br/wwe.m3u8"
+    ],
+    "stream_diagnostics": {
+      "https://admin2.formaturamaxi.com.br/wwe.m3u8": {
+        "status": "unverified_upcoming",
+        "method": "none",
+        "reason": "upcoming_event_not_live_probed",
+        "source": "playwright"
+      }
+    },
+    "scraped_at": "2027-01-02T10:44:55Z"
   }
 ]
