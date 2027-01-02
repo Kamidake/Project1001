@@ -1,51 +1,31 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="live-2" tvg-name="Orlando Magic vs Detroit Pistons" tvg-logo="https://static.ppvservices.st/assets/thumb/5a1989b847f4d7a9161e93d7d94c2e6c-thumbnail.jpg" group-title="Basketball" x-stream-status="unverified",Orlando Magic vs Detroit Pistons
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-2
-#EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://admin2.formaturamaxi.com.br/nba2.m3u8
-#EXTINF:-1 tvg-id="live-3" tvg-name="Los Angeles Clippers vs Toronto Raptors" tvg-logo="https://static.ppvservices.st/assets/thumb/6aeb18e95845b52484bbe6c8cc1d13cd-thumbnail.jpg" group-title="Basketball" x-stream-status="unverified",Los Angeles Clippers vs Toronto Raptors
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-3
+#EXTINF:-1 tvg-id="live-1" tvg-name="San Antonio Spurs vs Washington Wizards" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nba-us.png" group-title="Basketball" x-stream-status="unverified",San Antonio Spurs vs Washington Wizards
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-1
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-https://admin2.formaturamaxi.com.br/nba3.m3u8
-#EXTINF:-1 tvg-id="live-5" tvg-name="Dallas Mavericks vs Houston Rockets" tvg-logo="https://static.ppvservices.st/assets/thumb/80411e5a3d947113875c2bb519b7b347-thumbnail.jpg" group-title="Basketball" x-stream-status="unverified",Dallas Mavericks vs Houston Rockets
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-5
-#EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-https://admin2.formaturamaxi.com.br/nba5.m3u8
-#EXTINF:-1 tvg-id="live-6" tvg-name="Boston Celtics vs Utah Jazz" tvg-logo="https://static.ppvservices.st/assets/thumb/ca292f4bfa6da6f9b2e5eec2a3f329ae-thumbnail.jpg" group-title="Basketball" x-stream-status="unverified",Boston Celtics vs Utah Jazz
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-6
-#EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.109 Mobile Safari/537.36
-https://admin2.formaturamaxi.com.br/nba6.m3u8
-#EXTINF:-1 tvg-id="live-8" tvg-name="WWE Smackdown" tvg-logo="https://static.ppvservices.st/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg" group-title="Combat Sports" x-stream-status="unverified",WWE Smackdown
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/wwe-streams
-#EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/160.0.8195.43 Mobile/15E148 Safari/604.1
-https://admin2.formaturamaxi.com.br/wwe.m3u8
+https://admin2.formaturamaxi.com.br/nba.m3u8
 #EXTINF:-1 tvg-id="live-12" tvg-name="TNA" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" x-stream-status="unverified",TNA
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-1
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
-#EXTVLCOPT:http-user-agent=VLC/3.0.21 LibVLC/3.0.21
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 https://admin2.formaturamaxi.com.br/abc.m3u8
 #EXTINF:-1 tvg-id="live-12" tvg-name="TNA — Feed 2" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" x-stream-status="unverified",TNA — Feed 2
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-1
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
-#EXTVLCOPT:http-user-agent=Lavf/61.1.100
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.109 Mobile Safari/537.36
 https://admin2.formaturamaxi.com.br/cbs.m3u8
 #EXTINF:-1 tvg-id="live-12" tvg-name="TNA — Feed 3" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" x-stream-status="unverified",TNA — Feed 3
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-1
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
-#EXTVLCOPT:http-user-agent=ExoPlayerLib/2.19.1 (Linux; Android 14) ExoPlayerLib/2.19.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/160.0.8195.43 Mobile/15E148 Safari/604.1
 https://admin2.formaturamaxi.com.br/cnn.m3u8
 #EXTINF:-1 tvg-id="live-12" tvg-name="TNA — Feed 4" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" x-stream-status="unverified",TNA — Feed 4
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-1
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
-#EXTVLCOPT:http-user-agent=curl/8.10.1
+#EXTVLCOPT:http-user-agent=VLC/3.0.21 LibVLC/3.0.21
 https://admin2.formaturamaxi.com.br/nbc.m3u8
 #EXTINF:-1 tvg-id="live-12" tvg-name="TNA — Feed 5" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png" group-title="Combat Sports" x-stream-status="unverified",TNA — Feed 5
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-1
 #EXTVLCOPT:http-origin=https://admin2.formaturamaxi.com.br
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent=Lavf/61.1.100
 https://admin2.formaturamaxi.com.br/ncaa.m3u8
